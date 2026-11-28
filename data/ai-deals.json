@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-27T17:15:02.731Z",
- "contentHash": "702c6b319e0025dd",
+ "updatedAt": "2026-11-28T19:35:43.124Z",
+ "contentHash": "93d3da93994c3284",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -55,6 +55,23 @@
    "publishedAt": "2026-11-19T22:00:00.000Z"
   },
   {
+   "id": "d67d5dd3dd89d88f8dc7",
+   "kind": "deal",
+   "title": "Black Friday pricing extended: Get lifetime access to AskAnyModel AI Pro for $27.97",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMVVkU3hqZTR2ZkJTR3J1MlBrcjUwMGR2cXRWa0s1UWMwSWxpb3JoX0cwTmNFM0F5b0xsNzhuUXpubnZhT2NrVXZVUTBxMklvMU14STlUOUFKY3dINUJyRzE2WWRZTHZ2REdmNV96Q29McXlNa29xOERCZFV3ZHdyMkcxQjM?oc=5",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": null,
+   "originalPrice": null,
+   "value": "$27.97",
+   "vendor": null,
+   "approval": null,
+   "source": "Mashable",
+   "firstSeenAt": "2026-11-28T19:31:30.507Z",
+   "publishedAt": "2026-11-28T09:00:00.000Z"
+  },
+  {
    "id": "3fe2afa57f6fcdaef40a",
    "kind": "deal",
    "title": "This AI Platform Gives You Lifetime Access To 20+ AI Models For A$82",
@@ -104,6 +121,23 @@
    "source": "Mashable",
    "firstSeenAt": "2026-11-21T13:20:35.374Z",
    "publishedAt": "2026-11-21T10:39:19.000Z"
+  },
+  {
+   "id": "af84e585cf7b22c4a26a",
+   "kind": "deal",
+   "title": "Poppy AI: lifetime deal — $279",
+   "summary": "Drag in YouTube videos, PDFs, and voice notes to write on-brand scripts, posts, and emails with AI Rated 4.8/5 by 163 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/poppy-ai/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 279,
+   "originalPrice": 649,
+   "value": "$279",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-11-27T19:59:33.647Z",
+   "publishedAt": null
   },
   {
    "id": "afe100407af797ac5a89",
@@ -191,23 +225,6 @@
    "publishedAt": null
   },
   {
-   "id": "69dc4b3584c219a14b52",
-   "kind": "deal",
-   "title": "Triplo AI: lifetime deal — $69",
-   "summary": "Rewrite, search your docs, and delegate to an AI agent from any app with one hotkey and any model Rated 4.8/5 by 144 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/triplo-ai/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 69,
-   "originalPrice": 102,
-   "value": "$69",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-11-20T03:25:08.417Z",
-   "publishedAt": null
-  },
-  {
    "id": "b5e828a05c28a6e2883f",
    "kind": "deal",
    "title": "DM Champ: lifetime deal — $59",
@@ -276,23 +293,6 @@
    "publishedAt": null
   },
   {
-   "id": "d731b0a19f0959980326",
-   "kind": "deal",
-   "title": "Boost.space AgentOS: lifetime deal — $89",
-   "summary": "Manage AI agents with role-based access, 1,400+ AI models, 21B data records, and value tracking Rated 4.1/5 by 13 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/boostspaceagents/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 89,
-   "originalPrice": 299,
-   "value": "$89",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-11-19T05:17:29.929Z",
-   "publishedAt": null
-  },
-  {
    "id": "31096ffc6468ed7901da",
    "kind": "deal",
    "title": "CluGTM (formerly Cleanlist AI): lifetime deal — $89",
@@ -327,6 +327,23 @@
    "publishedAt": null
   },
   {
+   "id": "d731b0a19f0959980326",
+   "kind": "deal",
+   "title": "Boost.space AgentOS: lifetime deal — $89",
+   "summary": "Manage AI agents with role-based access, 1,400+ AI models, 21B data records, and value tracking Rated 4.1/5 by 13 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/boostspaceagents/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 89,
+   "originalPrice": 299,
+   "value": "$89",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-11-19T05:17:29.929Z",
+   "publishedAt": null
+  },
+  {
    "id": "21684173df2c89362925",
    "kind": "deal",
    "title": "Webclaw: lifetime deal — $59",
@@ -344,6 +361,23 @@
    "publishedAt": null
   },
   {
+   "id": "01593a4d9dce7b069f73",
+   "kind": "deal",
+   "title": "NotiQ: lifetime deal — $59",
+   "summary": "Generate local business leads from Google Maps and let AI manage personalized email outreach Rated 5.0/5 by 1 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/notiq/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 59,
+   "originalPrice": 708,
+   "value": "$59",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-10-28T16:09:13.884Z",
+   "publishedAt": null
+  },
+  {
    "id": "05450a72c888b36f18ac",
    "kind": "deal",
    "title": "AdaptlyPost: lifetime deal — $59",
@@ -353,23 +387,6 @@
    "offerTypeLabel": "Lifetime deal",
    "price": 59,
    "originalPrice": 190,
-   "value": "$59",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-10-22T14:35:11.982Z",
-   "publishedAt": null
-  },
-  {
-   "id": "e4b10abeae0ec8199dc8",
-   "kind": "deal",
-   "title": "Inrō: lifetime deal — $59",
-   "summary": "Automate Instagram DMs and comment replies with an AI agent that sounds like you and drives sales Rated 5.0/5 by 1 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/inro/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 59,
-   "originalPrice": 708,
    "value": "$59",
    "vendor": null,
    "approval": null,
