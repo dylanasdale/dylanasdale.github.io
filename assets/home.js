@@ -73,7 +73,7 @@ function drawGL(t) {
 /* =============== 2. Particle sculpture: morphs between shapes, scatters from the pointer =============== */
 const fx = $('#fx'), ctx = fx.getContext('2d');
 const N = W < 700 ? 1500 : 3400;
-const LABELS = ['Asdale Dynamics', 'AI model router', 'AI-guided pharmaceutical development · research', 'Voice for AI agents', 'Unified AI'];
+const LABELS = ['Asdale Dynamics', 'Sidequest · concept', 'Orrery · concept', 'Voice for AI agents', 'Toskr'];
 function sample(draw) {
   const S = 400, c = document.createElement('canvas'); c.width = c.height = S;
   const g = c.getContext('2d'); g.fillStyle = g.strokeStyle = '#fff'; g.lineCap = g.lineJoin = 'round'; draw(g, S);
@@ -89,8 +89,14 @@ const SHAPES = [
     g.save(); g.scale(S / 800, S / 800); g.translate(36.5, 747.5); g.scale(1, -1);
     g.save(); g.translate(727, 0); g.scale(-1, 1); g.fill(new Path2D('M439 0H722L647 67L377 695H330L76 79L5 0H240L151 78L335 539L531 69Z')); g.restore();
     g.translate(389, 185); g.scale(14.6, 14.6); g.translate(-12, -12); g.fill(new Path2D(STAR)); g.restore(); }),
-  sample((g) => { g.lineWidth = 7; for (let i = 0; i < 7; i++) { const a = i / 7 * Math.PI * 2 - 1.57, x = 200 + Math.cos(a) * 150, y = 200 + Math.sin(a) * 150; g.beginPath(); g.moveTo(200, 200); g.lineTo(x, y); g.stroke(); dot(g, x, y, i % 3 ? 22 : 30); } dot(g, 200, 200, 48); }),
-  sample((g) => { g.lineWidth = 15; g.beginPath(); [[14, 210], [96, 210], [116, 176], [136, 210], [160, 210], [182, 60], [212, 340], [236, 210], [262, 210], [286, 158], [312, 210], [386, 210]].forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.stroke(); }),
+  sample((g) => { // Sidequest: a winding quest path, waypoints and a flag at the end
+    g.lineWidth = 16; g.beginPath(); g.moveTo(30, 350); g.bezierCurveTo(170, 350, 110, 240, 200, 240); g.bezierCurveTo(290, 240, 240, 140, 330, 120); g.stroke();
+    [[30, 350, 26], [200, 240, 30], [330, 120, 26]].forEach(([x, y, r]) => dot(g, x, y, r));
+    g.fillRect(322, 20, 14, 100); g.beginPath(); g.moveTo(336, 20); g.lineTo(392, 40); g.lineTo(336, 62); g.fill(); }),
+  sample((g) => { // Orrery: a sun with tilted orbits and planets
+    g.save(); g.translate(200, 200); g.rotate(-.25); g.lineWidth = 6;
+    [[180, 66], [126, 46], [72, 27]].forEach(([rx, ry]) => { g.beginPath(); g.ellipse(0, 0, rx, ry, 0, 0, 7); g.stroke(); });
+    dot(g, 0, 0, 34); dot(g, 150, -36, 20); dot(g, -118, 22, 16); dot(g, 60, 30, 12); g.restore(); }),
   sample((g) => { const hs = [50, 110, 190, 130, 250, 330, 210, 290, 160, 230, 120, 80, 40]; hs.forEach((h, i) => { const x = 22 + i * 28; g.beginPath(); g.roundRect(x, 200 - h / 2, 18, h, 9); g.fill(); }); }),
   sample((g) => { const L = [[70, [110, 200, 290]], [200, [70, 157, 243, 330]], [330, [110, 200, 290]]]; g.lineWidth = 4; for (let k = 0; k < 2; k++) for (const y1 of L[k][1]) for (const y2 of L[k + 1][1]) { g.beginPath(); g.moveTo(L[k][0], y1); g.lineTo(L[k + 1][0], y2); g.stroke(); } for (const [x, ys] of L) for (const y of ys) dot(g, x, y, 26); }),
 ];
@@ -183,7 +189,7 @@ for (const el of $$('.tilt')) {
 const io = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('in'); $$('[data-scramble]', e.target).forEach((s) => scramble(s)); io.unobserve(e.target); } }, { threshold: .18 });
 $$('[data-reveal], [data-inview]').forEach((el) => io.observe(el));
 new IntersectionObserver((es) => { voiceIn = es[0].isIntersecting; }, { threshold: .45 }).observe($('#voice-sec'));
-const ITEMS = ['Unified AI', 'AI-guided pharmaceutical development', 'AI model router', 'Voice for AI agents', 'RN-founded', 'Psychopharmacology research', 'Avon, Indiana', 'In development', 'Long-term research', 'Bootstrapped'];
+const ITEMS = ['Toskr', 'Sidequest', 'Orrery', 'Voice for AI agents', 'RN-founded', 'Local-first AI', 'Avon, Indiana', 'In development', 'Big ideas', 'Bootstrapped'];
 const tracks = $$('.track').map((el, k) => { const html = ITEMS.map((s, i) => `<span class="${(i + k) % 2 ? 'o' : ''}">${s}</span><span class="s">✦</span>`).join(''); el.innerHTML = html + html + html + html; return { el, dir: +el.dataset.dir, off: 0, half: 0 }; });
 function sizeTracks() { for (const tr of tracks) tr.half = tr.el.scrollWidth / 4; }
 function drawTracks() { for (const tr of tracks) { tr.off += (1.1 + Math.abs(scrollVel) * .55) * tr.dir * (scrollVel < -1 ? -1 : 1); const o = ((tr.off % tr.half) + tr.half) % tr.half; tr.el.style.transform = `translate3d(${-o}px, 0, 0) skewX(${clamp(scrollVel * -.35, -14, 14)}deg)`; } }

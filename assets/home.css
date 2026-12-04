@@ -156,28 +156,24 @@ h2 { font: 700 clamp(44px, 7vw, 108px)/.95 var(--display); letter-spacing: -.02e
 .card-art .hub { fill: #12030b; stroke: var(--accent); stroke-width: 2; }
 .card-art .glow { fill: color-mix(in srgb, var(--accent) 35%, transparent); filter: blur(8px); }
 .card-art .star { fill: #fff; filter: drop-shadow(0 0 6px var(--accent)); }
+.card-art .toskr-mark { filter: drop-shadow(0 0 5px var(--accent)); }
 .card-art .pkt { fill: #fff; filter: drop-shadow(0 0 5px var(--accent)); }
 .card-art .spin { transform-box: view-box; transform-origin: 160px 120px; animation: art-spin 46s linear infinite; }
 .card-art .pulse { transform-box: fill-box; transform-origin: center; animation: art-pulse 2.8s ease-in-out infinite; animation-delay: var(--d, 0s); }
-/* the molecule sways while a scan line passes over it */
-.card-art .bond { fill: none; stroke: rgb(255 255 255 / .5); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.card-art .bond.thin { stroke: rgb(255 255 255 / .28); stroke-width: 1.5; }
-.card-art .atom { fill: #fff; }
-.card-art .het { fill: var(--accent); filter: drop-shadow(0 0 6px var(--accent)); }
-.card-art .sway { transform-box: view-box; transform-origin: 175px 120px; animation: art-sway 9s ease-in-out infinite alternate; }
-.card-art .scan { animation: art-scan 4.5s ease-in-out infinite alternate; }
-.card-art .scan-band { fill: url(#ph-band); }
-.card-art .scan-line { fill: var(--accent); opacity: .7; }
-/* the router: each request travels out to one model, and that route lights up */
-.card-art .route { fill: none; stroke: rgb(255 255 255 / .12); stroke-width: 1.5; animation: art-route 4s linear infinite; animation-delay: var(--d, 0s); }
+/* Sidequest: a traveller walks the quest road and each waypoint lights as it passes */
+.card-art .qroad { fill: none; stroke: rgb(255 255 255 / .08); stroke-width: 9; stroke-linecap: round; }
 .card-art .tgt { fill: #0d080c; stroke: rgb(255 255 255 / .25); stroke-width: 1.5; animation: art-tgt 4s linear infinite; animation-delay: var(--d, 0s); }
-.card-art .chev { fill: none; stroke: #fff; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.card-art .pole { fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; }
+.card-art .flag { fill: var(--accent); filter: drop-shadow(0 0 6px var(--accent)); transform-box: fill-box; transform-origin: left center; animation: art-wave 1.6s ease-in-out infinite alternate; }
+/* Orrery: planets travel tilted orbits around a glowing sun */
+.card-art .orbit { fill: none; stroke: rgb(255 255 255 / .16); stroke-width: 1.2; }
+.card-art .planet { fill: var(--accent); filter: drop-shadow(0 0 6px var(--accent)); }
+.card-art .speck { fill: #fff; }
+.card-art .sun { fill: #fff; filter: drop-shadow(0 0 10px var(--accent)); }
 @keyframes art-flow { to { stroke-dashoffset: -18; } }
 @keyframes art-spin { to { transform: rotate(360deg); } }
 @keyframes art-pulse { 50% { transform: scale(1.22); opacity: .6; } }
-@keyframes art-sway { from { transform: rotate(-8deg); } to { transform: rotate(8deg); } }
-@keyframes art-scan { from { transform: translateY(30px); } to { transform: translateY(210px); } }
-@keyframes art-route { 0%, 34% { stroke: var(--accent); } 46%, 100% { stroke: rgb(255 255 255 / .12); } }
+@keyframes art-wave { from { transform: skewY(-6deg) scaleX(.9); } to { transform: skewY(6deg) scaleX(1.05); } }
 @keyframes art-tgt { 0%, 24% { fill: #0d080c; stroke: rgb(255 255 255 / .25); } 30%, 44% { fill: var(--accent); stroke: var(--accent); } 56%, 100% { fill: #0d080c; stroke: rgb(255 255 255 / .25); } }
 @media (max-width: 900px) {
   .card { grid-template-columns: minmax(0, 1fr); min-height: 0; }
