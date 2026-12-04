@@ -1,24 +1,24 @@
 {
- "updatedAt": "2026-12-02T17:15:02.048Z",
- "contentHash": "1fe8750285b65ded",
+ "updatedAt": "2026-12-04T17:15:02.314Z",
+ "contentHash": "2bc6b4d1bfaae263",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
-   "id": "b47097087666cfb7abfa",
+   "id": "83fd5497d33039ae2850",
    "kind": "deal",
-   "title": "A New AI Bundle Gives You Lifetime Access to GPT, Claude, and More For A$66",
+   "title": "A New AI Bundle Gives You Lifetime Access to GPT, Claude, and More For A$75",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbTU2cE9DRy00eW1HQ083SWUyX29tU0JsRjVhZ2tNNzd4MzQyNGNYMzdXT3BjUHAxZUtNQWZQdk1xcWZyNlpKeDRQRVh6eElvMVRlbjZidmhBMWZxMzFrS0VZVDdtc2p0Q2hRYWdqRG1LUFBpcFFSQ3c1VHZyQ0RhNkRBaU9id3FzRlpIbm9kcEN3cEtHSlB2OFZnTldOYXZ0RkNuWnJJeG5jNkVOZW5V?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWt4VWpsQXlwUG9ISktIOEY3d2ppVXBfSENMVjdBSmMtV0d4NHpNWmhHVXRFNkFtNW1sZU5JTXF1emF6cE5lY3RoSHZsUHVuY0x5Rm00Q2NZVXpVRS1KQkcweE0yMjNUNF9fXzJEcEZodHBqZldPNzVkTW9Zd0c3cVppeW9fTHpyd3FTN2RBeTFMeHhhcUpILXQyUHZWYk1jTWlpak45S0xydnBBZmhZ?oc=5",
    "offerType": "lifetime",
    "offerTypeLabel": "Lifetime deal",
    "price": null,
    "originalPrice": null,
-   "value": "$66",
+   "value": "$75",
    "vendor": null,
    "approval": null,
    "source": "Lifehacker",
-   "firstSeenAt": "2026-11-22T02:27:17.479Z",
-   "publishedAt": "2026-11-22T00:02:05.000Z"
+   "firstSeenAt": "2026-12-02T00:29:38.956Z",
+   "publishedAt": "2026-12-02T00:02:28.000Z"
   },
   {
    "id": "69cd8bad58bb959f18ce",
@@ -55,21 +55,21 @@
    "publishedAt": "2026-11-27T19:11:25.000Z"
   },
   {
-   "id": "879111cd4a1e8489f406",
+   "id": "420385d8eeedcd505379",
    "kind": "deal",
-   "title": "For $64.97, you can get lifetime access to GPT, Claude, and all your favorite AI models",
+   "title": "Prompt once, see 6 AI answers, and pay just $27.97 for lifetime access",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX1JaMjBlVWhtY1VkYUJfdkNlY0JOdjFGMFJJSU5VV05HeU5iTXZpdkxpYWV1X1BJQmE4di1WQU9kTGVxMTBIRW9la19QY05FUHVWTm94NWVaNHMyQXI1ZWtEQ19PaVQ2U3ItR1czTU5BWWo0VjYyMWtVanNyTUxVVHQ0Y0loYmlOVkJjNVFSNVJ2UktodG50N3dSNW1Da2had2piOElCbDhfZExyR2FRLW9Wb2N5RURmUkxQS3ByONIBxAFBVV95cUxQLS1VM2QwNE9oaXFBNVV3Z3hZNkEwT053aW5NcTFiUUkzZjVLX0Q3Rm1HX2lfU0lzT1NwU0RuVmtBb0w0V3Y5YnpRSVJIdWQ4T2VvTzlaWHJMU1pxbE1GQnpwWHlFc09CY2YxRDkzb0FVTzBMb1RPUzdaNlZIaE16ejg0WWV2WTh0MXlRWk82VWtXNUIwSUVRSExXX2RBWTM5R1poYWRKN2lrMnRvMG50UU9NM0dRd2thdTVuWXFHRGhtUm5B?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ1VoTDBNQjgtbll6RzlubVlkOWRYSUwzN2oyYmVXNjZLZmY3TVo1VThjbnZNMVNfWWVWWVVXdE5fTk5wVVcxZG1QaUtpVTdZSlpjUWpfS0J6ck5BTEpkVjVKbl9uRWN2bmZTYmZLbEtXQklVcFhSMHRscksydmpHVG0wcjVOMmtMcDZCd3VOSUpTVzFmeVg4NHc1Yw?oc=5",
    "offerType": "lifetime",
    "offerTypeLabel": "Lifetime deal",
    "price": null,
    "originalPrice": null,
-   "value": "$64.97,",
+   "value": "$27.97",
    "vendor": null,
    "approval": null,
-   "source": "Boing Boing",
-   "firstSeenAt": "2026-11-21T12:20:00.534Z",
-   "publishedAt": "2026-11-19T22:00:00.000Z"
+   "source": "New Atlas",
+   "firstSeenAt": "2026-12-03T22:24:06.068Z",
+   "publishedAt": "2026-12-03T22:13:19.000Z"
   },
   {
    "id": "980a5d4779687d169a58",
@@ -174,23 +174,6 @@
    "publishedAt": "2026-11-21T10:39:19.000Z"
   },
   {
-   "id": "ebbb204fe891d73b1cc3",
-   "kind": "deal",
-   "title": "Brilliant Directories: lifetime deal — $89",
-   "summary": "Use this AI-powered CMS and CRM to build and monetize membership websites and directories Rated 4.9/5 by 911 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/brilliant-directories/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 89,
-   "originalPrice": 1069,
-   "value": "$89",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-12-01T03:56:59.342Z",
-   "publishedAt": null
-  },
-  {
    "id": "af84e585cf7b22c4a26a",
    "kind": "deal",
    "title": "Poppy AI: lifetime deal — $279",
@@ -222,23 +205,6 @@
    "approval": null,
    "source": "AppSumo",
    "firstSeenAt": "2026-11-22T16:34:33.408Z",
-   "publishedAt": null
-  },
-  {
-   "id": "abb00a48a1cd98877aee",
-   "kind": "deal",
-   "title": "Plutio: lifetime deal — $79",
-   "summary": "Manage projects, proposals, contracts, invoices, and a client portal in one CRM powered by Super Work AI Rated 4.6/5 by 197 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/plutio/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 79,
-   "originalPrice": 954,
-   "value": "$79",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-11-20T18:37:50.410Z",
    "publishedAt": null
   },
   {
@@ -344,20 +310,20 @@
    "publishedAt": null
   },
   {
-   "id": "d731b0a19f0959980326",
+   "id": "251ecbe1cea03585b6f2",
    "kind": "deal",
-   "title": "Boost.space AgentOS: lifetime deal — $89",
-   "summary": "Manage AI agents with role-based access, 1,400+ AI models, 21B data records, and value tracking Rated 4.1/5 by 13 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/boostspaceagents/",
+   "title": "MagicCanvas: lifetime deal — $49",
+   "summary": "Tap into Google Veo, Seedance, Wan, and more with this all-in-one AI video and image generator Rated 4.5/5 by 2 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/magiccanvas/",
    "offerType": "lifetime",
    "offerTypeLabel": "Lifetime deal",
-   "price": 89,
-   "originalPrice": 299,
-   "value": "$89",
+   "price": 49,
+   "originalPrice": 199,
+   "value": "$49",
    "vendor": null,
    "approval": null,
    "source": "AppSumo",
-   "firstSeenAt": "2026-11-19T05:17:29.929Z",
+   "firstSeenAt": "2026-11-03T21:20:25.409Z",
    "publishedAt": null
   },
   {
@@ -478,23 +444,6 @@
    "source": "AppSumo",
    "firstSeenAt": "2026-10-23T09:44:58.584Z",
    "publishedAt": null
-  },
-  {
-   "id": "ea48daad6fdc4f640dfa",
-   "kind": "deal",
-   "title": "NEURONwriter: lifetime deal — $129",
-   "summary": "Keep your brand facts and positioning consistent across the content you publish Rated 4.9/5 by 806 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/neuronwriter/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 129,
-   "originalPrice": 750,
-   "value": "$129",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-12-01T12:23:16.975Z",
-   "publishedAt": null
   }
  ],
  "free": [
@@ -601,23 +550,6 @@
    "publishedAt": "2026-11-24T20:27:10.000Z"
   },
   {
-   "id": "98d586c6570f548a0eee",
-   "kind": "deal",
-   "title": "Adobe launches startup programme offering free access to creative and AI tools",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYmJqQ0FaanRmZ0t4WFJ3S3Z2LVZfUkZ2RmE5NGR1X09CRmpnSzRvMUw5ZHlON29JX01rQWhlTmVOQW0weHlERWJLUVBxQjNOclAzUzVYTWRUb3I1MEQ2V1JFZGNTNm56Z29yYjVlVW55R1ZVQnQwdkluY2N3dzdxUmVDT09OTUx6Q3NrOGdkUDlOa0djei1RWElxM3VOUmQxYllVVVpzbHllUGROakUxV9IBsAFBVV95cUxNYmJqQ0FaanRmZ0t4WFJ3S3Z2LVZfUkZ2RmE5NGR1X09CRmpnSzRvMUw5ZHlON29JX01rQWhlTmVOQW0weHlERWJLUVBxQjNOclAzUzVYTWRUb3I1MEQ2V1JFZGNTNm56Z29yYjVlVW55R1ZVQnQwdkluY2N3dzdxUmVDT09OTUx6Q3NrOGdkUDlOa0djei1RWElxM3VOUmQxYllVVVpzbHllUGROakUxVw?oc=5",
-   "offerType": "free",
-   "offerTypeLabel": "Free access",
-   "price": null,
-   "originalPrice": null,
-   "value": null,
-   "vendor": null,
-   "approval": null,
-   "source": "Social Samosa",
-   "firstSeenAt": "2026-11-03T21:20:25.409Z",
-   "publishedAt": "2026-11-03T10:01:28.000Z"
-  },
-  {
    "id": "712628a97457e73d96d8",
    "kind": "deal",
    "title": "OpenAI's ChatGPT Go now free in India: Users fume as UPI payments fail during free plan rollout",
@@ -701,23 +633,6 @@
    "source": "Philstar.com",
    "firstSeenAt": "2026-11-09T09:15:08.537Z",
    "publishedAt": "2026-11-09T07:00:00.000Z"
-  },
-  {
-   "id": "6e644fd95f4b09e56a94",
-   "kind": "deal",
-   "title": "College of DuPage Students Get Free Access to AI tools, but Questions Remain",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYS04TjZiV185dmxvNUY4UGNRbTBoRE83OGVsZUV3WkRLNnhQQ0FYbFNJUnN1Mzh6SWJvb1ZLWVJfcVdCQXJMN0hIWjdTRzVrQnhmbE9naE1yaG53dW9aYjhkaDRLSDhmNnJqRGR0OGF5UmRjaXotcE1GR1Q4eXdNR2h1TnlzZmxockZoUW5ZcHdYR2NoMHUxdUhfUXMwSWll?oc=5",
-   "offerType": "free",
-   "offerTypeLabel": "Free access",
-   "price": null,
-   "originalPrice": null,
-   "value": null,
-   "vendor": null,
-   "approval": null,
-   "source": "The Courier",
-   "firstSeenAt": "2026-11-02T21:53:30.148Z",
-   "publishedAt": "2026-11-02T20:59:49.000Z"
   },
   {
    "id": "ad6369c7d2ff117c5df6",
@@ -873,23 +788,6 @@
    "publishedAt": "2026-11-08T03:16:35.000Z"
   },
   {
-   "id": "cf8a72ca3e8894acc109",
-   "kind": "deal",
-   "title": "SuperIT AI Agents Launch in North America With Free Tier To Fix IT Incidents Without Runbooks",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeGw2TEhNM0NJVm1jdHZpaWFHcHpVVlhtcGxXY0QtQld3TmlzVnRJWTQtdW1RRXJObTZwb2xuSkJXc2NtNWhUYktrX2xUaVJneXdCYmlQQmx0THdnSVZncTFNTlhlRG1wb01PZjhuZS04Y0o2d18xbm5tYUYyR1NuX3lVY29CQmV6TVhudFNXT1Bkc3dpeVZ1OEdjRHIwdjFabFk0a3g0dk9uOVMzdUJCODRLajUzN2xjbXQ3Zk14Y1g2UkhHRTI2MDFnZ3BPSDJreFF4NVVMN2xRZHNnMGZZdUsyY1FXNWc?oc=5",
-   "offerType": "free",
-   "offerTypeLabel": "Free access",
-   "price": null,
-   "originalPrice": null,
-   "value": null,
-   "vendor": null,
-   "approval": null,
-   "source": "StreetInsider",
-   "firstSeenAt": "2026-11-03T21:20:25.409Z",
-   "publishedAt": "2026-11-02T23:26:35.000Z"
-  },
-  {
    "id": "8d7d4c332de43a0ad215",
    "kind": "deal",
    "title": "Show HN: Postman but a free 5MB iOS and Mac client with iCloud synch",
@@ -905,6 +803,23 @@
    "source": "Hacker News",
    "firstSeenAt": "2026-11-12T22:14:43.839Z",
    "publishedAt": "2026-11-12T21:59:20.000Z"
+  },
+  {
+   "id": "041ee52bb176905c4762",
+   "kind": "deal",
+   "title": "Globe Opens Free Access to Multiple AI Tools for Holiday Season",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNalZBV3hzam1YcU5od2REM3huQl9ET1RYM20wQzY5ci1GelM3QWlkbDhRbmpOVHY5Vy11a1ZFZTdLdHpTbVlGZG44dDl0UmEyZEhiTHRKTTE4M2tFeUx2WHVFbE9VQ0d6T3FxZlJiSnEzTEVjZENnMEpkVHU3ckRSYW5SdWp6M1JYRmNXYjFJcUtqbTNtUExr?oc=5",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "https://ditosapilipinas.com/",
+   "firstSeenAt": "2026-12-04T15:32:59.363Z",
+   "publishedAt": "2026-12-02T08:00:00.000Z"
   },
   {
    "id": "3865eabbeab98d398f46",
@@ -990,6 +905,23 @@
    "source": "Optician Online",
    "firstSeenAt": "2026-11-20T14:36:42.569Z",
    "publishedAt": "2026-11-16T12:16:24.000Z"
+  },
+  {
+   "id": "67c267430409774257db",
+   "kind": "deal",
+   "title": "Show HN: Free MCP server for US property and city records",
+   "summary": "A tool that helps agents reason about our built environment. Look up a US address, coordinate, or parcel number and receive key property facts. No account required. Aggregated from public records, covering 123M+ properties across 2,200+ counties. Some jurisdictions have…",
+   "url": "https://github.com/L3R-AI/l3r-mcp",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "Hacker News",
+   "firstSeenAt": "2026-12-03T18:22:07.455Z",
+   "publishedAt": "2026-12-03T17:24:31.000Z"
   },
   {
    "id": "fb2ccbacbeb05a6ffb72",
@@ -1160,23 +1092,6 @@
    "source": "Hacker News",
    "firstSeenAt": "2026-11-12T21:14:07.859Z",
    "publishedAt": "2026-11-12T21:03:02.000Z"
-  },
-  {
-   "id": "4f09a4cdee01e25f2670",
-   "kind": "deal",
-   "title": "Show HN: DevShelf Free, zero-paywall directory of 565 dev tools and MCP server",
-   "summary": "",
-   "url": "https://ritualdev.in/devshelf/",
-   "offerType": "free",
-   "offerTypeLabel": "Free access",
-   "price": null,
-   "originalPrice": null,
-   "value": null,
-   "vendor": null,
-   "approval": null,
-   "source": "Hacker News",
-   "firstSeenAt": "2026-11-03T21:20:25.409Z",
-   "publishedAt": "2026-11-03T10:14:36.000Z"
   }
  ],
  "programs": [
@@ -1671,6 +1586,23 @@
    "approval": "Most Qualify",
    "source": "Credit for Startups",
    "firstSeenAt": "2026-10-22T14:35:11.982Z",
+   "publishedAt": null
+  },
+  {
+   "id": "b89bbdc997ca238cd8f7",
+   "kind": "program",
+   "title": "Nimble startup program",
+   "summary": "Web search and data APIs for AI",
+   "url": "https://creditforstartups.com/companies/nimble",
+   "offerType": "program",
+   "offerTypeLabel": "Startup program",
+   "price": null,
+   "originalPrice": null,
+   "value": "$20,000",
+   "vendor": "Nimble",
+   "approval": "Most Qualify",
+   "source": "Credit for Startups",
+   "firstSeenAt": "2026-12-04T00:25:15.144Z",
    "publishedAt": null
   },
   {
