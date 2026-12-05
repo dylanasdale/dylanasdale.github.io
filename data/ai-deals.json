@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-05T11:15:02.280Z",
- "contentHash": "55bd6653be2c16ec",
+ "updatedAt": "2026-12-05T23:15:03.130Z",
+ "contentHash": "66395ec9994c8471",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -172,23 +172,6 @@
    "source": "Lifehacker",
    "firstSeenAt": "2026-11-26T06:50:45.691Z",
    "publishedAt": "2026-11-26T00:02:18.000Z"
-  },
-  {
-   "id": "636b83a1772662132bcb",
-   "kind": "deal",
-   "title": "Higgsfield AI Black Friday (NOV. 2026) – 63% OFF Deals LIVE",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aVDVsM21Hcy1obVBsYTNqYmhGcnpaYzluYTRaUmxpVndHWk9PZ1QwV2pFdzFESC05YS1DeUFYbDlxYk5KS3FaNHU5TWVEcEIzS1BYWmxETmJXVkpXQV9qVA?oc=5",
-   "offerType": "discount",
-   "offerTypeLabel": "Discount",
-   "price": null,
-   "originalPrice": null,
-   "value": "63% off",
-   "vendor": null,
-   "approval": null,
-   "source": "DemandSage",
-   "firstSeenAt": "2026-11-22T08:30:25.835Z",
-   "publishedAt": "2026-11-21T21:24:33.000Z"
   },
   {
    "id": "5d88368a735ce5cb9737",
