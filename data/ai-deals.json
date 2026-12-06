@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-06T05:15:03.357Z",
- "contentHash": "c62ad5967ec531b1",
+ "updatedAt": "2026-12-06T11:15:02.255Z",
+ "contentHash": "713a10377fca65b1",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -172,6 +172,23 @@
    "source": "Lifehacker",
    "firstSeenAt": "2026-11-26T06:50:45.691Z",
    "publishedAt": "2026-11-26T00:02:18.000Z"
+  },
+  {
+   "id": "d3da4df192af9b5a80ea",
+   "kind": "deal",
+   "title": "AutomateNexus CRM: lifetime deal — $49",
+   "summary": "AI CRM for small businesses and agencies, with agents that draft your follow-ups Rated 4.2/5 by 6 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/automatenexus-crm-175304e9/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 49,
+   "originalPrice": 588,
+   "value": "$49",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-11-20T01:24:01.276Z",
+   "publishedAt": null
   },
   {
    "id": "5d88368a735ce5cb9737",
@@ -376,6 +393,23 @@
    "source": "AppSumo",
    "firstSeenAt": "2026-10-23T09:44:58.584Z",
    "publishedAt": null
+  },
+  {
+   "id": "d48467d0cb9559a7a111",
+   "kind": "deal",
+   "title": "Cyber Monday AI Deal: $65 Lifetime Plan With 20 Seats",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa3FyWEdmYUtlS2UyT2wxcDJhQUFBbTl0LWJFbDRTN2tvREZMY2VUaS1aOE5tMGxqM1RpWlNDVzlMdXpHWENQZzVXSy11WFpLblU2dEZKMFYtbVplenozNXFsV2ZPZHVySVE1ZWZ1WF9XNXNaRV8xOGdyYkRlRVg2XzFJLV80R3NweFdXZ1JzVU9YdEJKb3NHZmxkc0pLRmc1?oc=5",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": null,
+   "originalPrice": null,
+   "value": "$65",
+   "vendor": null,
+   "approval": null,
+   "source": "Entrepreneur",
+   "firstSeenAt": "2026-12-06T07:43:00.164Z",
+   "publishedAt": "2026-11-30T14:00:00.000Z"
   }
  ],
  "free": [
@@ -565,6 +599,40 @@
    "source": "Philstar.com",
    "firstSeenAt": "2026-11-09T09:15:08.537Z",
    "publishedAt": "2026-11-09T07:00:00.000Z"
+  },
+  {
+   "id": "2f702574bb5b73b71968",
+   "kind": "deal",
+   "title": "South Korea to offer uni students free access to paid generative AI tools",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWVjSlRLN3h2UWF1Tno0S0V5Ml9mTjlNV1FESkRxRVFMSE5XUnFBR0RvNXBfOFhiT0FlOXZfUjRMQXJEakY2bUhZWm12cjNVLTM1enF3UU80M3NKOGFOcUZDSi1BdDRZUXlmRHVYQ1A1aG14RTZNbzlOSEx1M3QzMnR5dmRjYkRpdGNjYk50NzV2YTY4X3ZHX1c2RERYSHI1NDk1N2xXTGx4T0hHci1YdTA1Ykl6TGNobEpBME1XWGhhekJfM3RLRHNsbEt1dw?oc=5",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "Free Malaysia Today",
+   "firstSeenAt": "2026-12-06T09:46:01.587Z",
+   "publishedAt": "2026-12-06T08:14:40.000Z"
+  },
+  {
+   "id": "c02dd7aa96e72381255a",
+   "kind": "deal",
+   "title": "Gov't to provide free access to paid versions of generative AI services for university students",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yY2tiX3hMQy1yY2U5MzdIWXd4X0lyd0pTQTZmRkJOaEJBWVVrdGRyZDJJbE0wMm9mR1Y0NUxmU1l3LTluZUZKR2pUSG9zNzJ3clQyTTZnY2lNdw?oc=5",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "Yonhap News Agency",
+   "firstSeenAt": "2026-12-06T05:41:58.489Z",
+   "publishedAt": "2026-12-06T05:25:29.000Z"
   },
   {
    "id": "ad6369c7d2ff117c5df6",
