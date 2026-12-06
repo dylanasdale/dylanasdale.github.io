@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-05T23:15:03.130Z",
- "contentHash": "66395ec9994c8471",
+ "updatedAt": "2026-12-06T05:15:03.357Z",
+ "contentHash": "c62ad5967ec531b1",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -268,6 +268,23 @@
    "offerTypeLabel": "Lifetime deal",
    "price": 59,
    "originalPrice": 190,
+   "value": "$59",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-10-22T14:35:11.982Z",
+   "publishedAt": null
+  },
+  {
+   "id": "0d0f659581a96765b0ec",
+   "kind": "deal",
+   "title": "Creator Lookup: lifetime deal — $59",
+   "summary": "Search an AI-powered influencer database of 400M+ creators across Instagram, TikTok, and YouTube Rated 4.9/5 by 21 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/creator-lookup/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 59,
+   "originalPrice": 299,
    "value": "$59",
    "vendor": null,
    "approval": null,
