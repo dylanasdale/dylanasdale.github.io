@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-07T05:15:01.984Z",
- "contentHash": "5b714a66cd58bda0",
+ "updatedAt": "2026-12-07T11:15:02.313Z",
+ "contentHash": "5c94b83601cfc372",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -319,23 +319,6 @@
    "offerTypeLabel": "Lifetime deal",
    "price": 59,
    "originalPrice": 299,
-   "value": "$59",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-10-22T14:35:11.982Z",
-   "publishedAt": null
-  },
-  {
-   "id": "e4b10abeae0ec8199dc8",
-   "kind": "deal",
-   "title": "Inrō: lifetime deal — $59",
-   "summary": "Automate Instagram DMs and comment replies with an AI agent that sounds like you and drives sales Rated 5.0/5 by 1 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/inro/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 59,
-   "originalPrice": 708,
    "value": "$59",
    "vendor": null,
    "approval": null,
