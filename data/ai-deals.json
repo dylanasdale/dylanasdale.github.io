@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-06T11:15:02.255Z",
- "contentHash": "713a10377fca65b1",
+ "updatedAt": "2026-12-07T05:15:01.984Z",
+ "contentHash": "5b714a66cd58bda0",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -276,6 +276,23 @@
    "publishedAt": null
   },
   {
+   "id": "01593a4d9dce7b069f73",
+   "kind": "deal",
+   "title": "NotiQ: lifetime deal — $59",
+   "summary": "Generate local business leads from Google Maps and let AI manage personalized email outreach Rated 5.0/5 by 1 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/notiq/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 59,
+   "originalPrice": 708,
+   "value": "$59",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-10-28T16:09:13.884Z",
+   "publishedAt": null
+  },
+  {
    "id": "05450a72c888b36f18ac",
    "kind": "deal",
    "title": "AdaptlyPost: lifetime deal — $59",
@@ -548,6 +565,23 @@
    "source": "AFFiNCO",
    "firstSeenAt": "2026-12-01T13:23:46.751Z",
    "publishedAt": "2026-11-28T12:08:00.000Z"
+  },
+  {
+   "id": "44717a4b637a4815ead8",
+   "kind": "deal",
+   "title": "South Korean university students to get free access to paid AI tools",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMnJpem1JbVB6QTNLUVBNSkRoQkFQZGZIUlBuSjZubkJJazFvbXhuMkZ2bm5BTS0xVVN1S0d0Z1d4VUh4LXc1bG9JUTUwZnFkbHZzNEFmNjQzSFF1ekJQMENreURzYld6dkFmVjdJYXowWVNrSjZjNHpXVEp0aTQ4UE1sYjBTbnIySGo1QzVEbEU2TDlnRW02MW9DVmZ1ZS1ZLWl1adIBpAFBVV95cUxNZG9ZRHRuN0tzQUpJWThic240MEJIUHRLTWhiWU1ib1dQQkZzcnRieGcwWVJ6cy02aGlyUU44X214RWI5TGFnNnY2a1Z4bHRxVnBRenkyazNwV3BXdWdyUlJfempyMzZaazJWcjFOS2xUaWJ6andMcmw1M05zS1BDWl9VUlA0SGE1YXdxR0xKZEtHcFdFTUFyaUhXNGNISXFGRVp4cA?oc=5",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "Qazinform",
+   "firstSeenAt": "2026-12-06T20:51:40.652Z",
+   "publishedAt": "2026-12-06T20:14:02.000Z"
   },
   {
    "id": "f9edcc9e9a40f8c3dde7",
