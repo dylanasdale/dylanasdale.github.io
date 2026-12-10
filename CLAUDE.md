@@ -20,3 +20,9 @@
 - The `CNAME` file must stay in the repo root containing `asdaledynamics.com`; deleting it drops the custom domain.
 - DNS is managed at IONOS. Keep the `_github-pages-challenge-dylanasdale` TXT record: it is the
   dylanasdale org's Pages domain verification.
+
+## Design: FROZEN
+- The site's visual design is frozen (git tag `design-v1`, documented in `design/DESIGN-BRIEF.md`). Do not change
+  colours, fonts, the logo, layout, effects or animations unless Dylan asks for that specific change. A content
+  overhaul, new page or "refresh" is not permission to restyle; new pages reuse the existing design as it is.
+- Never delete or rewrite the `design-v1` tag, `design/` folder or `..\design-archive\`.

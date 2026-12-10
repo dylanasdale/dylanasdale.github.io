@@ -1,0 +1,244 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Asdale Dynamics Design Brief</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<style>
+@font-face{font-family:'Bluu Next';src:url(../assets/fonts/BluuNext-Bold.woff2);font-weight:700}
+@font-face{font-family:'Bluu Next';src:url(../assets/fonts/BluuNext-Bolditalic.woff2);font-weight:700;font-style:italic}
+@page{size:Letter;margin:0}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html{background:#07060a}
+body{margin:0;padding:.7in .75in;color:#f7eff4;font:400 10.5pt/1.55 'Hanken Grotesk',sans-serif;background:radial-gradient(900px 600px at 85% 0,rgb(255 63 164/.18),transparent 70%),radial-gradient(700px 500px at 0 30%,rgb(176 107 255/.12),transparent 70%),#07060a}
+.mast{display:flex;align-items:center;gap:14px;font:600 9pt/1 'Hanken Grotesk';letter-spacing:.2em;text-transform:uppercase;color:#ff8cc6;margin-bottom:10px}
+.mast svg{filter:drop-shadow(0 0 8px #ff3fa4)}
+h1{font:700 40pt/.95 'Bluu Next',Georgia,serif;letter-spacing:-.02em;margin:14px 0 18px}
+h2{font:700 20pt/1 'Bluu Next',Georgia,serif;color:#fff;margin:28px 0 10px;padding-top:14px;border-top:1px solid rgb(255 255 255/.12);break-after:avoid}
+h3{font:700 13pt/1.1 'Bluu Next',Georgia,serif;color:#ff8cc6;margin:18px 0 6px;break-after:avoid}
+strong{color:#fff} em{color:#ff3fa4}
+a{color:#ff8cc6}
+code{font:9pt Consolas,monospace;color:#ff8cc6;background:rgb(255 63 164/.1);padding:1px 4px;border-radius:4px;word-break:break-all}
+pre{background:rgb(16 11 16/.8);border:1px solid rgb(255 255 255/.1);border-radius:12px;padding:10px 14px} pre code{background:none}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:9.5pt}
+th{text-align:left;font:600 8pt/1.2 'Hanken Grotesk';letter-spacing:.14em;text-transform:uppercase;color:#b8a5b0;border-bottom:1px solid #ff3fa4;padding:6px}
+td{border-bottom:1px solid rgb(255 255 255/.08);padding:6px;vertical-align:top}
+li{margin:3px 0} li::marker{color:#ff3fa4}
+hr{border:0;height:1px;background:linear-gradient(90deg,#b06bff,#ff3fa4,transparent);margin:20px 0}
+p:first-of-type strong:first-child{color:#ff3fa4}
+</style></head><body><div class="mast"><svg viewBox="-36.5 -52.5 800 800" width="44" height="44"><g fill="#ff3fa4" transform="translate(0 695) scale(1 -1)"><path transform="translate(727 0) scale(-1 1)" d="M439 0H722L647 67L377 695H330L76 79L5 0H240L151 78L335 539L531 69Z"/><path transform="translate(389 185) scale(14.6) translate(-12 -12)" d="M12 1.5C13 8 16 11 22.5 12 16 13 13 16 12 22.5 11 16 8 13 1.5 12 8 11 11 8 12 1.5Z"/></g></svg><span>Asdale Dynamics, LLC · Design archive</span></div><h1>Asdale Dynamics: Design Brief</h1>
+<p><strong>Status: FROZEN.</strong> This is the site's design as of 10 December 2026 (frozen at commit <code>c0ccb78</code>, git tag <code>design-v1</code>).
+The design does not change unless Dylan Asdale asks for a specific change. A content overhaul, a new page or a
+"refresh" is <strong>not</strong> permission to restyle anything. New pages must reuse this design as it is.</p>
+<p>Paste this brief into any AI tool or give it to any developer who touches the site.</p>
+<hr />
+<h2>1. The idea in one line</h2>
+<p>A near-black night sky alive with hot pink and violet light, where everything responds to the visitor's hand.
+The pointer bends the background, scatters particles, tilts cards, pulls a string, blows sparks about and lights up
+hidden code. It should feel like editorial luxury (a heavy serif display face) wired into a living machine.</p>
+<p>Taste rules (from Dylan): fast, dark and pointer-reactive, with a burning or glowing signature. Never hokey,
+cartoonish or theatrical. Motion must feel precise, never bouncy.</p>
+<h2>2. Identity</h2>
+<h3>Colour (CSS custom properties, <code>assets/home.css</code> and <code>assets/site.css</code>)</h3>
+<table>
+<thead>
+<tr>
+<th>Token</th>
+<th>Value</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--ink-0</code></td>
+<td><code>#07060a</code></td>
+<td>the night: page background</td>
+</tr>
+<tr>
+<td><code>--glass</code></td>
+<td><code>rgb(16 11 16 / .62)</code> (.72 on inner pages)</td>
+<td>frosted panels, with <code>backdrop-filter: blur(14–18px)</code></td>
+</tr>
+<tr>
+<td><code>--line</code></td>
+<td><code>rgb(255 255 255 / .09)</code></td>
+<td>hairline borders</td>
+</tr>
+<tr>
+<td><code>--text</code> / <code>--text-2</code> / <code>--text-3</code></td>
+<td><code>#f7eff4</code> / <code>#cfbfc9</code> / <code>#b8a5b0</code></td>
+<td>warm pink-tinted whites</td>
+</tr>
+<tr>
+<td><code>--pink</code></td>
+<td><code>#ff3fa4</code></td>
+<td>THE brand colour: glow, buttons, logo, focus ring</td>
+</tr>
+<tr>
+<td><code>--pink-hot</code></td>
+<td><code>#ff2e88</code></td>
+<td>hotter accent</td>
+</tr>
+<tr>
+<td><code>--pink-soft</code></td>
+<td><code>#ff8cc6</code></td>
+<td>eyebrows, outlined numerals, soft light</td>
+</tr>
+<tr>
+<td><code>--pink-ink</code></td>
+<td><code>#12030b</code></td>
+<td>text on pink</td>
+</tr>
+<tr>
+<td><code>--violet</code></td>
+<td><code>#b06bff</code></td>
+<td>the second light: gradients, second card accent</td>
+</tr>
+<tr>
+<td><code>--gold</code></td>
+<td><code>#ffd166</code></td>
+<td>rare highlight (inner pages only)</td>
+</tr>
+</tbody>
+</table>
+<p>Particle and spark palette everywhere: <code>#ff3fa4</code>, <code>#ff8cc6</code>, <code>#b06bff</code>, <code>#ffffff</code> (sparks add <code>#ffd3ea</code>).
+Glow is always pink: <code>drop-shadow(0 0 8–22px var(--pink))</code> or <code>box-shadow: 0 0 40–90px rgb(255 63 164 / .45–.9)</code>.</p>
+<h3>Type</h3>
+<ul>
+<li><strong>Display:</strong> <em>Bluu Next</em> Bold and Bold Italic (self-hosted, <code>assets/fonts/</code>, SIL OFL). Fallbacks: Didot, Bodoni 72, Georgia.
+  Huge, tight and slightly negative-tracked: h1 <code>clamp(46px, 8.4vw, 136px)/.9</code>, h2 <code>clamp(44px, 7vw, 108px)/.95</code>.
+  Italic <code>&lt;em&gt;</code> words are pink, and in the hero they carry a moving white sheen.</li>
+<li><strong>Body:</strong> <em>Hanken Grotesk</em> 400/500/600 (Google Fonts). 17px/1.6. Labels are 11–13px, uppercase, letter-spaced .16–.24em.</li>
+<li>Outlined numerals and wordmarks: transparent fill with a 1px pink <code>-webkit-text-stroke</code>.</li>
+</ul>
+<h3>The logo (company mark)</h3>
+<p>An <strong>A</strong> with a four-point star where its crossbar would be, filled <code>#ff3fa4</code> with a pink drop-shadow glow.
+It appears inline as SVG in the nav (<code>viewBox="-36.5 -52.5 800 800"</code>; A path <code>M439 0H722L647 67L377 695H330L76 79L5 0H240L151 78L335 539L531 69Z</code>, mirrored, plus the star path).
+On hover it <strong>spins 360° and grows to 1.25×</strong> over .8s. The same mark pulses in the page loader and is the first shape the homepage particles form.
+The star <code>M12 1.5c.7 5.6 4.9 9.8 10.5 10.5…</code> is the house glyph: dividers, sparks and markers all use it.</p>
+<h3>Shape and space</h3>
+<ul>
+<li>Pill shapes for the nav, buttons and tags (<code>border-radius: 999px</code>); 20–28px radius for cards.</li>
+<li>A max width of 1320px, a 28px gutter and generous section padding <code>clamp(70px, 9vw, 130px)</code>.</li>
+<li>A film-grain overlay at 11% opacity, jittering in 6 steps per 1.2s.</li>
+<li>Easing everywhere: <code>--ease: cubic-bezier(.2, .8, .2, 1)</code>.</li>
+</ul>
+<h2>3. The layers (back to front)</h2>
+<ol>
+<li><code>#gl</code>: <strong>WebGL background.</strong> A fragment shader of domain-warped fractal noise (5-octave fbm, warped twice) mixing
+   ink, violet and pink. It <strong>bends toward the pointer</strong>, glows pink under it, sends a shock ring out on click,
+   darkens as you scroll and adds a soft vignette and dither. Inner pages use the same shader, dimmed for reading (<code>fx.js</code>).</li>
+<li><code>#fx</code>: <strong>particle sculpture</strong> (homepage). 3,400 particles (1,500 on phones) sampled from offscreen drawings morph between shapes:
+   the company mark, Sidequest's quest path, Orrery's orbits, voice-wave bars and Toskr's network. The pointer scatters them,
+   a click bursts them, and hovering a project card summons that card's shape. A caption floats with the shape.</li>
+<li>Film grain.</li>
+<li>The page itself, with a 3px violet-to-pink-to-white scroll <strong>progress bar</strong> along the top edge.</li>
+<li>A <strong>custom cursor</strong> (fine pointers only): a white 8px dot (difference blend) and a 44px pink ring that grows to 92px over links and cards and shrinks on press.</li>
+<li>The <strong>loader</strong>: the logo pulsing on black, then a circle wipe that opens onto the page.</li>
+</ol>
+<h2>4. Signature moments (do not lose any of these)</h2>
+<ul>
+<li><strong>Hero headline:</strong> letters rise one by one (rotate 12°, from 115% below). Afterwards each letter shies away from the pointer (<code>drawLetters</code>).</li>
+<li><strong>Magnetic buttons:</strong> buttons drift toward the pointer, and a pink circle blooms from the exact entry point (<code>--bx/--by</code>). The primary button inverts to white.</li>
+<li><strong>Floating glass nav:</strong> a frosted pill that hides on scroll down and returns on scroll up. Links fill with pink from below on hover.</li>
+<li><strong>Collapsing menu</strong> (<code>nav.js</code>): a Menu button drops a panel, and a swarm of 560 particles follows the pointer and underlines the hovered link. With the pointer away it drifts in a slow figure of eight.</li>
+<li><strong>Marquees:</strong> two rows of giant display type (alternating solid and pink-outlined italic) that speed up and <strong>skew with scroll velocity</strong>.</li>
+<li><strong>Tilt cards:</strong> 3D tilt toward the pointer, a pink-to-violet border light and an inner glow that follow the cursor, and outlined numerals that fill on hover.
+  Each project card has its own accent colour (pink, violet, soft pink) and a small animated SVG picture: Toskr's network with travelling packets and a large floating Toskr logo, Sidequest's traveller lighting waypoints and a waving flag, and Orrery's planets on tilted orbits.</li>
+<li><strong>Lit words:</strong> the company statement starts dim (16% white) and lights up word by word as you scroll. Key words glow pink.</li>
+<li><strong>Dividers between sections</strong> (<code>dividers.js</code>):</li>
+<li><em>string</em>: a glowing string you can pluck. It vibrates while the voice clip plays.</li>
+<li><em>fuse</em>: a line that burns left to right as you scroll. The pointer blows its star-shaped sparks about.</li>
+<li><em>rain</em>: a band of fast code rain (<code>01&lt;&gt;/{}[]=+*#✦RN</code>) that speeds up under the pointer.</li>
+<li><strong>Voice player:</strong> a round pink play button inside a reactive canvas.</li>
+<li><strong>Contact orb:</strong> a large pink magnetic circle. The footer has a giant outlined <strong>wordmark</strong> whose letters react as it scrolls into view.</li>
+<li><strong>About page founder portrait</strong> (<code>portrait.css</code>, <code>portrait.js</code>): a 4:5 card with pink viewfinder corners and a glowing edge. Behind it is hidden code that only appears like a <strong>torch</strong> under the pointer, scrambling in pink and white.</li>
+<li><strong>The burning signature:</strong> Dylan's signature is <strong>written on in light</strong>. A point of light traces it left to right in 2.4s, ink appears exactly where the light passes and sparks fly off the tip. It re-traces every 7s, sparks lift off the strokes, the pointer stirs them like wind and a click bursts the ink.</li>
+</ul>
+<h2>5. Accessibility and performance rules (part of the design)</h2>
+<ul>
+<li><code>prefers-reduced-motion</code>: every animation stops and the page shows a finished, still picture. Dividers fall back to a plain gradient line.</li>
+<li>Pages render fully without JavaScript (<code>.js</code> class gates hidden-before-reveal states).</li>
+<li>Custom cursor only on <code>(hover: hover) and (pointer: fine)</code>. Touch devices keep the normal cursor.</li>
+<li>Pink 2px focus ring on <code>:focus-visible</code>, a skip link, and ARIA labels on split text.</li>
+<li>One <code>requestAnimationFrame</code> loop per script, which only draws what is on screen. Particle counts are lower on phones, and the WebGL resolution is capped at 1.25× DPR.</li>
+<li>Each script has a test hook to run N frames at once, so effects can be checked where animation is throttled.</li>
+</ul>
+<h2>6. File map</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>index.html</code></td>
+<td>homepage markup: loader, cursor, nav, hero, marquees, project cards, dividers, voice, company, contact, footer</td>
+</tr>
+<tr>
+<td><code>assets/home.css</code> / <code>assets/home.js</code></td>
+<td>homepage styles; WebGL, particles, cursor, letters, magnets, tilt, marquee, lit words, voice</td>
+</tr>
+<tr>
+<td><code>assets/dividers.js</code></td>
+<td>the string, fuse and rain dividers</td>
+</tr>
+<tr>
+<td><code>assets/site.css</code></td>
+<td>inner-page base styles and tokens</td>
+</tr>
+<tr>
+<td><code>assets/fx.css</code> / <code>assets/fx.js</code></td>
+<td>inner-page motion layer (same shader dimmed, cursor, floating nav, letters, reveals, tilt, wordmark)</td>
+</tr>
+<tr>
+<td><code>assets/nav.css</code> / <code>assets/nav.js</code></td>
+<td>collapsing menu with particle swarm</td>
+</tr>
+<tr>
+<td><code>assets/portrait.css</code> / <code>assets/portrait.js</code></td>
+<td>About portrait frame, torch code and the light-written signature</td>
+</tr>
+<tr>
+<td><code>assets/fonts/</code></td>
+<td>Bluu Next (OFL)</td>
+</tr>
+<tr>
+<td><code>assets/img/dylan-asdale-signature.webp</code>, <code>toskr-mark.svg</code>, <code>og-image.jpg</code></td>
+<td>design images</td>
+</tr>
+</tbody>
+</table>
+<h2>7. How it was written</h2>
+<ul>
+<li><strong>Hand-written, no framework, no build step.</strong> Plain HTML, CSS and vanilla JavaScript ES modules, served statically by GitHub Pages.
+  Nothing is generated by a site builder. Every effect is a few hundred lines of readable, commented code.</li>
+<li><strong>Written by Claude (Anthropic's Claude Code), directed by Dylan Asdale</strong> in conversation, one effect at a time:
+  Dylan described the feeling he wanted and reacted to screenshots ("faster", "darker", "less hokey"), and each pass was previewed locally before going live.</li>
+<li><strong>Techniques:</strong></li>
+<li>The background is a single full-screen triangle running a GLSL fragment shader (value noise, fbm, double domain warp) with uniforms for time, pointer, scroll and click.</li>
+<li>The particle shapes are drawn once onto a hidden 400×400 canvas, and the lit pixels become target points. Particles spring toward their targets, with velocity and damping, and the pointer pushes them away.</li>
+<li>Split text is built by walking text nodes into per-letter or per-word spans with an <code>--i</code> index that staggers CSS delays.</li>
+<li>Pointer-following light uses CSS custom properties (<code>--mx</code>, <code>--my</code>, <code>--rx</code>, <code>--ry</code>) set from JavaScript and read by radial gradients and transforms.</li>
+<li>The signature reads the signature image once into a per-column ink-height map, then reveals the ink behind a moving light and emits sparks from ink points.</li>
+<li>Cache-busting <code>?v=N</code> query strings on CSS and JS, and new image filenames, make returning visitors get fresh files.</li>
+<li><strong>Timeline (git):</strong></li>
+<li>2026-10-18: launch as a simple book hub.</li>
+<li>2026-11-08: branded as Asdale Dynamics, LLC.</li>
+<li><strong>2026-11-11: <code>fe9fbee</code> "Rebuild the homepage with animated, pointer-reactive design"</strong>, the birth of this design.</li>
+<li>2026-11-11: <code>0e940f5</code> restyled the inner pages and added the collapsing menu and founder portrait.</li>
+<li>2026-11-14: <code>00cc222</code> added the interactive dividers and the new company logo. <code>b155166</code> hid the portrait code until hover.</li>
+<li>2026-11-17: <code>1f5c857</code> gave each project card its own animated picture and accent colour.</li>
+<li>2026-12-04: <code>1828efb</code> Toskr, Sidequest and Orrery cards. <code>e60ae68</code> added the large Toskr logo.</li>
+<li>2026-12-07: <code>c0ccb78</code> new founder photo. <strong>Design frozen here.</strong></li>
+</ul>
+<h2>8. Where copies are kept</h2>
+<ol>
+<li><strong>Git tag <code>design-v1</code></strong> in the repo <code>dylanasdale/dylanasdale.github.io</code> (local and on GitHub).</li>
+<li><strong>This brief</strong> at <code>design/DESIGN-BRIEF.md</code> in the repo, plus a PDF copy <code>design/DESIGN-BRIEF.pdf</code> styled in the design itself.</li>
+<li><strong>Archive outside the repo</strong> at <code>C:\Users\Dylan\Documents\Claude\design-archive\asdale-design-v1\</code>:
+   <code>asdale-design-v1.zip</code> (the design files), <code>site-snapshot\</code> (the whole site at the freeze, unzipped), and this brief as <code>.md</code> and <code>.pdf</code>.</li>
+<li><strong>Rules:</strong> the site's <code>CLAUDE.md</code> and the projects-home <code>CLAUDE.md</code> both say the design is frozen.</li>
+</ol>
+<h3>To restore the design exactly</h3>
+<pre><code>git checkout design-v1 -- index.html 404.html about/ assets/ brand/
+</code></pre>
+<p>Or unzip <code>asdale-design-v1.zip</code> over the site folder.</p></body></html>
