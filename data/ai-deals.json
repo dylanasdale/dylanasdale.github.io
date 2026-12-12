@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-12T05:15:03.012Z",
- "contentHash": "0a796de748dc12ce",
+ "updatedAt": "2026-12-12T11:15:03.056Z",
+ "contentHash": "cd8f5469ec64c741",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -172,23 +172,6 @@
    "source": "Cult of Mac",
    "firstSeenAt": "2026-12-01T15:24:48.682Z",
    "publishedAt": "2026-12-01T14:36:43.000Z"
-  },
-  {
-   "id": "d67d5dd3dd89d88f8dc7",
-   "kind": "deal",
-   "title": "Black Friday pricing extended: Get lifetime access to AskAnyModel AI Pro for $27.97",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMVVkU3hqZTR2ZkJTR3J1MlBrcjUwMGR2cXRWa0s1UWMwSWxpb3JoX0cwTmNFM0F5b0xsNzhuUXpubnZhT2NrVXZVUTBxMklvMU14STlUOUFKY3dINUJyRzE2WWRZTHZ2REdmNV96Q29McXlNa29xOERCZFV3ZHdyMkcxQjM?oc=5",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": null,
-   "originalPrice": null,
-   "value": "$27.97",
-   "vendor": null,
-   "approval": null,
-   "source": "Mashable",
-   "firstSeenAt": "2026-11-28T19:31:30.507Z",
-   "publishedAt": "2026-11-28T09:00:00.000Z"
   },
   {
    "id": "d3da4df192af9b5a80ea",
