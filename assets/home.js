@@ -97,7 +97,10 @@ const SHAPES = [
     g.save(); g.translate(200, 200); g.rotate(-.25); g.lineWidth = 6;
     [[180, 66], [126, 46], [72, 27]].forEach(([rx, ry]) => { g.beginPath(); g.ellipse(0, 0, rx, ry, 0, 0, 7); g.stroke(); });
     dot(g, 0, 0, 34); dot(g, 150, -36, 20); dot(g, -118, 22, 16); dot(g, 60, 30, 12); g.restore(); }),
-  sample((g) => { const L = [[70, [110, 200, 290]], [200, [70, 157, 243, 330]], [330, [110, 200, 290]]]; g.lineWidth = 4; for (let k = 0; k < 2; k++) for (const y1 of L[k][1]) for (const y2 of L[k + 1][1]) { g.beginPath(); g.moveTo(L[k][0], y1); g.lineTo(L[k + 1][0], y2); g.stroke(); } for (const [x, ys] of L) for (const y of ys) dot(g, x, y, 26); }),
+  sample((g, S) => { // Toskr: the logo, two brackets around the T (from assets/img/toskr-mark.svg)
+    g.save(); g.translate(S * .03, S * .03); g.scale(S * .0094, S * .0094); g.lineWidth = 6.9; g.lineJoin = 'miter';
+    g.stroke(new Path2D('M32.5 8.4L3.8 24.1V75.6L32.5 92.2M67.5 8.4L96.2 24.1V75.6L67.5 92.2'));
+    g.fill(new Path2D('M25.6 30.9H73.1V42.8H59.1V78L50 87L41 78V42.8H25.6Z')); g.restore(); }),
 ];
 const px = new Float32Array(N), py = new Float32Array(N), vx = new Float32Array(N), vy = new Float32Array(N), pz = new Float32Array(N), ps = new Float32Array(N), pc = new Uint8Array(N);
 for (let i = 0; i < N; i++) { px[i] = Math.random() * W; py[i] = Math.random() * H; pz[i] = Math.random() * 2 - 1; ps[i] = .8 + Math.random() * 1.9; pc[i] = Math.random() * 10 < 5 ? 0 : Math.random() * 10 < 5 ? 1 : Math.random() * 10 < 6 ? 2 : 3; }
