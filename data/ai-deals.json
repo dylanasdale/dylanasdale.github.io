@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-12T00:22:40.536Z",
- "contentHash": "2d8fbec81b1981ba",
+ "updatedAt": "2026-12-12T05:15:03.012Z",
+ "contentHash": "0a796de748dc12ce",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -70,6 +70,40 @@
    "source": "The Tech Buzz",
    "firstSeenAt": "2026-12-04T17:34:01.290Z",
    "publishedAt": "2026-12-04T17:00:47.000Z"
+  },
+  {
+   "id": "185be850358ee26c063e",
+   "kind": "deal",
+   "title": "Perfai Security: lifetime deal — $79",
+   "summary": "Find and fix broken access controls in your Replit / Claude Code (and other AI-coded) apps Rated 4.0/5 by 1 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/perfai-security/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 79,
+   "originalPrice": 948,
+   "value": "$79",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-12-12T00:22:57.133Z",
+   "publishedAt": null
+  },
+  {
+   "id": "882afea824f8329b81cb",
+   "kind": "deal",
+   "title": "Cancel your AI subscriptions and get lifetime access to dozens of models for $70 with this Cyber Monday deal",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNQ25Tc0trUFdTZXpYSklfLW9XSF9nbTV3ZGcyMWdFTklUZlVlR3RsZWRnaE1MNkxYNC1WNWdxX0ZNT2RVRVlaaHBQTDF4a0h6RzBsVEo3ZnJLYklTLTcyMUtUSEU5WEp5eHp4WlVpeVhVT2JyOXUwbVJpakxBcWFUQlBlQkVnNG4zSVlvaEdBMTBOOWh5aFUtU3ZFYUxyZnBTZDBLb2wyRnNoc0tjaDBrRVUyWUFweUpfT19FaWtkb3lhY09mN3dpUkRIN0xNUnpBbGNJVGxiSXRrWFVHd2k0N2tReWc2SkhKbGZFdUxPSDRVc2FlUGQwaWpYbjh4czQ5TEdHbi0tMDBKZWYwajRid21WaHJiUmloclM0?oc=5",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": null,
+   "originalPrice": null,
+   "value": "$70",
+   "vendor": null,
+   "approval": null,
+   "source": "Dailyhunt",
+   "firstSeenAt": "2026-12-12T00:22:57.133Z",
+   "publishedAt": "2026-12-11T23:59:26.000Z"
   },
   {
    "id": "de555f25e6aa0b48a9e2",
@@ -567,6 +601,23 @@
  ],
  "free": [
   {
+   "id": "d1aeac3aa43c505c1fa3",
+   "kind": "deal",
+   "title": "OpenAI and Others Offer Customers Up to $50,000 in Free Credits to Test AI for Cybersecurity",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcGd2M3A1Y09mNHBZdVhkaTBJMUhmVWpiVWdRc05CQUJKdGNJNktETGlUUU9EOXR4X1YzQWZRVGZPcUQ3Z0VNUDRkZV9JUE5sQ20yV1lqSDc5MUluX1pKTzY4U19NRTNlRE1YSm15YW9pRHhpdm12UFh0UzhpSUJVemVQbmNzcHlWYWt3?oc=5",
+   "offerType": "credits",
+   "offerTypeLabel": "Credits",
+   "price": null,
+   "originalPrice": null,
+   "value": "$50,000",
+   "vendor": null,
+   "approval": null,
+   "source": "Wisevoter",
+   "firstSeenAt": "2026-12-12T03:24:28.645Z",
+   "publishedAt": "2026-12-12T03:05:00.000Z"
+  },
+  {
    "id": "69596bee6c2c105d1452",
    "kind": "deal",
    "title": "Claude now has an Apple Watch app, and it works on the free plan",
@@ -752,6 +803,23 @@
    "source": "TechRadar",
    "firstSeenAt": "2026-11-26T19:57:27.796Z",
    "publishedAt": "2026-11-26T13:51:06.000Z"
+  },
+  {
+   "id": "4ce658c97653799e9df4",
+   "kind": "deal",
+   "title": "Gemini Omni Flash Video Model: Price, Free Access, Limits",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2ZjZ6V0pJeWpmeEQwQkZRU1BWdjdvdlBHMDMxaUE2aEl0azhJaHdIZWU0Qjd2RUhnOFFDWFdsd25KZDdGMmJQeldzMGNOY0E?oc=5",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "Fello AI",
+   "firstSeenAt": "2026-12-12T00:22:57.133Z",
+   "publishedAt": "2026-12-08T08:00:00.000Z"
   },
   {
    "id": "bdd036a85b7f40aca5ed",
