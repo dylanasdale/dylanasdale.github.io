@@ -1,4 +1,4 @@
-// Homepage animations: WebGL background, particle sculpture, cursor, tilt cards, scroll effects and the voice player.
+// Homepage animations: WebGL background, particle sculpture, cursor, tilt cards and scroll effects.
 (() => {
 'use strict';
 const $ = (s, r = document) => r.querySelector(s);
@@ -73,7 +73,7 @@ function drawGL(t) {
 /* =============== 2. Particle sculpture: morphs between shapes, scatters from the pointer =============== */
 const fx = $('#fx'), ctx = fx.getContext('2d');
 const N = W < 700 ? 1500 : 3400;
-const LABELS = ['Asdale Dynamics', 'Sidequest · concept', 'Orrery · concept', 'Voice for AI agents', 'Toskr'];
+const LABELS = ['Asdale Dynamics', 'Sidequest · concept', 'Orrery · concept', 'Toskr'];
 function sample(draw) {
   const S = 400, c = document.createElement('canvas'); c.width = c.height = S;
   const g = c.getContext('2d'); g.fillStyle = g.strokeStyle = '#fff'; g.lineCap = g.lineJoin = 'round'; draw(g, S);
@@ -97,31 +97,28 @@ const SHAPES = [
     g.save(); g.translate(200, 200); g.rotate(-.25); g.lineWidth = 6;
     [[180, 66], [126, 46], [72, 27]].forEach(([rx, ry]) => { g.beginPath(); g.ellipse(0, 0, rx, ry, 0, 0, 7); g.stroke(); });
     dot(g, 0, 0, 34); dot(g, 150, -36, 20); dot(g, -118, 22, 16); dot(g, 60, 30, 12); g.restore(); }),
-  sample((g) => { const hs = [50, 110, 190, 130, 250, 330, 210, 290, 160, 230, 120, 80, 40]; hs.forEach((h, i) => { const x = 22 + i * 28; g.beginPath(); g.roundRect(x, 200 - h / 2, 18, h, 9); g.fill(); }); }),
   sample((g) => { const L = [[70, [110, 200, 290]], [200, [70, 157, 243, 330]], [330, [110, 200, 290]]]; g.lineWidth = 4; for (let k = 0; k < 2; k++) for (const y1 of L[k][1]) for (const y2 of L[k + 1][1]) { g.beginPath(); g.moveTo(L[k][0], y1); g.lineTo(L[k + 1][0], y2); g.stroke(); } for (const [x, ys] of L) for (const y of ys) dot(g, x, y, 26); }),
 ];
 const px = new Float32Array(N), py = new Float32Array(N), vx = new Float32Array(N), vy = new Float32Array(N), pz = new Float32Array(N), ps = new Float32Array(N), pc = new Uint8Array(N);
 for (let i = 0; i < N; i++) { px[i] = Math.random() * W; py[i] = Math.random() * H; pz[i] = Math.random() * 2 - 1; ps[i] = .8 + Math.random() * 1.9; pc[i] = Math.random() * 10 < 5 ? 0 : Math.random() * 10 < 5 ? 1 : Math.random() * 10 < 6 ? 2 : 3; }
 const COLORS = ['#ff3fa4', '#ff8cc6', '#b06bff', '#ffffff'];
-let shape = 0, cycle = 0, cycleAt = 0, hoverShape = null, voiceIn = false, fxScale = 1;
+let shape = 0, cycle = 0, cycleAt = 0, hoverShape = null, fxScale = 1;
 const cap = $('.shape-cap');
-const levels = new Float32Array(13);
 function sizeFX() { fxScale = Math.min(devicePixelRatio || 1, 2); fx.width = Math.round(W * fxScale); fx.height = Math.round(H * fxScale); }
 function burst(x, y) { for (let i = 0; i < N; i++) { const dx = px[i] - x, dy = py[i] - y, d = Math.hypot(dx, dy) + 1; if (d < 380) { const f = (1 - d / 380) * 26; vx[i] += dx / d * f; vy[i] += dy / d * f; } } }
 function setShape(k) { if (k === shape) return; shape = k; for (let i = 0; i < N; i++) { vx[i] += (Math.random() - .5) * 14; vy[i] += (Math.random() - .5) * 14; } }
 function drawFX(t) {
   const p = clamp(scrollY / (H * .8), 0, 1), mobile = W < 900;
   if (t - cycleAt > 4.6) { cycleAt = t; cycle = (cycle + 1) % SHAPES.length; }
-  setShape(hoverShape ?? (voiceIn ? 3 : p < .6 ? cycle : 0));
+  setShape(hoverShape ?? (p < .6 ? cycle : 0));
   const cx = lerp(mobile ? W * .5 : W * .76, W * .5, p), cy = lerp(mobile ? H * .8 : H * .5, H * .5, p) - (mobile ? 0 : scrollY * .12 * (1 - p));
   const R = lerp(mobile ? Math.min(W * .3, H * .15) : Math.min(W * .19, H * .32), Math.min(W, H) * .4, p);
   const mxn = (mouse.sx / W - .5) * 2, myn = (mouse.sy / H - .5) * 2;
   const ay = mxn * .7 + Math.sin(t * .5) * .22, ax = myn * .45 + Math.cos(t * .37) * .12;
   const ca = Math.cos(ay), sa = Math.sin(ay), cb = Math.cos(ax), sb = Math.sin(ax);
-  const T = SHAPES[shape], wave = shape === 3 && playing, mx = mouse.sx, my = mouse.sy, RR = mobile ? 90 : 150;
+  const T = SHAPES[shape], mx = mouse.sx, my = mouse.sy, RR = mobile ? 90 : 150;
   for (let i = 0; i < N; i++) {
     let sx = T[i * 2], sy = T[i * 2 + 1]; const z = pz[i] * .22;
-    if (wave) sy *= .35 + 2.2 * levels[clamp((sx + .95) / 1.9 * 13 | 0, 0, 12)];
     const x3 = sx * ca + z * sa, d3 = -sx * sa + z * ca, y3 = sy * cb + d3 * sb, pers = 1 / (1 - (d3 * cb - sy * sb) * .28);
     const tx = cx + x3 * R * pers, ty = cy + y3 * R * pers;
     vx[i] += (tx - px[i]) * .05 + (Math.random() - .5) * .12; vy[i] += (ty - py[i]) * .05 + (Math.random() - .5) * .12;
@@ -188,8 +185,7 @@ for (const el of $$('.tilt')) {
 /* =============== 5. Scroll: reveals, marquee, lit words, nav, progress =============== */
 const io = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('in'); $$('[data-scramble]', e.target).forEach((s) => scramble(s)); io.unobserve(e.target); } }, { threshold: .18 });
 $$('[data-reveal], [data-inview]').forEach((el) => io.observe(el));
-new IntersectionObserver((es) => { voiceIn = es[0].isIntersecting; }, { threshold: .45 }).observe($('#voice-sec'));
-const ITEMS = ['Toskr', 'Sidequest', 'Orrery', 'Voice for AI agents', 'RN-founded', 'Local-first AI', 'Avon, Indiana', 'In development', 'Big ideas', 'Bootstrapped'];
+const ITEMS = ['Toskr', 'Sidequest', 'Orrery', 'RN-founded', 'Local-first AI', 'Avon, Indiana', 'In development', 'Big ideas', 'Bootstrapped'];
 const tracks = $$('.track').map((el, k) => { const html = ITEMS.map((s, i) => `<span class="${(i + k) % 2 ? 'o' : ''}">${s}</span><span class="s">✦</span>`).join(''); el.innerHTML = html + html + html + html; return { el, dir: +el.dataset.dir, off: 0, half: 0 }; });
 function sizeTracks() { for (const tr of tracks) tr.half = tr.el.scrollWidth / 4; }
 function drawTracks() { for (const tr of tracks) { tr.off += (1.1 + Math.abs(scrollVel) * .55) * tr.dir * (scrollVel < -1 ? -1 : 1); const o = ((tr.off % tr.half) + tr.half) % tr.half; tr.el.style.transform = `translate3d(${-o}px, 0, 0) skewX(${clamp(scrollVel * -.35, -14, 14)}deg)`; } }
@@ -201,34 +197,7 @@ const nav = $('.nav'), bar = $('.progress');
 const wm = $('#wordmark'); const wml = [...'ASDALE DYNAMICS'].map((ch) => { const s = document.createElement('span'); s.textContent = ch; if (ch === ' ') s.style.width = '.22em'; wm.append(s); return { el: s, y: 0, f: 0 }; });
 function drawWordmark(t) { const b = wm.getBoundingClientRect(); if (b.top > H || b.bottom < 0) return; wml.forEach((l, i) => { const r = l.el.getBoundingClientRect(), d = Math.abs(r.left + r.width / 2 - mouse.sx), near = Math.abs(mouse.sy - (r.top + r.height / 2)) < r.height ? Math.max(0, 1 - d / (W * .16)) : 0; l.f = lerp(l.f, near, .12); l.y = lerp(l.y, -near * 34 + Math.sin(t * 1.6 + i * .5) * 5, .12); l.el.style.transform = `translateY(${l.y.toFixed(2)}px)`; l.el.style.color = `rgb(255 63 164 / ${l.f.toFixed(3)})`; l.el.style.textShadow = l.f > .05 ? `0 0 ${Math.round(l.f * 60)}px rgb(255 63 164 / ${(l.f * .8).toFixed(2)})` : ''; }); }
 
-/* =============== 6. Voice player: the ring and the particle bars follow the audio =============== */
-const clip = $('#clip'), playBtn = $('#play'), playLabel = $('#playlabel'), ringC = $('#ring'), rctx = ringC.getContext('2d');
-let playing = false, analyser = null, freq = null;
-playBtn.addEventListener('click', async () => {
-  if (playing) { clip.pause(); return; }
-  try { if (!analyser) { const AC = window.AudioContext || window.webkitAudioContext; const ac = new AC(); const src = ac.createMediaElementSource(clip); analyser = ac.createAnalyser(); analyser.fftSize = 256; analyser.smoothingTimeConstant = .78; src.connect(analyser); analyser.connect(ac.destination); freq = new Uint8Array(analyser.frequencyBinCount); clip._ac = ac; } await clip._ac.resume(); } catch (err) { analyser = null; }
-  clip.currentTime = 0; clip.play();
-});
-clip.addEventListener('play', () => { playing = true; playLabel.textContent = 'Stop'; });
-for (const ev of ['pause', 'ended']) clip.addEventListener(ev, () => { playing = false; playLabel.textContent = 'Play'; });
-function drawRing(t) {
-  const b = ringC.getBoundingClientRect(); if (b.bottom < 0 || b.top > H) return;
-  const dpr = Math.min(devicePixelRatio || 1, 2), S = Math.round(b.width * dpr); if (ringC.width !== S) ringC.width = ringC.height = S;
-  if (playing && analyser) analyser.getByteFrequencyData(freq);
-  for (let i = 0; i < 13; i++) { const v = playing ? (analyser ? freq[2 + i * 3] / 255 : .35 + .3 * Math.sin(t * 9 + i * 1.3)) : .18 + .08 * Math.sin(t * 2 + i * .6); levels[i] = lerp(levels[i], v, .3); }
-  const c = S / 2, r0 = S * .2, ang = Math.atan2(mouse.sy - (b.top + b.height / 2), mouse.sx - (b.left + b.width / 2)), near = clamp(1 - Math.hypot(mouse.sx - b.left - b.width / 2, mouse.sy - b.top - b.height / 2) / (b.width * 1.1), 0, 1);
-  rctx.clearRect(0, 0, S, S); rctx.lineCap = 'round'; const BARS = 96;
-  for (let i = 0; i < BARS; i++) {
-    const a = i / BARS * Math.PI * 2 - Math.PI / 2, k = Math.min(i, BARS - i) / (BARS / 2);
-    let v = playing && analyser ? freq[2 + Math.round(k * 52)] / 255 : playing ? .3 + .3 * Math.abs(Math.sin(t * 8 + i * .7)) : .1 + .07 * Math.sin(t * 2.2 + i * .45);
-    let da = Math.abs(a - ang); da = Math.min(da, Math.PI * 2 - da, Math.abs(a + Math.PI * 2 - ang)); v += Math.max(0, 1 - da / .9) * .38 * near;
-    const len = S * (.03 + v * .24), x0 = c + Math.cos(a) * r0, y0 = c + Math.sin(a) * r0, x1 = c + Math.cos(a) * (r0 + len), y1 = c + Math.sin(a) * (r0 + len);
-    const g = rctx.createLinearGradient(x0, y0, x1, y1); g.addColorStop(0, 'rgba(255,63,164,.95)'); g.addColorStop(1, 'rgba(176,107,255,0)');
-    rctx.strokeStyle = g; rctx.lineWidth = S * .008; rctx.beginPath(); rctx.moveTo(x0, y0); rctx.lineTo(x1, y1); rctx.stroke();
-  }
-}
-
-/* =============== 7. One loop drives everything =============== */
+/* =============== 6. One loop drives everything =============== */
 function resize() { W = innerWidth; H = innerHeight; sizeGL(); sizeFX(); sizeTracks(); if (lettersReady) measureLetters(); }
 addEventListener('resize', resize); resize();
 let prevY = 0;
@@ -236,7 +205,7 @@ function tick(ms) {
   const t = ms / 1000, c0 = performance.now();
   scrollY = window.scrollY; scrollVel = lerp(scrollVel, scrollY - lastScroll, .2); lastScroll = scrollY;
   mouse.sx = lerp(mouse.sx, mouse.x, .14); mouse.sy = lerp(mouse.sy, mouse.y, .14);
-  drawGL(t); drawFX(t); drawLetters(); drawMagnets(); drawTracks(); drawWords(); drawWordmark(t); drawRing(t);
+  drawGL(t); drawFX(t); drawLetters(); drawMagnets(); drawTracks(); drawWords(); drawWordmark(t);
   rx = lerp(rx, mouse.x, .2); ry = lerp(ry, mouse.y, .2);
   ring.style.transform = `translate(${rx}px, ${ry}px)`; cdot.style.transform = `translate(${mouse.x}px, ${mouse.y}px)`;
   bar.style.transform = `scaleX(${clamp(scrollY / (document.documentElement.scrollHeight - H), 0, 1)})`;
