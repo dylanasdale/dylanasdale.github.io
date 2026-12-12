@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-12T11:15:03.056Z",
- "contentHash": "cd8f5469ec64c741",
+ "updatedAt": "2026-12-12T17:15:02.623Z",
+ "contentHash": "3de1293f06acab67",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -599,6 +599,23 @@
    "source": "Wisevoter",
    "firstSeenAt": "2026-12-12T03:24:28.645Z",
    "publishedAt": "2026-12-12T03:05:00.000Z"
+  },
+  {
+   "id": "0b39abb87480ecc1de4d",
+   "kind": "deal",
+   "title": "ChatGPT for Clinicians: Free Access, HIPAA and Limits",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tYVVtSzlzdGJCOXNMMTdLNURMa0NNTUVLZ2tnd2FuOG5ERHBNTmVzSXZ6Zk1nQjdINmFuTHhUNXc3SHJTd21OVUFZRnVxR21GWWw5czFB?oc=5",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "Fello AI",
+   "firstSeenAt": "2026-12-12T12:29:07.287Z",
+   "publishedAt": "2026-12-12T06:11:22.000Z"
   },
   {
    "id": "69596bee6c2c105d1452",
