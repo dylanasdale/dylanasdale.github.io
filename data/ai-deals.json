@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-13T21:41:22.559Z",
- "contentHash": "730f9b1663c1d0fc",
+ "updatedAt": "2026-12-14T05:15:02.234Z",
+ "contentHash": "41528ac0605eeb17",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -341,6 +341,23 @@
    "approval": null,
    "source": "AppSumo",
    "firstSeenAt": "2026-10-28T17:09:43.382Z",
+   "publishedAt": null
+  },
+  {
+   "id": "841ca735dec2bca1c077",
+   "kind": "deal",
+   "title": "Soku: lifetime deal — $59",
+   "summary": "Use this AI marketing agent to manage Meta, Google, and TikTok ads with guardrails you set Rated 3.7/5 by 3 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/soku/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 59,
+   "originalPrice": 199,
+   "value": "$59",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-10-22T14:35:11.982Z",
    "publishedAt": null
   },
   {
