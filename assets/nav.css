@@ -34,7 +34,6 @@
 .navx .top-nav a[aria-current="page"], .navx .top-nav a[aria-current="page"]:hover { color: var(--pink); background: none; box-shadow: none; }
 .navx .top-nav a[aria-current="page"]::after { content: 'Here'; align-self: center; margin-left: auto; padding: 5px 9px; border-radius: 999px; background: var(--pink-bg); color: var(--pink-soft); font: 600 10px/1 var(--body); font-style: normal; letter-spacing: .18em; text-transform: uppercase; white-space: nowrap; }
 @media (hover: hover) {
-  .navx .top-nav:has(a:hover) a:not(:hover) { opacity: .4; }
   .navx .top-nav a:hover, .navx .top-nav a:focus-visible { color: var(--pink); font-style: italic; }
   .navx .top-nav a:hover > span { transform: translateX(.3em); }
 }
