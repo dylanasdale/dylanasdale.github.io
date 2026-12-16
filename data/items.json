@@ -168,7 +168,7 @@
       "tag": "Free",
       "free": true,
       "title": "OpenCode Small Projects",
-      "subtitle": "Small tools, guides and apps built with OpenCode, the open-source AI coding agent, during free model periods. Every one is public on GitHub.",
+      "subtitle": "Small tools, guides and apps built with OpenCode, the open-source AI coding agent. Every one is public on GitHub.",
       "meta": "Built with OpenCode",
       "listFrom": "freebuilds",
       "links": [
@@ -180,7 +180,7 @@
       "tag": "Free",
       "free": true,
       "title": "Kilo Small Projects",
-      "subtitle": "Small tools, guides and apps built with Kilo Code, the open-source AI coding agent, during free model periods. Every one is public on GitHub.",
+      "subtitle": "Small tools, guides and apps built with Kilo Code, the open-source AI coding agent. Every one is public on GitHub.",
       "meta": "Built with Kilo Code",
       "listFrom": "kilobuilds",
       "links": [
