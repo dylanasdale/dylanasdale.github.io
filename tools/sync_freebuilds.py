@@ -14,7 +14,7 @@ What it does for each org (safe to run any time; it only commits when something 
     inside that org's card in projects/index.html, plus that card's "Show all N projects" count.
   * Commits as Dylan Asdale and pushes to main.
 
-Run from anywhere:  python3 tools/sync_freebuilds.py [--org opencode|kilo|all] [--dry-run] [--no-push] [--no-wait]
+Run from anywhere:  python3 tools/sync_freebuilds.py [--org opencode|kilo|qoder|all] [--dry-run] [--no-push] [--no-wait]
   --org      which org to sync (default: all; FREEBUILDS_ORG=<GitHub org name> also selects one)
   --no-wait  turn Pages on for new repos but do not wait for them to go live (for big first imports);
              a later run adds their "Open it" buttons
@@ -35,6 +35,8 @@ SOURCES = {
                  "built": "Built with OpenCode", "name": "OpenCode Small Projects"},
     "kilo": {"org": "Kilo-Projects-AtlasRearden8", "list": "kilobuilds", "card": "kilo-small-projects",
              "built": "Built with Kilo Code", "name": "Kilo Small Projects"},
+    "qoder": {"org": "Qoder-Projects-AtlasRearden8", "list": "qoderbuilds", "card": "qoder-small-projects",
+              "built": "Built with Qoder", "name": "Qoder Small Projects"},
 }
 DRY = "--dry-run" in sys.argv
 NO_PUSH = "--no-push" in sys.argv
