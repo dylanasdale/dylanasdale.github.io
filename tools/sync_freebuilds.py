@@ -14,7 +14,7 @@ What it does for each org (safe to run any time; it only commits when something 
     inside that org's card in projects/index.html, plus that card's "Show all N projects" count.
   * Commits as Dylan Asdale and pushes to main.
 
-Run from anywhere:  python3 tools/sync_freebuilds.py [--org opencode|kilo|qoder|all] [--dry-run] [--no-push] [--no-wait]
+Run from anywhere:  python3 tools/sync_freebuilds.py [--org opencode|kilo|qoder|cline|copilot|kiro|antigravity|all] [--dry-run] [--no-push] [--no-wait]
   --org      which org to sync (default: all; FREEBUILDS_ORG=<GitHub org name> also selects one)
   --no-wait  turn Pages on for new repos but do not wait for them to go live (for big first imports);
              a later run adds their "Open it" buttons
@@ -37,6 +37,14 @@ SOURCES = {
              "built": "Built with Kilo Code", "name": "Kilo Small Projects"},
     "qoder": {"org": "Qoder-Projects-AtlasRearden8", "list": "qoderbuilds", "card": "qoder-small-projects",
               "built": "Built with Qoder", "name": "Qoder Small Projects"},
+    "cline": {"org": "Cline-Projects-AtlasRearden8", "list": "clinebuilds", "card": "cline-small-projects",
+             "built": "Built with Cline", "name": "Cline Small Projects"},
+    "copilot": {"org": "Copilot-Projects-AtlasRearden8", "list": "copilotbuilds", "card": "copilot-small-projects",
+             "built": "Built with GitHub Copilot", "name": "GitHub Copilot Small Projects"},
+    "kiro": {"org": "Kiro-Projects-AtlasRearden8", "list": "kirobuilds", "card": "kiro-small-projects",
+             "built": "Built with Kiro", "name": "Kiro Small Projects"},
+    "antigravity": {"org": "Antigravity-Projects-AtlasRearden8", "list": "antigravitybuilds", "card": "antigravity-small-projects",
+             "built": "Built with Google Antigravity", "name": "Google Antigravity Small Projects"},
 }
 DRY = "--dry-run" in sys.argv
 NO_PUSH = "--no-push" in sys.argv
@@ -185,7 +193,8 @@ def render_fallbacks(src_cfg, items):
         rows = "\n".join(row_html(i) for i in items)
         new = re.sub(rf"(<!-- {key}:start -->\n?).*?(<!-- {key}:end -->)",
                      lambda m: m.group(1) + rows + "\n" + m.group(2), src, flags=re.S)
-        new = re.sub(rf'(id="{card}".*?Show all )\d+( projects)', rf"\g<1>{len(items)}\g<2>", new, count=1, flags=re.S)
+        label = "Show the 1 project" if len(items) == 1 else f"Show all {len(items)} projects"
+        new = re.sub(rf'(id="{card}".*?)Show (?:all \d+ projects|the 1 project)', rf"\g<1>{label}", new, count=1, flags=re.S)
         if new != src:
             changed.append(path)
             if not DRY:
