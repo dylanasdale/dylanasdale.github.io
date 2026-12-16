@@ -46,7 +46,7 @@
   </section>
 </main>
 <footer class="wrap foot">
-  <p>© 2026 Dylan Asdale</p>
+  <p>Dylan Asdale</p>
   <nav aria-label="Footer"><a href="/books/">Books</a><a href="/free-guides/">Free Guides</a><a href="/projects/">Projects</a><a href="/brand/">Brand</a><a href="/company/">Company</a><a href="/connect/">Connect</a></nav>
   <p class="foot-sitemap"><a href="/sitemap/">Sitemap</a></p>
 </footer>
