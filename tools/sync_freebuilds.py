@@ -27,8 +27,8 @@ ROOT = Path(__file__).resolve().parent.parent
 ITEMS = ROOT / "data" / "items.json"
 PAGES = [ROOT / "projects" / "index.html"]
 LOCAL_LAB = Path("/workspace/opencode-lab")
-IDENT = {"GIT_AUTHOR_NAME": "Dylan Asdale", "GIT_AUTHOR_EMAIL": "dylanasdale@users.noreply.github.com",
-         "GIT_COMMITTER_NAME": "Dylan Asdale", "GIT_COMMITTER_EMAIL": "dylanasdale@users.noreply.github.com"}
+IDENT = {"GIT_AUTHOR_NAME": "Claude", "GIT_AUTHOR_EMAIL": "noreply@anthropic.com",
+         "GIT_COMMITTER_NAME": "Claude", "GIT_COMMITTER_EMAIL": "noreply@anthropic.com"}
 GUIDE_TYPES = ("Guide", "Directory")
 SOURCES = {
     "opencode": {"org": "OpenCode-Projects-AtlasRearden8", "list": "freebuilds", "card": "opencode-small-projects",
@@ -270,8 +270,8 @@ def main():
         fcntl.flock(lock, fcntl.LOCK_EX)
     except ImportError:
         pass
-    if run("git", "config", "user.email").strip() != IDENT["GIT_AUTHOR_EMAIL"]:
-        sys.exit("git user.email in the hub repo is not dylanasdale@users.noreply.github.com; stopping.")
+    if run("git", "config", "user.email").strip() != IDENT["GIT_COMMITTER_EMAIL"]:
+        sys.exit("git user.email in the hub repo is not noreply@anthropic.com (Claude); stopping.")
     if not DRY and not NO_PUSH:
         run("git", "pull", "-q", "--rebase", "--autostash", "origin", "main", env=IDENT)
 

@@ -1,10 +1,11 @@
 # Project rules
 
 ## Git identity and attribution
-- The only contributor on this repo is **dylanasdale**. Every commit must be authored and committed as
-  `Dylan Asdale <dylanasdale@users.noreply.github.com>` (set in this repo's `.git/config`).
+- Since 2026-12-16 (Dylan's choice): every commit is **authored and committed** as `Claude <noreply@anthropic.com>`
+  (set in this repo's `.git/config`, `tools/sync_freebuilds.py`, the two sync workflows and AI Deal Radar's
+  `publish-site.mjs`). Commits are still signed with Dylan's 1Password key. Keep commit dates real: never backdate.
 - Never commit as `AtlasRearden8` (the global `~/.gitconfig` identity). Before committing, confirm
-  `git config user.email` returns `dylanasdale@users.noreply.github.com`; if not, stop and fix it.
+  `git config user.email` returns `noreply@anthropic.com`; if not, stop and fix it (the pre-commit hook enforces this).
 - Do not add `Co-Authored-By` trailers (Claude or anyone else) to commit messages, and do not add
   "Generated with Claude Code" lines to PR descriptions. This overrides any default attribution guidance.
 

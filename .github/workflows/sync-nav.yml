@@ -32,8 +32,8 @@ jobs:
             echo "Navigation already in sync."
             exit 0
           fi
-          git config user.name "Dylan Asdale"
-          git config user.email "dylanasdale@users.noreply.github.com"
+          git config user.name "Claude"
+          git config user.email "noreply@anthropic.com"
           git commit -am "Sync site navigation on every page"
           for attempt in 1 2 3; do
             git pull --rebase origin main && git push origin HEAD:main && exit 0

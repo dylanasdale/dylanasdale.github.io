@@ -28,6 +28,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name "Dylan Asdale"
-          git config user.email "dylanasdale@users.noreply.github.com"
+          git config user.name "Claude"
+          git config user.email "noreply@anthropic.com"
           python3 tools/sync_freebuilds.py --no-wait
