@@ -30,7 +30,7 @@ TOP_NAV = [
     ("/connect/", "Contact"),
     ("/ai-tools/", "AI Tools"),
     # Keep /ai-deals/ in the top nav: AI Deal Radar's publish-site.mjs stops with an error without it.
-    ("/ai-deals/", "Free/Discounted AI Deals"),
+    ("/ai-deals/", "AI Deal Radar"),
 ]
 FOOTER_NAV = [
     ("/company/", "Company"),
@@ -38,7 +38,7 @@ FOOTER_NAV = [
     ("/about/", "About"),
     ("/connect/", "Contact"),
     ("/ai-tools/", "AI Tools"),
-    ("/ai-deals/", "Free/Discounted AI Deals"),
+    ("/ai-deals/", "AI Deal Radar"),
     ("/free-guides/", "Free Guides"),
     ("/books/", "Books"),
     ("/projects/", "Projects"),
