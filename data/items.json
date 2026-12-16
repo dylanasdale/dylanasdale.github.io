@@ -186,6 +186,18 @@
       "links": [
         { "label": "Browse on GitHub", "href": "https://github.com/Kilo-Projects-AtlasRearden8", "primary": true }
       ]
+    },
+    {
+      "id": "qoder-small-projects",
+      "tag": "Free",
+      "free": true,
+      "title": "Qoder Small Projects",
+      "subtitle": "Small tools, guides and apps built with Qoder, the AI coding agent. Every one is public on GitHub.",
+      "meta": "Built with Qoder",
+      "listFrom": "qoderbuilds",
+      "links": [
+        { "label": "Browse on GitHub", "href": "https://github.com/Qoder-Projects-AtlasRearden8", "primary": true }
+      ]
     }
   ],
   "freebuilds": [
@@ -12307,6 +12319,172 @@
         {
           "label": "View on GitHub",
           "href": "https://github.com/Kilo-Projects-AtlasRearden8/broken-link-checker-cli",
+          "primary": true
+        }
+      ]
+    }
+  ],
+  "qoderbuilds": [
+    {
+      "id": "ai-for-nurses-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI for Nurses and Healthcare Workers",
+      "subtitle": "A safety-first field guide to using generative AI for documentation support, studying, patient education drafts, communication, and administrative work — with explicit limits for what must stay in human hands.",
+      "meta": "Guide · Free · Built with Qoder",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Qoder-Projects-AtlasRearden8/ai-for-nurses-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-ai-tools-mega-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Free AI Tools Mega Guide",
+      "subtitle": "A plain-English, local-first guide to 169 genuinely free and free-tier AI tools across 11 practical categories.",
+      "meta": "Guide · Free · Built with Qoder",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Qoder-Projects-AtlasRearden8/free-ai-tools-mega-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-stuff-finder-app",
+      "tag": "Free",
+      "free": true,
+      "title": "Freebie Finder",
+      "subtitle": "Freebie Finder is a warm, searchable directory of free AI tools, courses, software, printables, and real-world assistance programs.",
+      "meta": "Directory · Free · Built with Qoder",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Qoder-Projects-AtlasRearden8/free-stuff-finder-app",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-ai-courses-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Learn AI for Free",
+      "subtitle": "This project ships the same guide twice, from one source of truth:",
+      "meta": "Guide · Free · Built with Qoder",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Qoder-Projects-AtlasRearden8/free-ai-courses-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "kdp-listing-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "KDP Listing Kit",
+      "subtitle": "Publishing a book is hard enough.",
+      "meta": "Guide · Free · Built with Qoder",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Qoder-Projects-AtlasRearden8/kdp-listing-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "kdp-book-builder",
+      "tag": "Free",
+      "free": true,
+      "title": "KDP Book Builder",
+      "subtitle": "Turn a folder of Markdown chapters into a paperback interior, a Kindle EPUB, and a correctly sized cover wrap — without learning InDesign first.",
+      "meta": "Guide · Free · Built with Qoder",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Qoder-Projects-AtlasRearden8/kdp-book-builder",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-credits-and-trials-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "The Free Tier Field Guide",
+      "subtitle": "Solo founders, authors, students, career changers, and small teams who want to use AI without mistaking a generous trial for a business model.",
+      "meta": "Guide · Free · Built with Qoder",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Qoder-Projects-AtlasRearden8/free-credits-and-trials-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "freebies-for-small-business-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Tools to Run a Small Business / LLC",
+      "subtitle": "This is a complete, plain-English guide to legitimate freebies: free software, free templates, free training, and free government and SBA resources.",
+      "meta": "Guide · Free · Built with Qoder",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Qoder-Projects-AtlasRearden8/freebies-for-small-business-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-agents-mcp-explained",
+      "tag": "Free",
+      "free": true,
+      "title": "Ai Agents Mcp Explained",
+      "meta": "App · Free · Built with Qoder",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Qoder-Projects-AtlasRearden8/ai-agents-mcp-explained",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-trial-tracker-app",
+      "tag": "Free",
+      "free": true,
+      "title": "Trialwise",
+      "subtitle": "A calm, local-first tracker for free trials and the subscriptions you keep.",
+      "meta": "App · Free · Built with Qoder",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Qoder-Projects-AtlasRearden8/free-trial-tracker-app",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-printables-ai-pack",
+      "tag": "Free",
+      "free": true,
+      "title": "The Practical Life Pack",
+      "subtitle": "Twelve free, print-ready printables for using AI well and getting life admin out from underfoot.",
+      "meta": "App · Free · Built with Qoder",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Qoder-Projects-AtlasRearden8/free-printables-ai-pack",
           "primary": true
         }
       ]
