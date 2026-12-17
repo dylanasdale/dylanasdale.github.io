@@ -27,3 +27,13 @@
   colours, fonts, the logo, layout, effects or animations unless Dylan asks for that specific change. A content
   overhaul, new page or "refresh" is not permission to restyle; new pages reuse the existing design as it is.
 - Never delete or rewrite the `design-v1` tag, `design/` folder or `..\design-archive\`.
+
+## Working copies and publishing (since 2026-12-17)
+- The site is **offline** while Dylan reworks it: the repo is private, Pages returns 404, the GitHub sync
+  workflows and AI Deal Radar's publish task are paused. Don't re-enable any of that until Dylan says the site is ready.
+- All rework happens on the **`dev` branch**, which is shared between the desktop and the laptop through GitHub.
+  `git pull` before starting, commit and `git push` when stopping. Pushing `dev` publishes nothing.
+- `main` is the published site. Merge `dev` into `main` only when Dylan says to relaunch.
+- Commit as `Claude <noreply@anthropic.com>` on every machine (`git config user.name/user.email` in the repo).
+- Content rules: AI tools built the products; never write copy implying Dylan works hours, runs things day to day
+  or offers services; never invent customers, revenue, funding or users.
