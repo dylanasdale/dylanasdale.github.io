@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Keeps the desktop and laptop copies in sync through the shared `dev` branch.
 #   pull  (SessionStart hook): fast-forward dev from GitHub.
-#   push  (Stop hook): push dev if it has commits GitHub doesn't.
+#   push  (run by hand when Dylan says to sync): push dev if it has commits GitHub doesn't.
 # Never touches main or any other branch.
 cd "${CLAUDE_PROJECT_DIR:-$(dirname "$0")/..}" || exit 0
 branch=$(git rev-parse --abbrev-ref HEAD 2>/dev/null)
