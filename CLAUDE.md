@@ -32,7 +32,8 @@
 - The site is **offline** while Dylan reworks it: the repo is private, Pages returns 404, the GitHub sync
   workflows and AI Deal Radar's publish task are paused. Don't re-enable any of that until Dylan says the site is ready.
 - All rework happens on the **`dev` branch**, which is shared between the desktop and the laptop through GitHub.
-  `git pull` before starting, commit and `git push` when stopping. Pushing `dev` publishes nothing.
+  This is automatic: a SessionStart hook pulls `dev` and a Stop hook pushes it (`tools/dev-sync.sh`, set in
+  `.claude/settings.json`). So commit finished changes before ending a turn. Pushing `dev` publishes nothing.
 - `main` is the published site. Merge `dev` into `main` only when Dylan says to relaunch.
 - Commit as `Claude <noreply@anthropic.com>` on every machine (`git config user.name/user.email` in the repo).
 - Content rules: AI tools built the products; never write copy implying Dylan works hours, runs things day to day

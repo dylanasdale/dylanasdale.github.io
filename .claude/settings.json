@@ -2,5 +2,33 @@
   "attribution": {
     "commit": "",
     "pr": ""
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "bash",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/tools/dev-sync.sh\" pull",
+            "timeout": 60,
+            "statusMessage": "Pulling dev from GitHub"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "bash",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/tools/dev-sync.sh\" push",
+            "timeout": 60,
+            "statusMessage": "Pushing dev to GitHub"
+          }
+        ]
+      }
+    ]
   }
 }
