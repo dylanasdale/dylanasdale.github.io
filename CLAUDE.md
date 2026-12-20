@@ -29,13 +29,13 @@
 - Never delete or rewrite the `design-v1` tag, `design/` folder or `..\design-archive\`.
 
 ## Working copies and publishing (since 2026-12-17)
-- The site is **offline** while Dylan reworks it: the repo is private, Pages returns 404, the GitHub sync
-  workflows and AI Deal Radar's publish task are paused. Don't re-enable any of that until Dylan says the site is ready.
+- The site is **live** again (relaunched 2026-12-19): the repo is public, Pages serves `main`, and the GitHub sync
+  workflows and AI Deal Radar's publish task are on.
 - All rework happens on the **`dev` branch**, which is shared between the desktop and the laptop through GitHub.
   A SessionStart hook pulls `dev` automatically (`tools/dev-sync.sh pull`, set in `.claude/settings.json`).
   Pushing is NOT automatic: commit locally, and push `dev` only when Dylan says so ("sync up", "push").
-  Pushing `dev` publishes nothing.
-- `main` is the published site. Merge `dev` into `main` only when Dylan says to relaunch.
+  Pushing `dev` publishes nothing to the website (the repo itself is public).
+- `main` is the published site. Merge `dev` into `main` only when Dylan says to publish.
 - Commit as `Claude <noreply@anthropic.com>` on every machine (`git config user.name/user.email` in the repo).
 - Content rules: AI tools built the products; never write copy implying Dylan works hours, runs things day to day
   or offers services; never invent customers, revenue, funding or users.
