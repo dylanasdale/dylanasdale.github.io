@@ -64,6 +64,7 @@ body.ready .loader { clip-path: circle(0% at 50% 50%); visibility: hidden; }
 /* ---------- hero ---------- */
 .hero { position: relative; min-height: 100svh; display: flex; flex-direction: column; justify-content: center; padding-block: 120px 90px; }
 .eyebrow { display: inline-flex; align-items: center; gap: 10px; font: 600 12px/1.4 var(--body); letter-spacing: .22em; text-transform: uppercase; color: var(--pink-soft); }
+.deck-slot { flex: 1 0 auto; display: grid; place-items: center; align-self: stretch; margin-top: -44px; padding-block: 34px; }
 .eyebrow::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--pink); box-shadow: 0 0 0 0 rgb(255 63 164 / .7); animation: ping 1.8s infinite; }
 @keyframes ping { to { box-shadow: 0 0 0 14px rgb(255 63 164 / 0); } }
 h1 { margin-top: 22px; max-width: 64%; font: 700 clamp(46px, 8.4vw, 136px)/.9 var(--display); letter-spacing: -.02em; }

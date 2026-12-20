@@ -1,0 +1,48 @@
+/* "Toskr and NVIDIA" stage on the homepage, and the button that scrolls to it. */
+#nvidia { --g: #76b900; --gl: #b6ff3b; position: relative; isolation: isolate; scroll-margin-top: 10px; }
+#nvidia::before { content: ''; position: absolute; z-index: -2; top: 0; bottom: 0; left: calc(50% - 50vw); width: 100vw; background: radial-gradient(60% 45% at 50% 18%, rgb(118 185 0 / .30), transparent 70%), radial-gradient(45% 40% at 85% 75%, rgb(118 185 0 / .18), transparent 70%), linear-gradient(transparent, #050c02 9%, #050c02 91%, transparent); }
+.nv-field { position: absolute; z-index: -1; top: 0; left: calc(50% - 50vw); width: 100vw; height: 100%; pointer-events: none; }
+#nvidia .eyebrow { color: var(--gl); }
+#nvidia .eyebrow::before { background: var(--gl); }
+#nvidia h2 { font-size: clamp(56px, 10vw, 156px); filter: drop-shadow(0 0 30px rgb(118 185 0 / .55)); }
+#nvidia h2 em { color: var(--gl); }
+#nvidia .btn.primary { background: var(--g); border-color: var(--gl); color: #0b1400; box-shadow: 0 0 44px rgb(118 185 0 / .7); }
+#nvidia .btn.primary::before { background: #fff; }
+.nv-flow { position: relative; margin-top: 38px; height: 540px; border-radius: 28px; border: 1px solid rgb(182 255 59 / .35); background: rgb(4 10 2 / .72); box-shadow: 0 0 80px rgb(118 185 0 / .28), inset 0 0 90px rgb(118 185 0 / .12); overflow: hidden; }
+.nv-flow canvas { display: block; width: 100%; height: 100%; }
+#nvidia .note { border: 1px solid transparent; background: linear-gradient(#081103, #081103) padding-box, conic-gradient(from var(--nva), rgb(118 185 0 / .15), #b6ff3b, rgb(118 185 0 / .15) 35%, rgb(118 185 0 / .15)) border-box; box-shadow: 0 0 34px rgb(118 185 0 / .2); animation: nv-spin 5s linear infinite; animation-delay: calc(var(--i) * -1.6s); }
+#nvidia .note h3 { color: var(--gl); }
+@property --nva { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+@keyframes nv-spin { to { --nva: 360deg; } }
+@media (max-width: 720px) { .nv-flow { height: 640px; } }
+@media (prefers-reduced-motion: reduce) { #nvidia .note { animation: none; } }
+.nv-top { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: center; gap: 24px; }
+.nv-copy .also { margin: 26px 0 30px; }
+#nvidia .nv-copy h2 { font-size: clamp(60px, 9.4vw, 142px); filter: none; }
+#nvidia h2 em, #nvidia h2 em * { background: linear-gradient(100deg, #76b900 20%, #b6ff3b 38%, #fff 50%, #b6ff3b 62%, #76b900 80%) 0 0 / 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: nv-shine 3.6s linear infinite; }
+#nvidia h2 em { filter: drop-shadow(0 0 34px rgb(118 185 0 / .65)); }
+@keyframes nv-shine { from { background-position: 100% 0; } to { background-position: -150% 0; } }
+.nv-chip { display: block; width: 100%; height: 560px; }
+.nv-band { position: relative; left: calc(50% - 50vw); width: 100vw; display: flex; overflow: hidden; margin-top: 34px; padding-block: 16px; border-block: 1px solid rgb(182 255 59 / .3); background: rgb(118 185 0 / .09); box-shadow: 0 0 60px rgb(118 185 0 / .25); transform: rotate(-1.6deg) scale(1.02); }
+.nv-band div { display: flex; flex: none; align-items: center; gap: 30px; padding-right: 30px; white-space: nowrap; font: 700 clamp(28px, 4vw, 56px)/1 var(--display); animation: nv-roll 60s linear infinite; }
+.nv-band span:nth-of-type(even) { color: transparent; -webkit-text-stroke: 1px #b6ff3b; }
+.nv-band b { color: #76b900; font-size: .5em; }
+@keyframes nv-roll { to { transform: translateX(-100%); } }
+@media (max-width: 980px) { .nv-top { grid-template-columns: 1fr; } .nv-chip { height: 400px; } }
+@media (prefers-reduced-motion: reduce) { .nv-band div, #nvidia h2 em, #nvidia h2 em * { animation: none; } }
+/* Top-of-page button: dark glass, lit edge, comets in orbit. */
+.deck-wrap { position: relative; }
+.deck-orbit { position: absolute; left: -44px; top: -44px; width: calc(100% + 88px); height: calc(100% + 88px); pointer-events: none; }
+.deck-banner { position: relative; display: inline-flex; align-items: center; gap: 14px; padding: 15px 16px 15px 20px; border-radius: 999px; text-align: left; text-decoration: none; color: #f4ffe4; font: 600 clamp(14px, 1.5vw, 17px)/1.25 var(--body); letter-spacing: .01em; border: 1px solid rgb(182 255 59 / .28); background: radial-gradient(120px 90px at var(--mx, 50%) var(--my, 0%), rgb(182 255 59 / .28), transparent 70%), linear-gradient(180deg, rgb(24 40 8 / .92), rgb(7 13 3 / .94)); box-shadow: inset 0 1px 0 rgb(228 255 173 / .22), 0 10px 40px rgb(0 0 0 / .45), 0 0 34px rgb(118 185 0 / .28); transition: transform .5s var(--ease), box-shadow .4s; }
+.deck-banner:hover, .deck-banner:focus-visible { box-shadow: inset 0 1px 0 rgb(228 255 173 / .4), 0 14px 46px rgb(0 0 0 / .5), 0 0 60px rgb(142 214 31 / .55); }
+.deck-banner span { background: linear-gradient(100deg, #f4ffe4 40%, #b6ff3b 50%, #f4ffe4 60%) 100% 0 / 280% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: deck-sheen 4.5s ease-in-out infinite; }
+.deck-banner i { flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #8ed61f; color: #0b1400; font: 700 16px/1 var(--body); font-style: normal; }
+.deck-banner:hover i { animation: deck-drop .7s ease-in-out infinite; }
+.deck-chip { flex: none; width: 28px; height: 28px; fill: none; stroke: #b6ff3b; stroke-width: 1.5; stroke-linecap: round; filter: drop-shadow(0 0 5px #76b900); }
+.deck-chip .core { fill: #b6ff3b; stroke: none; animation: deck-core 2s ease-in-out infinite; }
+@keyframes deck-sheen { 0%, 25% { background-position: 100% 0; } 75%, 100% { background-position: 0 0; } }
+@keyframes deck-core { 50% { opacity: .25; } }
+@keyframes deck-drop { 50% { transform: translateY(3px); } }
+@media (prefers-reduced-motion: reduce) { .deck-banner span, .deck-chip .core, .deck-banner i { animation: none !important; } .deck-orbit { display: none; } }
+.nv-deck-wrap { display: table; margin-top: 4px; }
+.deck-banner small { display: block; margin-top: 2px; font: 600 10px/1.3 var(--body); letter-spacing: .2em; text-transform: uppercase; color: #9fce58; -webkit-text-fill-color: #9fce58; }

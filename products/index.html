@@ -89,7 +89,7 @@
         <p class="tag">01 · In development</p>
         <h3 class="item-title">Toskr</h3>
         <p class="sub">A native desktop agent for Windows 11 and Linux. Type what you want done and it works through the apps already on your computer, including ones you pay for, guided by a free AI model running locally or in the cloud. No API key needed, no new AI bills, and every step can be undone.</p>
-        <div class="actions"><a class="btn primary" href="/assets/pdf/toskr-promotional-brief.pdf">Toskr Promotional Brief</a><a class="btn" href="/assets/pdf/toskr-nvidia-inception-deck.pdf">Nvidia Inception</a></div>
+        <div class="actions"><a class="btn primary" href="/assets/pdf/toskr-promotional-brief.pdf">Toskr Promotional Brief</a><a class="btn" href="/assets/pdf/toskr-nvidia-inception-deck.pdf">Inception deck</a></div>
       </div></li>
       <li class="item no-img wide" id="sidequest"><div class="item-text">
         <p class="tag muted">02 · Concept · working title</p>
@@ -102,6 +102,27 @@
         <p class="sub">Fly through everything you have ever made. A private, on-device AI arranges your files, notes, photos and chats into a living 3D galaxy, lights up the path to an answer, and brings back ideas you forgot you had.</p>
       </div></li>
     </ol>
+  </section>
+
+  <section class="section panel" id="nvidia" aria-labelledby="nv">
+    <div class="section-head"><div><h2 id="nv">Toskr and <em>NVIDIA.</em></h2><p class="shelf-note">We are applying to NVIDIA Inception. NVIDIA training, developer tools and cloud credits would go into testing models for Toskr and into local RTX inference.</p></div><a class="more" href="/assets/pdf/toskr-nvidia-inception-deck.pdf">Inception deck →</a></div>
+    <ul class="shelf" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr))">
+      <li class="item no-img"><div class="item-text">
+        <p class="tag">Built</p>
+        <h3 class="item-title">Model router</h3>
+        <p class="sub">Our early command-line router sends each prompt to NVIDIA’s API, uses Nemotron models, and falls back when one is busy.</p>
+      </div></li>
+      <li class="item no-img"><div class="item-text">
+        <p class="tag">In the build</p>
+        <h3 class="item-title">RTX acceleration</h3>
+        <p class="sub">Toskr’s local model runtime has a CUDA build for NVIDIA RTX GPUs. Release testing is still to come.</p>
+      </div></li>
+      <li class="item no-img"><div class="item-text">
+        <p class="tag">Planned</p>
+        <h3 class="item-title">Nemotron on the desktop</h3>
+        <p class="sub">We plan to test Nemotron models as Toskr’s local brain for planning and tool calls.</p>
+      </div></li>
+    </ul>
   </section>
 
   <section class="section panel" aria-labelledby="ideas">

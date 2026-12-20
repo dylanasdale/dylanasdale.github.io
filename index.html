@@ -33,7 +33,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap">
 <link rel="preload" href="/assets/fonts/BluuNext-Bolditalic.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="/assets/home.css?v=10">
+<link rel="stylesheet" href="/assets/home.css?v=14">
+<link rel="stylesheet" href="/assets/nvidia.css?v=6">
 <link rel="stylesheet" href="/assets/nav.css?v=2">
 <script type="application/ld+json">
 {
@@ -108,6 +109,12 @@
 
 <div class="page">
 <header class="hero wrap">
+  <div class="deck-slot"><div class="deck-wrap reveal-up" style="--d:.1s">
+    <canvas class="deck-orbit" aria-hidden="true"></canvas>
+    <a class="deck-banner" href="#nvidia">
+      <svg class="deck-chip" viewBox="0 0 32 32" aria-hidden="true"><path d="M11 2v4M11 26v4M2 11h4M26 11h4M16 2v4M16 26v4M2 16h4M26 16h4M21 2v4M21 26v4M2 21h4M26 21h4"/><rect x="6" y="6" width="20" height="20" rx="4"/><rect class="core" x="11.5" y="11.5" width="9" height="9" rx="2"/></svg>
+      <span>Skip to NVIDIA Inception Deck</span> <i aria-hidden="true">↓</i></a>
+  </div></div>
   <p class="eyebrow reveal-up" style="--d:.2s" data-scramble>RN-founded AI product company · Avon, Indiana</p>
   <h1 id="h1">AI products, built with a <em>nurse's rigor.</em></h1>
   <p class="lede reveal-up" style="--d:1.5s">Asdale Dynamics, LLC is an RN-founded AI product company in Avon, Indiana. We build our own AI products: tools that make AI cheaper to run and more useful to the people who rely on it.</p>
@@ -134,7 +141,7 @@
         <div class="card-copy"><div class="num-row"><span class="num">01</span><img class="card-logo" src="/assets/img/toskr-mark.svg" alt="Toskr logo" width="150" height="150"></div><p class="tag">In development</p>
         <h3>Toskr</h3>
         <p class="sub">A native desktop agent for Windows 11 and Linux. Type what you want done and it works through the apps already on your computer, including ones you pay for, guided by a free AI model running locally or in the cloud. No API key needed, no new AI bills, and every step can be undone.</p>
-        <div class="actions"><a class="btn primary" href="/assets/pdf/toskr-promotional-brief.pdf">Toskr Promotional Brief</a><a class="btn" href="/assets/pdf/toskr-nvidia-inception-deck.pdf">Nvidia Inception</a></div>
+        <div class="actions"><a class="btn primary" href="/assets/pdf/toskr-promotional-brief.pdf">Toskr Promotional Brief</a><a class="btn" href="/assets/pdf/toskr-nvidia-inception-deck.pdf">Inception deck</a></div>
         </div>
         <div class="card-art" aria-hidden="true"><svg viewBox="0 0 320 240">
           <circle class="faint" cx="160" cy="120" r="95"/><circle class="faint" cx="160" cy="120" r="56"/>
@@ -195,12 +202,36 @@
 
   <div class="divider" data-divider="string" aria-hidden="true"><canvas></canvas></div>
 
+  <section class="block wrap" id="nvidia" aria-labelledby="nv">
+    <canvas class="nv-field" aria-hidden="true"></canvas>
+    <div class="nv-top">
+      <div class="nv-copy" data-inview>
+        <p class="eyebrow" data-scramble>Where NVIDIA fits</p><h2 id="nv" data-split>Toskr and <em>NVIDIA.</em></h2>
+        <p class="also">We are applying to NVIDIA Inception. NVIDIA training, developer tools and cloud credits would go into testing models for Toskr and into local RTX inference.</p>
+        <div class="deck-wrap nv-deck-wrap">
+          <canvas class="deck-orbit" aria-hidden="true"></canvas>
+          <a class="deck-banner" href="/assets/pdf/toskr-nvidia-inception-deck.pdf"><svg class="deck-chip" viewBox="0 0 32 32" aria-hidden="true"><path d="M11 2v4M11 26v4M2 11h4M26 11h4M16 2v4M16 26v4M2 16h4M26 16h4M21 2v4M21 26v4M2 21h4M26 21h4"/><rect x="6" y="6" width="20" height="20" rx="4"/><rect class="core" x="11.5" y="11.5" width="9" height="9" rx="2"/></svg><span>Open the Inception deck<small>15 slides · PDF</small></span> <i aria-hidden="true">→</i></a>
+        </div>
+      </div>
+      <canvas class="nv-chip" role="img" aria-label="A glowing 3D graphics chip with data pulsing into it."></canvas>
+    </div>
+    <div class="nv-band" aria-hidden="true"><div><span>Nemotron</span><b>✦</b><span>CUDA</span><b>✦</b><span>RTX</span><b>✦</b><span>NVIDIA API</span><b>✦</b><span>Model router</span><b>✦</b><span>Local inference</span><b>✦</b><span>Nemotron</span><b>✦</b><span>CUDA</span><b>✦</b><span>RTX</span><b>✦</b><span>NVIDIA API</span><b>✦</b><span>Model router</span><b>✦</b><span>Local inference</span><b>✦</b></div><div><span>Nemotron</span><b>✦</b><span>CUDA</span><b>✦</b><span>RTX</span><b>✦</b><span>NVIDIA API</span><b>✦</b><span>Model router</span><b>✦</b><span>Local inference</span><b>✦</b><span>Nemotron</span><b>✦</b><span>CUDA</span><b>✦</b><span>RTX</span><b>✦</b><span>NVIDIA API</span><b>✦</b><span>Model router</span><b>✦</b><span>Local inference</span><b>✦</b></div></div>
+    <div class="nv-flow" data-reveal><canvas role="img" aria-label="A request goes into the Toskr model router, which sends it to the NVIDIA API with Nemotron (built), local RTX with CUDA (in the build), or Nemotron on the desktop (planned)."></canvas></div>
+    <div class="notes" style="margin-top:32px">
+      <div class="note tilt" data-reveal style="--i:0"><p class="eyebrow">Built</p><h3>Model router.</h3><p>Our early command-line router sends each prompt to NVIDIA’s API, uses Nemotron models, and falls back when one is busy.</p></div>
+      <div class="note tilt" data-reveal style="--i:1"><p class="eyebrow">In the build</p><h3>RTX acceleration.</h3><p>Toskr’s local model runtime has a CUDA build for NVIDIA RTX GPUs. Release testing is still to come.</p></div>
+      <div class="note tilt" data-reveal style="--i:2"><p class="eyebrow">Planned</p><h3>Nemotron on the desktop.</h3><p>We plan to test Nemotron models as Toskr’s local brain for planning and tool calls.</p></div>
+    </div>
+  </section>
+
+  <div class="divider" data-divider="string" aria-hidden="true"><canvas></canvas></div>
+
   <section class="block wrap" aria-labelledby="co">
     <div class="head" data-inview>
       <div><p class="eyebrow" data-scramble>Bootstrapped</p><h2 id="co" data-split>The <em>company.</em></h2></div>
       <a class="more" href="/company/" data-magnetic=".3">Company page →</a>
     </div>
-    <p class="big" id="big">ASDALE DYNAMICS, LLC is an Indiana single-member LLC based in Avon, Indiana, founded by <mark>Dylan Asdale, RN, BSN</mark>, a registered nurse turned AI builder. The company builds <mark>its own AI products,</mark> made almost entirely with AI tools. Its aim is to ease the everyday burden on people with disabilities.</p>
+    <p class="big" id="big">ASDALE DYNAMICS, LLC is an Indiana single-member LLC based in Avon, Indiana, founded by <mark>Dylan Asdale, RN, BSN</mark>, a registered nurse turned AI builder. The company is AI-native and builds <mark>its own AI products.</mark></p>
     <ul class="facts">
       <li class="fact tilt" data-reveal style="--i:0"><small>Lead product</small><b>Toskr</b></li>
       <li class="fact tilt" data-reveal style="--i:1"><small>Based in</small><b>Avon, Indiana</b></li>
@@ -238,6 +269,7 @@
 </footer>
 </div>
 <script src="/assets/home.js?v=8" defer></script>
+<script src="/assets/nvidia.js?v=5" defer></script>
 <script src="/assets/dividers.js?v=1" defer></script>
 <script src="/assets/nav.js" defer></script>
 </body>

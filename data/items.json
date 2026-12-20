@@ -3779,9 +3779,13 @@
       "meta": "Directory · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-language-learning-directory",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/free-language-learning-directory/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-language-learning-directory"
         }
       ]
     },
@@ -3944,9 +3948,13 @@
       "meta": "Directory · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-tax-prep-help-directory",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/free-tax-prep-help-directory/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-tax-prep-help-directory"
         }
       ]
     },
@@ -3974,9 +3982,13 @@
       "meta": "Guide · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/house-sitter-handbook-template",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/house-sitter-handbook-template/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/house-sitter-handbook-template"
         }
       ]
     },
@@ -4049,9 +4061,13 @@
       "meta": "Directory · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-food-pantry-and-community-meals-directory",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/free-food-pantry-and-community-meals-directory/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-food-pantry-and-community-meals-directory"
         }
       ]
     },
@@ -4064,9 +4080,13 @@
       "meta": "Directory · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-tutoring-and-homework-help-directory",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/free-tutoring-and-homework-help-directory/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-tutoring-and-homework-help-directory"
         }
       ]
     },
@@ -4124,9 +4144,13 @@
       "meta": "Directory · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-seed-library-and-garden-grant-directory",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/free-seed-library-and-garden-grant-directory/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-seed-library-and-garden-grant-directory"
         }
       ]
     },
@@ -4139,9 +4163,13 @@
       "meta": "Directory · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-funeral-and-burial-assistance-directory",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/free-funeral-and-burial-assistance-directory/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-funeral-and-burial-assistance-directory"
         }
       ]
     },
@@ -4229,9 +4257,13 @@
       "meta": "Directory · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-community-bike-repair-directory",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/free-community-bike-repair-directory/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-community-bike-repair-directory"
         }
       ]
     },
@@ -4244,9 +4276,13 @@
       "meta": "Directory · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-diaper-and-period-supply-directory",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/free-diaper-and-period-supply-directory/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-diaper-and-period-supply-directory"
         }
       ]
     },
@@ -4291,6 +4327,426 @@
         {
           "label": "View on GitHub",
           "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-small-museum-volunteers-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "estate-sale-tag-and-sign-template",
+      "tag": "Free",
+      "free": true,
+      "title": "Estate Sale Kit",
+      "subtitle": "A free, local-first print kit for families and volunteers pricing a household after a move or a loss.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/estate-sale-tag-and-sign-template",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-food-truck-and-cart-owners-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Solo Cart Playbook",
+      "subtitle": "A calm, offline beginner manual and printable toolkit for one-person food-truck and food-cart owners.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-food-truck-and-cart-owners-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-solo-house-cleaners-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "The Calm Clean Quote Kit",
+      "subtitle": "A cleaner texts “$150 for a deep clean” after a quick walkthrough, then spends seven hours on an oven, a fridge, and four loads of laundry.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-solo-house-cleaners-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-knitters-and-crocheters-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI for Knitters and Crocheters Guide",
+      "subtitle": "A plain-English, shame-free beginner manual for knitters and crocheters.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-knitters-and-crocheters-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-woodworkers-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI for Woodworkers Guide",
+      "subtitle": "Open the static site in your browser and read the docs with any markdown viewer.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-woodworkers-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-ceramic-artists-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Ceramic Artists Guide — Beginner Manual",
+      "subtitle": "A warm, plain-English starter kit for potters and ceramic artists who want to track glaze tests, firing schedules, form development, and studio safety — all from a notebook that doesn't have to be perfect.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-ceramic-artists-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-art-supply-programs-directory",
+      "tag": "Free",
+      "free": true,
+      "title": "Freebies — Art Supply Directory",
+      "subtitle": "Freebies is a small local-first project (Markdown + static HTML) that compiles free and low-cost art supply programs, material grants, and creative reuse centers for artists, students, and teachers who face cost…",
+      "meta": "Directory · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-art-supply-programs-directory",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-home-bakers-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Sourdough & Artisan Bread Beginner Manual",
+      "subtitle": "A warm, plain-English guide for beginner artisan bread bakers — including home sourdough starters, baker's percentages, multi-day bake schedules, crumb troubleshooting, printable worksheets, feeding calendars, and…",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-home-bakers-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-genealogy-researchers-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Family Historian Manual",
+      "subtitle": "A beginner manual for family historians, designed to help people who are drowning in uncited sources, DNA match lists, and conflicting records across platforms.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-genealogy-researchers-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-birders-and-nature-journalers-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI for Birders and Nature Journalers Guide",
+      "subtitle": "A substantive beginner manual and static HTML site for birders and nature journalers who manage sighting lists, ID uncertainties, seasonal patterns, and sketch notes across apps and paper.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-birders-and-nature-journalers-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-community-garden-organizers-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Community Garden Coordinator Manual",
+      "subtitle": "This guide helps volunteer coordinators run community gardens using only spreadsheets, group chats, and free tools.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-community-garden-organizers-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-birding-resources-directory",
+      "tag": "Free",
+      "free": true,
+      "title": "FreeBirding Resources Directory",
+      "subtitle": "A free, budget-friendly directory of birding resources for birders who want to participate without paying subscriptions.",
+      "meta": "Directory · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-birding-resources-directory",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-recipe-scaling-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI for Recipe Scaling Guide",
+      "subtitle": "A beginner-friendly manual for home cooks and bakers.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-recipe-scaling-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-shift-workers-handbook",
+      "tag": "Free",
+      "free": true,
+      "title": "The Shift Worker's AI Handbook",
+      "subtitle": "A friendly, plain-English beginner manual for shift workers in healthcare and service industries who want to use AI to manage fatigue, plan rest between shifts, automate shift notes, coordinate schedules with family,…",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-shift-workers-handbook",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-nursing-education-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI for Nurses — Beginner Guide",
+      "subtitle": "A plain-English, step-by-step beginner manual that helps nurses use AI tools for everyday paperwork — shift notes, patient teaching materials, rounds prep, and protocol review — without ever giving medical advice.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-nursing-education-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-tabletop-gm-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI for TTRPG Game Masters",
+      "subtitle": "A free beginner manual for tabletop RPG Game Masters who want to use AI to prepare game sessions — without paying for a subscription, without creating an account, and without being talked down to.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-tabletop-gm-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-ai-prompt-starter-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Free AI Prompt Starter Kit",
+      "subtitle": "A curated collection of genuinely free AI prompt resources — cheat sheets, template libraries, getting-started guides, and local-LLM starter packs.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-ai-prompt-starter-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "kdp-audiobook-production-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "KDP Audiobook Production Guide",
+      "subtitle": "A plain-English beginner manual on producing audiobooks through KDP/ACX without $300+/book studio fees.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/kdp-audiobook-production-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-grandparents-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI for Grandparents",
+      "subtitle": "A warm, plain-English beginner manual for staying connected with grandchildren using AI — without asking your kids for tech help.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-grandparents-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "fafsa-plain-english-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "FAFSA Plain-English Guide",
+      "subtitle": "A beginner-friendly, step-by-step manual to navigating the Free Application for Federal Student Aid (FAFSA) — covering dependency determination, parent/student sections, expected family contribution, deadline…",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/fafsa-plain-english-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "hsa-fsa-year-end-spending-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "HSA/FSA Year-End Spending Guide",
+      "subtitle": "A substantive beginner manual for spending down HSA/FSA balances before the deadline.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/hsa-fsa-year-end-spending-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-hearing-aid-resources-directory",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Hearing Aid Resources Directory",
+      "subtitle": "Clone the repository:",
+      "meta": "Directory · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-hearing-aid-resources-directory",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-school-forms-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Free School Forms Kit",
+      "subtitle": "A free printable kit for managing school forms and paperwork — permission slips, lunch applications, enrollment checklists, IEPs/504s, and teacher communication templates.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-school-forms-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "kdp-picture-book-creation-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "KDP Picture Book Creation Guide",
+      "subtitle": "A beginner-friendly manual for creating and publishing picture books through Amazon KDP with AI assistance.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/kdp-picture-book-creation-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-event-planners-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI for Event Planners: A Beginner Manual",
+      "subtitle": "A substantive beginner manual (Markdown docs + static HTML site) for event planners — weddings, conferences, festivals — using AI to draft schedules, vendor contracts, guest communications, social media calendars,…",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-event-planners-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-virtual-assistants-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI for Virtual Assistants: A Beginner's Manual",
+      "subtitle": "A plain-English guide to automating client onboarding, email triage, calendar optimization, task templates, and weekly reports — using local-first AI that works offline, no API keys required.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-virtual-assistants-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-personal-trainers-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI for Personal Trainers Guide",
+      "subtitle": "A substantive beginner manual for personal trainers and fitness coaches using AI to build periodized programs, write client check-ins, draft social content, and track progress — without spreadsheets.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-personal-trainers-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-small-restaurant-owners-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI for Small Restaurant Owners Guide",
+      "subtitle": "A substantive beginner manual in Markdown and static HTML for independent restaurant and cafe owners using AI to draft menus, respond to reviews, plan inventory, schedule staff, and write social posts.",
+      "meta": "Guide · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-small-restaurant-owners-guide",
           "primary": true
         }
       ]
@@ -8620,9 +9076,13 @@
       "meta": "App · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/adhd-body-double-session-timer-webapp",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/adhd-body-double-session-timer-webapp/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/adhd-body-double-session-timer-webapp"
         }
       ]
     },
@@ -8635,9 +9095,13 @@
       "meta": "App · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ebay-shipping-weight-estimator-webapp",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/ebay-shipping-weight-estimator-webapp/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ebay-shipping-weight-estimator-webapp"
         }
       ]
     },
@@ -8650,9 +9114,13 @@
       "meta": "App · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/chess-pawn-structure-explorer-webapp",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/chess-pawn-structure-explorer-webapp/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/chess-pawn-structure-explorer-webapp"
         }
       ]
     },
@@ -8665,9 +9133,13 @@
       "meta": "App · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ffxiv-marketboard-margin-calc-webapp",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/ffxiv-marketboard-margin-calc-webapp/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ffxiv-marketboard-margin-calc-webapp"
         }
       ]
     },
@@ -8785,9 +9257,13 @@
       "meta": "App · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/zine-layout-starter-template",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/zine-layout-starter-template/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/zine-layout-starter-template"
         }
       ]
     },
@@ -8920,9 +9396,13 @@
       "meta": "App · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/community-garden-plot-map-template",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/community-garden-plot-map-template/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/community-garden-plot-map-template"
         }
       ]
     },
@@ -8935,9 +9415,13 @@
       "meta": "App · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/memorial-service-program-template",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/memorial-service-program-template/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/memorial-service-program-template"
         }
       ]
     },
@@ -9010,9 +9494,13 @@
       "meta": "App · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/class-reunion-planner-template",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/class-reunion-planner-template/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/class-reunion-planner-template"
         }
       ]
     },
@@ -9040,9 +9528,13 @@
       "meta": "App · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/wedding-seating-chart-webapp",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/wedding-seating-chart-webapp/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/wedding-seating-chart-webapp"
         }
       ]
     },
@@ -9100,9 +9592,13 @@
       "meta": "App · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/little-free-library-steward-template",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/little-free-library-steward-template/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/little-free-library-steward-template"
         }
       ]
     },
@@ -9145,9 +9641,13 @@
       "meta": "App · Free · Built with OpenCode",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/rental-move-in-inspection-webapp",
+          "label": "Open it",
+          "href": "https://opencode-projects-atlasrearden8.github.io/rental-move-in-inspection-webapp/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/rental-move-in-inspection-webapp"
         }
       ]
     },
@@ -9162,6 +9662,546 @@
         {
           "label": "View on GitHub",
           "href": "https://github.com/OpenCode-Projects-AtlasRearden8/mcp-genealogy-research-log-server",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-print-on-demand-sellers-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Print on Demand Without the Panic",
+      "subtitle": "If you have a notes app full of half-finished design ideas, three draft listings you keep rewriting, and a quiet fear that the slogan you typed last night belongs to someone else, this manual was written for you.",
+      "meta": "App · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-for-print-on-demand-sellers-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-device-and-internet-access-directory",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Device & Internet Access Directory",
+      "subtitle": "A warm, plain-English directory for people priced out of connectivity in Indiana.",
+      "meta": "App · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-device-and-internet-access-directory",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "fabric-stash-and-quilt-yardage-mcp-server",
+      "tag": "Free",
+      "free": true,
+      "title": "fabric-stash-mcp",
+      "subtitle": "A local stdio MCP server for quilters and sewists whose fabric lives in bins and half-finished plans.",
+      "meta": "App · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/fabric-stash-and-quilt-yardage-mcp-server",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "bike-maintenance-log-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Bike Maintenance Log CLI",
+      "subtitle": "A local-first Python command-line tool for commuters and hobby cyclists who track multiple bikes (road, gravel, MTB, e-bike).",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/bike-maintenance-log-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "crowdfunding-campaign-planner-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Crowdfunding Campaign Planner",
+      "subtitle": "A Python CLI for indie creators who are planning a Kickstarter or Indiegogo launch and currently build budgets in scattered notes.",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/crowdfunding-campaign-planner-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "speedrun-split-tracker-webapp",
+      "tag": "Free",
+      "free": true,
+      "title": "Speedrun Split Tracker",
+      "subtitle": "A local-first static HTML/JS web app for hobby speedrunners who time their runs on a phone stopwatch.",
+      "meta": "App · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/speedrun-split-tracker-webapp",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "membership-tier-planner-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "tier-planner — Plan Patreon / Substack Membership Tiers",
+      "subtitle": "A small local-first Python CLI for creators who are planning their first Patreon or Substack membership tiers.",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/membership-tier-planner-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "birding-life-list-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "birding-life-list-cli",
+      "subtitle": "A warm, local-first Python command-line tool for birders who keep their life list, year list, and county list in scattered Jupyter notebooks instead of one dedicated app.",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/birding-life-list-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "quilt-project-planner-mcp-server",
+      "tag": "Free",
+      "free": true,
+      "title": "Quilt Project Planner MCP Server",
+      "subtitle": "A local-first Python MCP server for quilters planning multi-block quilt projects.",
+      "meta": "App · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/quilt-project-planner-mcp-server",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "pottery-glaze-log-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Pottery Glaze Log CLI",
+      "subtitle": "A local-first, offline command-line tool for ceramic artists who keep their glaze tests, firing cycles, and tile results in scattered notebooks, phone photos, and memory.",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/pottery-glaze-log-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "knitting-pattern-adapter-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "knitting-pattern-adapter",
+      "subtitle": "A Python CLI for knitters who want to adapt a knitting pattern to a different gauge, yarn weight, or size — without spreadsheets.",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/knitting-pattern-adapter-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ffxiv-crafting-rotation-optimizer-webapp",
+      "tag": "Free",
+      "free": true,
+      "title": "FFXIV Crafting Macro Rotation Optimizer",
+      "subtitle": "A local-first, zero-CDN, zero-game-assets web app for FFXIV crafters who want to optimize their macro rotations for specific stats, crafts, and reliability targets.",
+      "meta": "App · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ffxiv-crafting-rotation-optimizer-webapp",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "kdp-series-readthrough-analyzer-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "kdp-series-readthrough-analyzer",
+      "subtitle": "A Python CLI for indie authors to estimate series readthrough and borrow revenue per book from KDP reports.",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/kdp-series-readthrough-analyzer-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "chess-endgame-tablebase-explorer-webapp",
+      "tag": "Free",
+      "free": true,
+      "title": "Chess Endgame Explorer",
+      "subtitle": "A local-first static web app for chess learners exploring fundamental endgames via interactive position probes and best-move displays.",
+      "meta": "App · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/chess-endgame-tablebase-explorer-webapp",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-sourdough-and-baking-resources-directory",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Sourdough and Baking Resources Directory",
+      "subtitle": "A curated collection of free starter guides, baker's percentage calculators, formula databases, community forums, and video tutorials for home bakers avoiding paid courses.",
+      "meta": "App · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-sourdough-and-baking-resources-directory",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "sourdough-starter-mcp-server",
+      "tag": "Free",
+      "free": true,
+      "title": "Sourdough Starter MCP Server",
+      "subtitle": "A local-first stdio MCP server for bakers to track sourdough starter feeds, formulas, and bake outcomes across experiments.",
+      "meta": "App · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/sourdough-starter-mcp-server",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "genealogy-source-citation-mcp-server",
+      "tag": "Free",
+      "free": true,
+      "title": "Genealogy Source Citation MCP Server",
+      "subtitle": "A local stdio MCP (Model Context Protocol) server for researchers building evidence-based family trees with layered source citations.",
+      "meta": "App · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/genealogy-source-citation-mcp-server",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "poshmark-depop-cross-lister-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "crosslister",
+      "subtitle": "A Python CLI for resellers drafting Poshmark and Depop listings from one photo set and spec sheet.",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/poshmark-depop-cross-lister-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "freelance-editor-invoice-tracker-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Editor Invoice Tracker",
+      "subtitle": "A lightweight CLI tool for freelance editors to track manuscripts, word counts, rate tiers, and invoice status across clients — replacing messy spreadsheets with a clean, local-first workflow.",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/freelance-editor-invoice-tracker-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "tenant-rights-documentation-webapp",
+      "tag": "Free",
+      "free": true,
+      "title": "Tenant Rights Documentation",
+      "subtitle": "Low-to-moderate income renters in the US dealing with unresponsive landlords, especially those representing themselves in housing court or mediation.",
+      "meta": "App · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/tenant-rights-documentation-webapp",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "local-llm-model-comparer-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "LLM Compare",
+      "subtitle": "A beginner-friendly Python CLI that compares local GGUF models side-by-side on the same hardware.",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/local-llm-model-comparer-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "mcp-prompt-jar-server",
+      "tag": "Free",
+      "free": true,
+      "title": "mcp-prompt-jar-server",
+      "subtitle": "A local stdio MCP server for managing a prompt jar: store, tag, search, and retrieve effective prompts for recurring tasks with versioning and export.",
+      "meta": "App · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/mcp-prompt-jar-server",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ffxiv-gear-simulator-webapp",
+      "tag": "Free",
+      "free": true,
+      "title": "FFXIV Gear Simulator",
+      "subtitle": "A simple, browser-based gear simulator for FFXIV players.",
+      "meta": "App · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ffxiv-gear-simulator-webapp",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "local-ai-privacy-auditor-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Local AI Privacy Auditor",
+      "subtitle": "If you're new to local AI and just want to make sure nothing is \"phoning home\" without your permission, this tool is for you.",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/local-ai-privacy-auditor-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "prompt-quality-tester-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Prompt Quality Tester CLI",
+      "subtitle": "A friendly tool that helps you test how well your prompts work across local LLMs (like Ollama or any OpenAI-compatible endpoint).",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/prompt-quality-tester-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "amazon-fba-prep-checklist-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "FBA Prep Checklist CLI",
+      "subtitle": "A local-first Python CLI that generates formatted FBA prep checklists from ASIN, tracks completion status, and outputs Markdown/JSON for inventory prep.",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/amazon-fba-prep-checklist-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "reseller-storage-bin-labeler-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "BinLabeler",
+      "subtitle": "Or install from PyPI when published: bash pip install binlabeler",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/reseller-storage-bin-labeler-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "hsa-fsa-eligible-expense-checker-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "HSA/FSA Eligible Expense Checker",
+      "subtitle": "A Python CLI tool that verifies whether a medical expense is HSA/FSA-eligible against IRS Publication 502 rules, outputs a verdict with citation, and saves history.",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/hsa-fsa-eligible-expense-checker-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "adhd-launch-pad-checklist-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Launchpad",
+      "subtitle": "Printable by-the-door checklists for ADHD adults with streak tracking and AI-powered item suggestions.",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/adhd-launch-pad-checklist-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-local-ai-resources-directory",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Local AI Resources Directory",
+      "subtitle": "A friendly, curated collection of genuinely free local AI resources for anyone who wants to run AI on their own computer without paying a dime.",
+      "meta": "App · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/free-local-ai-resources-directory",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "prompt-comparison-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Prompt Comparison CLI",
+      "subtitle": "Send the same prompt to several local LLMs (like models running in Ollama) and see their answers side-by-side in Markdown or JSON.",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/prompt-comparison-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "medication-interaction-qa-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Medication Interaction QA CLI",
+      "subtitle": "A command-line tool that answers medication interaction questions using local LLMs.",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/medication-interaction-qa-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ebay-research-assistant-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "eBay Research Assistant",
+      "subtitle": "A friendly, local-first Python CLI that helps eBay resellers track price trends, analyze demand, and get listing optimization suggestions — without API keys or paid subscriptions like Keepa or Terapeak.",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ebay-research-assistant-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ffxiv-gear-drop-tracker-webapp",
+      "tag": "Free",
+      "free": true,
+      "title": "FFXIV Gear Drop Tracker",
+      "subtitle": "A static, offline web app for FFXIV raiders and crafters to log loot drops, calculate drop probabilities, and see Best-in-Slot (BiS) gap suggestions per slot.",
+      "meta": "App · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ffxiv-gear-drop-tracker-webapp",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-author-marketing-checklist-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "KDP Author Marketing Checklist CLI",
+      "subtitle": "You wrote a book.",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/ai-author-marketing-checklist-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "low-energy-productivity-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Low-Energy Productivity CLI",
+      "subtitle": "Ever stare at a blank to-do list while your brain refuses to engage?",
+      "meta": "CLI · Free · Built with OpenCode",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/OpenCode-Projects-AtlasRearden8/low-energy-productivity-cli",
           "primary": true
         }
       ]
@@ -11783,9 +12823,13 @@
       "meta": "Guide · Free · Built with Kilo Code",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-identity-theft-kit",
+          "label": "Open it",
+          "href": "https://kilo-projects-atlasrearden8.github.io/free-identity-theft-kit/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-identity-theft-kit"
         }
       ]
     },
@@ -12053,9 +13097,13 @@
       "meta": "Guide · Free · Built with Kilo Code",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-senior-benefits-kit",
+          "label": "Open it",
+          "href": "https://kilo-projects-atlasrearden8.github.io/free-senior-benefits-kit/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-senior-benefits-kit"
         }
       ]
     },
@@ -12128,9 +13176,13 @@
       "meta": "Directory · Free · Built with Kilo Code",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-reselling-tools-directory",
+          "label": "Open it",
+          "href": "https://kilo-projects-atlasrearden8.github.io/free-reselling-tools-directory/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-reselling-tools-directory"
         }
       ]
     },
@@ -12475,6 +13527,666 @@
         {
           "label": "View on GitHub",
           "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-book-launch-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-home-automation-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI Home Automation Beginner Manual",
+      "subtitle": "This manual walks non-technical readers through setting up a local home automation hub using only free tools.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ai-home-automation-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-adhd-low-energy-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Freebies Kit: Low-Energy Task List",
+      "subtitle": "Printable, no-account productivity pages for low-energy days.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-adhd-low-energy-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "offline-ai-setup-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Running AI Fully Offline — Beginner Manual",
+      "subtitle": "A warm, beginner-friendly manual for running AI on your own computer with Ollama: setup, model selection, private drafting, and backups.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/offline-ai-setup-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-reselling-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI Reselling Guide",
+      "subtitle": "A beginner manual for eBay and Amazon resellers who want to use AI to write listings, research prices, and draft buyer messages.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ai-reselling-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-gig-worker-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Gig Worker Kit",
+      "subtitle": "Free, fillable, printable worksheets for gig and delivery drivers: a mileage log, an earnings tracker, an expense log, and a tax-savings worksheet.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-gig-worker-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "kdp-ads-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Amazon Ads for KDP Authors — A Beginner Manual",
+      "subtitle": "Plain-English guide to running Amazon Ads for Kindle Direct Publishing books.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/kdp-ads-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-ebook-marketing-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Ebook Marketing Kit",
+      "subtitle": "Open any Markdown file in a text editor, replace every [BRACKETED] placeholder with your own words, then use it.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-ebook-marketing-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "kdp-box-set-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Box Set & Omnibus Publishing Guide",
+      "subtitle": "A beginner-friendly manual for indie authors publishing box sets and omnibus editions on Amazon KDP and other print-on-demand platforms.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/kdp-box-set-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-small-farmers-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI for Small Farmers: A Beginner Manual",
+      "subtitle": "Small-scale family farmers and homesteaders (about 5–50 head of livestock plus mixed vegetable crops) with limited computer experience.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ai-for-small-farmers-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-property-managers-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI for Property Managers",
+      "subtitle": "Small landlords and property managers usually juggle tenant requests, lease notices, and vendor phone numbers across texts, emails, and paper files.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ai-for-property-managers-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "mcp-servers-for-healthcare-workers-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "MCP Servers for Healthcare Workers",
+      "subtitle": "A beginner-friendly manual and three file-based MCP (Model Context Protocol) servers for nurses and clinic staff who want a local AI assistant that can read their shift notes, supply lists, and CE credits — without…",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/mcp-servers-for-healthcare-workers-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-jury-duty-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Jury Duty Kit",
+      "subtitle": "A friendly, fillable, printable kit for anyone summoned to jury duty in the United States.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-jury-duty-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-medical-appointment-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Freebies Kit &mdash; Patient & Caregiver Organizers",
+      "subtitle": "Managing health paperwork is harder than it should be.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-medical-appointment-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-baby-prep-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Baby Prep Kit",
+      "subtitle": "A free, fillable, printable kit for expecting parents — no account, no subscription, no email required.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-baby-prep-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "personal-health-records-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Personal Health Records Guide",
+      "subtitle": "This guide helps anyone keep track of their health paperwork in one place.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/personal-health-records-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "running-local-llm-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Running Local LLMs on Older Hardware",
+      "subtitle": "A beginner-friendly manual for running Ollama — a free, private large language model — on older laptops and desktops (8–16 GB RAM, no dedicated graphics card).",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/running-local-llm-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-ffxiv-starter-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Free FFXIV Starter Kit",
+      "subtitle": "A printable, fan-made starter kit for new Final Fantasy XIV players.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-ffxiv-starter-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-move-in-move-out-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Move-In / Move-Out Renter Kit",
+      "subtitle": "A free, printable, local-first kit for renters who want to document move-in condition, repairs, landlord messages, and security deposits — without an app, without signing up, and without paying a dime.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-move-in-move-out-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "desktop-automation-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Desktop Automation Guide",
+      "subtitle": "A beginner-friendly manual for automating repetitive desktop tasks — renaming files, organizing downloads, and filling forms — using free, local-first Python scripts.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/desktop-automation-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-agent-skills-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI Agent Skills & MCP Servers — Beginner Manual",
+      "subtitle": "This manual is for absolute beginners who: - Use AI chat tools daily and copy the same prompts between chats - Want their prompts to act — read files, organize drafts, automate repetitive tasks - Prefer local-first…",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ai-agent-skills-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "low-energy-paperwork-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Low-Energy Paperwork Guide",
+      "subtitle": "The system is yours to adapt: - Merge categories if 8 feels like too many - Split categories if one overflows (e.g., separate TAX from MONEY) - Add household-specific bins (PETS, KIDS, WORK) - Swap language — \"TRASH\"…",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/low-energy-paperwork-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-nurse-paperwork-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Nurse Paperwork Kit",
+      "subtitle": "A free fillable paperwork kit for nurses: shift notes, CE (continuing education) log, license renewal checklist, and preceptor sign-off sheet.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-nurse-paperwork-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-chess-printables-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Chess Printables Kit",
+      "subtitle": "A friendly, ad-free, printable kit of chess references for beginners: opening references, tactic sheets, a game log, and a rating tracker.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-chess-printables-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ffxiv-new-player-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "A Beginner's Manual for New FFXIV Players",
+      "subtitle": "This manual helps brand-new Final Fantasy XIV players get past the tutorial without wandering aimlessly or stumbling into endgame spoilers.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ffxiv-new-player-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-prompt-basics-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI Prompt Basics",
+      "subtitle": "A beginner-friendly manual for writing better AI prompts — no experience required.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ai-prompt-basics-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-privacy-resources-directory",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Privacy & Security Resources Directory",
+      "subtitle": "A beginner-friendly, category-organized directory of privacy and security tools that are actually free forever — no free trials that expire, no credit cards required to start, no affiliate links, open licenses only.",
+      "meta": "Directory · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-privacy-resources-directory",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-small-business-forms-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Freebies Kit - Small Business Forms",
+      "subtitle": "Fillable, printable invoices, expense logs, receipt trackers, and basic accounting forms for small business owners.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-small-business-forms-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-local-ai-coding-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Local AI Coding Guide",
+      "subtitle": "Code with AI for $0.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-local-ai-coding-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "github-for-nurses-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "GitHub for Nurses: A Beginner's Manual",
+      "subtitle": "A plain-English, step-by-step guide for nurses and healthcare staff who are new to GitHub.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/github-for-nurses-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "mcp-server-first-steps-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "MCP First Steps",
+      "subtitle": "A beginner's manual for building your first Model Context Protocol (MCP) server — stdio vs HTTP, tools/resources/prompts, local testing, debugging, and publishing.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/mcp-server-first-steps-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-privacy-at-work-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI Privacy at Work",
+      "subtitle": "A beginner's manual for employees who are unsure what is safe to paste into AI at work.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ai-privacy-at-work-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-landlord-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Landlord Kit",
+      "subtitle": "This kit is for \"mom-and-pop\" landlords with 1-4 residential units.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-landlord-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-senior-printables-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Senior Printables Kit",
+      "subtitle": "Large-print, fillable printable forms for seniors and caregivers: medication list, emergency contacts, appointment tracker, password log, and benefits checklist.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-senior-printables-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-telehealth-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Telehealth Visit Kit",
+      "subtitle": "A free printable kit to help patients prepare for and get the most out of telehealth (video or phone) visits.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-telehealth-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-for-case-managers-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "AI for Case Managers Guide",
+      "subtitle": "A beginner manual and toolkit for case managers in health and social services who track referrals, authorizations, and client notes on paper and sticky notes.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ai-for-case-managers-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-travel-nurse-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Travel Nurse Kit",
+      "subtitle": "See LICENSE for full terms.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-travel-nurse-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "local-ai-for-small-clinics-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Local AI for Small Clinics Guide",
+      "subtitle": "Small clinics face a unique problem: they need the productivity boost of AI, but cannot risk sending patient information to services like ChatGPT or Claude.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/local-ai-for-small-clinics-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-author-media-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Author Media Kit",
+      "subtitle": "A complete, free toolkit for self-published and indie authors to create professional press materials for book launches.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-author-media-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "local-llm-for-healthcare-workers-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Local LLM for Healthcare Workers — Education Only",
+      "subtitle": "A plain-English, step-by-step guide for nurses, nursing assistants, and aides who want to try AI without sending patient data anywhere.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/local-llm-for-healthcare-workers-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "household-paperwork-handbook",
+      "tag": "Free",
+      "free": true,
+      "title": "The Household Paperwork Handbook",
+      "subtitle": "A markdown manual and static HTML site for building a paper filing system: five paper categories, a plain-English retention schedule, and a yearly purge routine.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/household-paperwork-handbook",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-ce-credit-directory",
+      "tag": "Free",
+      "free": true,
+      "title": "Free CE Credit Directory",
+      "subtitle": "A free, searchable directory of continuing-education (CE) courses for nurses and allied health staff, sorted by state and license type, with direct enrollment links and cost filters set to free.",
+      "meta": "Directory · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-ce-credit-directory",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "hospital-discharge-organizer-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Hospital Discharge Organizer Guide",
+      "subtitle": "An education-only markdown manual and static HTML site that helps families and caregivers track hospital discharge instructions, follow-up appointments, new prescriptions, and warning signs after a loved one leaves…",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/hospital-discharge-organizer-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-medical-letter-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Medical Letter Kit",
+      "subtitle": "Free printable letter templates for common healthcare paperwork: medical records requests, medical bill disputes, insurance appeals, and appointment accommodation requests.",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-medical-letter-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-kdp-keyword-list-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Free KDP Keyword Research Kit",
+      "subtitle": "Free printable KDP keyword research worksheets and starter keyword lists by genre (romance, mystery, nonfiction).",
+      "meta": "Guide · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-kdp-keyword-list-kit",
           "primary": true
         }
       ]
@@ -14750,9 +16462,13 @@
       "meta": "App · Free · Built with Kilo Code",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-caregiver-printables-pack",
+          "label": "Open it",
+          "href": "https://kilo-projects-atlasrearden8.github.io/free-caregiver-printables-pack/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-caregiver-printables-pack"
         }
       ]
     },
@@ -15625,6 +17341,906 @@
           "primary": true
         }
       ]
+    },
+    {
+      "id": "medication-schedule-logger-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Medication Schedule Logger CLI",
+      "subtitle": "A tiny, local-first Python CLI for logging medication doses and exporting your adherence history to CSV.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/medication-schedule-logger-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "low-energy-day-planner-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Low-Energy Day Planner CLI",
+      "subtitle": "A small, local-first command-line planner for low-energy and ADHD-friendly day planning.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/low-energy-day-planner-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "recurring-bills-tracker-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Recurring Bills Tracker CLI",
+      "subtitle": "No cloud accounts, no API keys, no subscriptions.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/recurring-bills-tracker-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "prompt-variation-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "prompt-variation-cli",
+      "subtitle": "A small, local-first Python CLI that generates prompt variations through a configurable OpenAI-compatible endpoint (default Ollama) and saves every result to disk.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/prompt-variation-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ffxiv-levequest-tracker-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "FFXIV Levequest Tracker CLI",
+      "subtitle": "A friendly, local-first command-line tool that helps FFXIV crafters and gatherers keep track of levequests, weekly allowances, deliveries, and rewards.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ffxiv-levequest-tracker-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "chess-endgame-log-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "chess-endgame-log",
+      "subtitle": "A small, local-first Python CLI that helps chess players keep track of the endgames they practice.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/chess-endgame-log-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "mcp-servers-for-small-business-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "MCP Servers for Small Business",
+      "subtitle": "Connect your AI assistant to your own invoices, inventory, and customer notes — no cloud, no monthly fees, no coding required.",
+      "meta": "App · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/mcp-servers-for-small-business-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "isbn-organizer-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "ISBN Organizer CLI",
+      "subtitle": "A small, local-first tool for keeping track of your book identifiers: ISBN, title, format, imprint, and purchase links.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/isbn-organizer-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "manuscript-word-counter-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "manuscript-word-counter-cli",
+      "subtitle": "If you write book manuscripts in Markdown or plain text and you want to know how long each chapter is before you format for KDP, this tool is for you.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/manuscript-word-counter-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "review-request-tracker-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "ARC Review-Request Tracker",
+      "subtitle": "A friendly, local-first Python CLI for authors tracking Advance Reader Copy (ARC) review requests.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/review-request-tracker-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "author-reader-list-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Author Reader List CLI",
+      "subtitle": "A friendly, local-first Python CLI for indie authors who want to manage a reader email list without signing up for a paid newsletter service.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/author-reader-list-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "shift-swap-planner-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Shift Swap Planner CLI",
+      "subtitle": "A tiny, local-first command-line tool for healthcare and shift workers to plan and track shift swaps.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/shift-swap-planner-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "shipping-tracker-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "shipping-tracker-cli",
+      "subtitle": "A friendly, local-first command-line tool for tracking eBay and Amazon shipments.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/shipping-tracker-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "resale-listing-analyzer-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Resale Listing Analyzer",
+      "subtitle": "A local-first command-line tool that analyzes resale listings for eBay, Amazon, and similar marketplaces.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/resale-listing-analyzer-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "author-event-planner-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "booklaunch",
+      "subtitle": "A local-first command line planner for indie authors organizing book launches and signing events.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/author-event-planner-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ollama-chat-export-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Ollama Chat Export CLI",
+      "subtitle": "A tiny, local-first Python CLI that saves your Ollama conversations as Markdown and JSON files on your own machine.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ollama-chat-export-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "chess-club-manager-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Chess Club Manager CLI",
+      "subtitle": "A local-first Python CLI for chess club organizers who track members, ratings, meeting attendance, and dues.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/chess-club-manager-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ffxiv-blue-mage-log-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "bluelog",
+      "subtitle": "Offline CLI for logging FFXIV Blue Magic spells, tracking completion, and planning spell sets.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ffxiv-blue-mage-log-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "llm-chat-comparer-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "llm-compare",
+      "subtitle": "Compare answers from two AI models side by side, and save every comparison locally.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/llm-chat-comparer-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "resale-listing-skill-template",
+      "tag": "Free",
+      "free": true,
+      "title": "Resale Listing Skill Template",
+      "subtitle": "Draft eBay and Amazon listing titles and descriptions from your item notes — without writing every listing by hand.",
+      "meta": "App · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/resale-listing-skill-template",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "vendor-contact-log-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Vendor Contact Log CLI",
+      "subtitle": "A friendly, local-first Python CLI for logging your vendor contacts: name, contact info, services offered, last invoice date, and a rating from 1 to 5.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/vendor-contact-log-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ce-credit-logger-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "CE Credit Logger CLI",
+      "subtitle": "A local-first command-line tool for nurses to log continuing-education (CE) hours, courses, providers, and renewal dates for license renewal.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ce-credit-logger-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "rental-record-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "rental-record-cli",
+      "subtitle": "A friendly, local-first Python CLI for renters who want to keep a dated, searchable log of landlord messages, repair requests, rent payments, and security deposit details.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/rental-record-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ebay-relist-scheduler-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "eBay Relist Scheduler CLI",
+      "subtitle": "A friendly, local-first command-line tool that helps eBay resellers keep track of which listings have expired and when each one is due to be relisted.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ebay-relist-scheduler-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "unsold-inventory-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Unsold Inventory CLI",
+      "subtitle": "A friendly, local-first Python CLI for eBay and Amazon resellers.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/unsold-inventory-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "prompt-version-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "pvp — Prompt Version CLI",
+      "subtitle": "Save prompt versions and run them against a configurable OpenAI-compatible endpoint (default Ollama), comparing outputs side by side.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/prompt-version-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "prompt-compare-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "prompt-compare",
+      "subtitle": "A small, local-first Python CLI that runs the same prompt against two OpenAI-compatible endpoints (Ollama by default) and shows the two answers side by side so you can see which model explains things more clearly.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/prompt-compare-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "local-llm-brief-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "local-llm-brief",
+      "subtitle": "A small, local-first Python CLI that summarizes long documents using an OpenAI-compatible endpoint (Ollama by default) and writes a local Markdown brief.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/local-llm-brief-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "adhd-task-picker-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "ADHD Task Picker",
+      "subtitle": "A tiny, local-first Python CLI that picks one next task from your list based on your energy level and how much time you have.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/adhd-task-picker-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "kdp-royalty-forecast-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "KDP Royalty Forecast CLI",
+      "subtitle": "A friendly, local-first Python CLI that helps indie authors forecast their Amazon KDP royalty income — ebook sales, Kindle Unlimited page reads, and paperback sales — and print out a simple projection sheet.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/kdp-royalty-forecast-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "chess-blunder-tracker-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Chess Blunder Tracker CLI",
+      "subtitle": "A friendly, local-first command line tool for chess players who want to stop repeating the same mistakes.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/chess-blunder-tracker-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ffxiv-market-board-tracker-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "FFXIV Market Board Tracker CLI",
+      "subtitle": "A local-first command-line tool for FFXIV crafters who want to find profitable crafts.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ffxiv-market-board-tracker-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "patient-education-simplifier-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Patient Education Simplifier CLI",
+      "subtitle": "A friendly, local-first command-line tool that rewrites patient education handouts into plain English at a configurable grade-school reading level.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/patient-education-simplifier-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-healthcare-resources-directory",
+      "tag": "Free",
+      "free": true,
+      "title": "Free AI Education Resources for Healthcare Workers",
+      "subtitle": "A curated directory of free AI education resources for nurses, CNAs, medical assistants, and other frontline healthcare workers.",
+      "meta": "App · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/free-healthcare-resources-directory",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ffxiv-crafting-optimizer-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "FFXIV Crafting Profitability Optimizer",
+      "subtitle": "A friendly, local-first command-line tool that helps FFXIV crafters find profitable crafts by comparing material costs against sale prices.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ffxiv-crafting-optimizer-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "chess-opening-trainer-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Chess Opening Trainer CLI",
+      "subtitle": "A local-first Python CLI for drilling chess openings from FEN-based positions with configurable difficulty.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/chess-opening-trainer-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "mcp-prompt-registry-server",
+      "tag": "Free",
+      "free": true,
+      "title": "MCP Prompt Registry Server",
+      "subtitle": "Keep track of the prompts that actually work — and share them across your chats and team.",
+      "meta": "App · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/mcp-prompt-registry-server",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-code-explainer-template",
+      "tag": "Free",
+      "free": true,
+      "title": "AI Code Explainer Template",
+      "subtitle": "A small, local-first Python template that explains source code in plain English Markdown using a local LLM.",
+      "meta": "App · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ai-code-explainer-template",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "kdp-metadata-organizer-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "kdp-meta",
+      "subtitle": "A friendly, local CLI for organizing KDP book metadata — series, categories, and keywords — with safe-by-default dry-run mode.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/kdp-metadata-organizer-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "resume-keyword-optimizer-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Resume Keyword Optimizer",
+      "subtitle": "A small, local-first Python CLI that helps job seekers tailor resumes to job descriptions by finding missing keywords and suggesting a skills-section rewrite.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/resume-keyword-optimizer-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "eob-tracker-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "EOB Tracker CLI",
+      "subtitle": "A small, local-first command line tool for logging Explanation of Benefits (EOB) statements.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/eob-tracker-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "advance-directive-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Advance Directive CLI",
+      "subtitle": "A small, local-first Python CLI that helps you draft a basic advance directive / healthcare proxy statement as a Markdown file.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/advance-directive-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "chess-elo-calculator-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Chess Elo Calculator CLI",
+      "subtitle": "A tiny, local-first Python command-line tool that calculates expected scores and updated Elo ratings from chess match results.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/chess-elo-calculator-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ffxiv-crafting-rotation-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "FFXIV Crafting Rotation CLI",
+      "subtitle": "A friendly, local-first Python CLI to build, save, and drill FFXIV (Final Fantasy XIV) crafting rotations, with step-by-step macro output you can paste straight into the game.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ffxiv-crafting-rotation-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "chess-visualization-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "boardviz",
+      "subtitle": "Local-first chess board visualization drill.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/chess-visualization-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "query-tracker-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Query Tracker CLI",
+      "subtitle": "A small, local-first command-line tool for writers tracking submissions to agents and publishers.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/query-tracker-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "medical-record-request-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Medical Records Request CLI",
+      "subtitle": "A local-first Python CLI that helps you draft printable HIPAA-style medical records requests and track each request's fulfillment — all on your own computer, with no accounts and nothing sent to the cloud.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/medical-record-request-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "document-expiry-tracker-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Document Expiry Tracker CLI",
+      "subtitle": "A friendly, local-first command-line tool to keep track of your passport, driver's license, insurance, and vehicle registration expiry dates — with reminders so nothing sneaks up on you.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/document-expiry-tracker-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "resale-packing-slip-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "resale-slip",
+      "subtitle": "Print packing slips and invoices for your eBay and Amazon shipments — no subscription, no cloud account, no data leaving your computer.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/resale-packing-slip-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "school-forms-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "School Forms Tracker",
+      "subtitle": "No accounts, no cloud, and no personal data leaves your machine.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/school-forms-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "blood-pressure-log-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Blood Pressure Log CLI",
+      "subtitle": "If you track your blood pressure on paper, you probably know the feeling: the notebook fills up, but by the time your next appointment rolls around, the patterns are hard to see.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/blood-pressure-log-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "resale-dispute-tracker-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Resale Dispute Tracker CLI",
+      "subtitle": "A friendly, local-first command-line tool that helps eBay and Amazon resellers keep track of open cases, returns, and refunds — and the response deadlines that come with them.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/resale-dispute-tracker-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "system-prompt-auditor-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "System Prompt Auditor",
+      "subtitle": "A tiny, local-first Python CLI that reads a system prompt and reports unsafe instructions, data leakage, and unclear behavior — before you deploy it.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/system-prompt-auditor-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ffxiv-server-picker-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "FFXIV Data Center & Server Picker",
+      "subtitle": "A friendly, local-first Python CLI that helps new Final Fantasy XIV players pick a data center and server based on language, population, and play style.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ffxiv-server-picker-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ollama-model-switcher-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "ollama-model-switcher CLI",
+      "subtitle": "A small, friendly command-line tool for people who run local AI models.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/ollama-model-switcher-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "chess-increment-calculator-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "chess-clock",
+      "subtitle": "A tiny, offline CLI for computing chess time controls.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/chess-increment-calculator-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "isbn-barcode-generator-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "ISBN Barcode Generator CLI",
+      "subtitle": "A tiny, offline command-line tool that turns an ISBN into a printable EAN-13 (ISBN-13) barcode SVG.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/isbn-barcode-generator-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "resale-crossposter-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "resale-crossposter-cli",
+      "subtitle": "A small, local-first command-line tool that drafts eBay and Amazon listing text (title, description, and item specifics) from one SKU record.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/resale-crossposter-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "doctor-question-builder-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Doctor Question Builder",
+      "subtitle": "A tiny, friendly command-line tool that helps you build a prioritized list of questions to bring to your doctor's appointment.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/doctor-question-builder-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "kdp-ad-spend-tracker-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "KDP Ad Spend Tracker CLI",
+      "subtitle": "A friendly, local-first command-line tool for KDP authors who want to understand their Amazon Ads performance — without spreadsheets, API keys, or complicated setup.",
+      "meta": "CLI · Free · Built with Kilo Code",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kilo-Projects-AtlasRearden8/kdp-ad-spend-tracker-cli",
+          "primary": true
+        }
+      ]
     }
   ],
   "qoderbuilds": [
@@ -15890,9 +18506,13 @@
       "meta": "Directory · Free · Built with Cline",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/Cline-Projects-AtlasRearden8/free-author-resource-directory",
+          "label": "Open it",
+          "href": "https://cline-projects-atlasrearden8.github.io/free-author-resource-directory/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Cline-Projects-AtlasRearden8/free-author-resource-directory"
         }
       ]
     },
@@ -15980,9 +18600,13 @@
       "meta": "Guide · Free · Built with Cline",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/Cline-Projects-AtlasRearden8/adhd-energy-aware-productivity-manual",
+          "label": "Open it",
+          "href": "https://cline-projects-atlasrearden8.github.io/adhd-energy-aware-productivity-manual/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Cline-Projects-AtlasRearden8/adhd-energy-aware-productivity-manual"
         }
       ]
     },
@@ -16047,6 +18671,36 @@
       ]
     },
     {
+      "id": "2",
+      "tag": "Free",
+      "free": true,
+      "title": "dm-ai-worldbuilding-handbook",
+      "subtitle": "Substantive beginner manual (Markdown docs/ + static HTML site/) for TTRPG Dungeon Masters and board game creators using AI for adventure generation, NPC creation, and campaign tracking.",
+      "meta": "Guide · Free · Built with Cline",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Cline-Projects-AtlasRearden8/2",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "tag": "Free",
+      "free": true,
+      "title": "KDP Ads Strategy Handbook",
+      "subtitle": "A substantive beginner manual for indie KDP authors managing Amazon Ads, using free local AI tools for keyword research, bid optimization, and performance tracking.",
+      "meta": "Guide · Free · Built with Cline",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Cline-Projects-AtlasRearden8/3",
+          "primary": true
+        }
+      ]
+    },
+    {
       "id": "kdp-series-blurb-suite",
       "tag": "Free",
       "free": true,
@@ -16100,9 +18754,13 @@
       "meta": "App · Free · Built with Cline",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/Cline-Projects-AtlasRearden8/adhd-five-minute-reset-webapp",
+          "label": "Open it",
+          "href": "https://cline-projects-atlasrearden8.github.io/adhd-five-minute-reset-webapp/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Cline-Projects-AtlasRearden8/adhd-five-minute-reset-webapp"
         }
       ]
     },
@@ -16115,9 +18773,13 @@
       "meta": "App · Free · Built with Cline",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/Cline-Projects-AtlasRearden8/ffxiv-retainer-venture-planner",
+          "label": "Open it",
+          "href": "https://cline-projects-atlasrearden8.github.io/ffxiv-retainer-venture-planner/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Cline-Projects-AtlasRearden8/ffxiv-retainer-venture-planner"
         }
       ]
     },
@@ -16475,9 +19137,13 @@
       "meta": "App · Free · Built with Cline",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/Cline-Projects-AtlasRearden8/low-energy-ai-workflows-manual",
+          "label": "Open it",
+          "href": "https://cline-projects-atlasrearden8.github.io/low-energy-ai-workflows-manual/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Cline-Projects-AtlasRearden8/low-energy-ai-workflows-manual"
         }
       ]
     },
@@ -16570,6 +19236,51 @@
           "primary": true
         }
       ]
+    },
+    {
+      "id": "4",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Offline Chess Tools Directory",
+      "subtitle": "A curated, categorized directory of free, offline-capable chess tools that require zero account creation.",
+      "meta": "App · Free · Built with Cline",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Cline-Projects-AtlasRearden8/4",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "tag": "Free",
+      "free": true,
+      "title": "Free AI Prompt Library for Authors",
+      "subtitle": "A curated directory of free AI prompts specifically for authors, writers, and content creators.",
+      "meta": "App · Free · Built with Cline",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Cline-Projects-AtlasRearden8/5",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "tag": "Free",
+      "free": true,
+      "title": "prompt-comparer-cli",
+      "subtitle": "Python CLI that side-by-side compares prompt outputs across any OpenAI-compatible endpoint (including Ollama) with latency, cost-per-token, and quality metrics.",
+      "meta": "CLI · Free · Built with Cline",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Cline-Projects-AtlasRearden8/6",
+          "primary": true
+        }
+      ]
     }
   ],
   "copilotbuilds": [
@@ -16612,9 +19323,13 @@
       "meta": "Guide · Free · Built with GitHub Copilot",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/Copilot-Projects-AtlasRearden8/free-static-site-hosting-guide",
+          "label": "Open it",
+          "href": "https://copilot-projects-atlasrearden8.github.io/free-static-site-hosting-guide/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Copilot-Projects-AtlasRearden8/free-static-site-hosting-guide"
         }
       ]
     },
@@ -16657,9 +19372,13 @@
       "meta": "App · Free · Built with GitHub Copilot",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/Copilot-Projects-AtlasRearden8/adhd-bill-due-radar-webapp",
+          "label": "Open it",
+          "href": "https://copilot-projects-atlasrearden8.github.io/adhd-bill-due-radar-webapp/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Copilot-Projects-AtlasRearden8/adhd-bill-due-radar-webapp"
         }
       ]
     },
@@ -16672,9 +19391,13 @@
       "meta": "App · Free · Built with GitHub Copilot",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/Copilot-Projects-AtlasRearden8/ffxiv-craft-shopping-splitter",
+          "label": "Open it",
+          "href": "https://copilot-projects-atlasrearden8.github.io/ffxiv-craft-shopping-splitter/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Copilot-Projects-AtlasRearden8/ffxiv-craft-shopping-splitter"
         }
       ]
     },
@@ -16687,9 +19410,13 @@
       "meta": "App · Free · Built with GitHub Copilot",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/Copilot-Projects-AtlasRearden8/chess-endgame-drill-cards",
+          "label": "Open it",
+          "href": "https://copilot-projects-atlasrearden8.github.io/chess-endgame-drill-cards/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Copilot-Projects-AtlasRearden8/chess-endgame-drill-cards"
         }
       ]
     },
@@ -16710,6 +19437,51 @@
     }
   ],
   "kirobuilds": [
+    {
+      "id": "beginner-git-recovery-manual",
+      "tag": "Free",
+      "free": true,
+      "title": "Git Recovery Manual for Solo Builders",
+      "subtitle": "A plain-English, step-by-step guide to fixing git mistakes, managing branches, and sending pull requests when you're working alone.",
+      "meta": "Guide · Free · Built with Kiro",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kiro-Projects-AtlasRearden8/beginner-git-recovery-manual",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "local-llm-system-prompt-kit",
+      "tag": "Free",
+      "free": true,
+      "title": "Local LLM System Prompt Kit",
+      "subtitle": "A collection of tested system prompts and a Python CLI validator for local 3B-8B models.",
+      "meta": "Guide · Free · Built with Kiro",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kiro-Projects-AtlasRearden8/local-llm-system-prompt-kit",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-static-site-hosting-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "The Free Static Site Hosting Guide",
+      "subtitle": "This work is licensed under the MIT License.",
+      "meta": "Guide · Free · Built with Kiro",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kiro-Projects-AtlasRearden8/free-static-site-hosting-guide",
+          "primary": true
+        }
+      ]
+    },
     {
       "id": "mcp-config-secret-scanner-cli",
       "tag": "Free",
@@ -16749,9 +19521,13 @@
       "meta": "App · Free · Built with Kiro",
       "links": [
         {
-          "label": "View on GitHub",
-          "href": "https://github.com/Kiro-Projects-AtlasRearden8/free-tier-quota-calendar-webapp",
+          "label": "Open it",
+          "href": "https://kiro-projects-atlasrearden8.github.io/free-tier-quota-calendar-webapp/",
           "primary": true
+        },
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kiro-Projects-AtlasRearden8/free-tier-quota-calendar-webapp"
         }
       ]
     },
@@ -16799,9 +19575,99 @@
           "primary": true
         }
       ]
+    },
+    {
+      "id": "kdp-paperback-spine-calc-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "KDP Paperback Spine Width Calculator",
+      "subtitle": "A Python CLI that computes KDP paperback spine width, bleed margins, and cover canvas pixel dimensions from page count and paper type.",
+      "meta": "CLI · Free · Built with Kiro",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kiro-Projects-AtlasRearden8/kdp-paperback-spine-calc-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "reseller-inventory-aging-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Reseller Inventory Aging CLI",
+      "subtitle": "A free, local-first CLI tool for eBay/Amazon resellers to track listing age, spot stale SKUs, and get markdown pricing suggestions — all from a simple CSV inventory file.",
+      "meta": "CLI · Free · Built with Kiro",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kiro-Projects-AtlasRearden8/reseller-inventory-aging-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "adhd-bill-due-radar-webapp",
+      "tag": "Free",
+      "free": true,
+      "title": "ADHD Bill Due Radar",
+      "subtitle": "A local-first, offline-capable web application designed specifically for people with ADHD to track bills, subscriptions, and important renewals with visual urgency indicators that work for color-blind users.",
+      "meta": "App · Free · Built with Kiro",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Kiro-Projects-AtlasRearden8/adhd-bill-due-radar-webapp",
+          "primary": true
+        }
+      ]
     }
   ],
   "antigravitybuilds": [
+    {
+      "id": "beginner-terminal-shortcuts-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "Beginner Terminal Shortcuts Guide",
+      "subtitle": "A plain-English manual and interactive static site for everyday terminal shortcuts—written so you can stop mashing arrow keys, stop accidentally killing your local server with Ctrl+C, and actually enjoy working in…",
+      "meta": "Guide · Free · Built with Google Antigravity",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Antigravity-Projects-AtlasRearden8/beginner-terminal-shortcuts-guide",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ai-hallucinations-fact-check-manual",
+      "tag": "Free",
+      "free": true,
+      "title": "AI Hallucinations & Fact-Check Manual",
+      "subtitle": "A plain-English, step-by-step field manual for everyday AI users and students.",
+      "meta": "Guide · Free · Built with Google Antigravity",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Antigravity-Projects-AtlasRearden8/ai-hallucinations-fact-check-manual",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "kdp-formatting-without-tears-guide",
+      "tag": "Free",
+      "free": true,
+      "title": "KDP Formatting Without Tears",
+      "subtitle": "A plain-English, step-by-step beginner manual for indie authors formatting paperbacks for Amazon KDP—covering trim sizes, margins, gutter math, taming Microsoft Word (and LibreOffice/Google Docs), clean PDF export,…",
+      "meta": "Guide · Free · Built with Google Antigravity",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Antigravity-Projects-AtlasRearden8/kdp-formatting-without-tears-guide",
+          "primary": true
+        }
+      ]
+    },
     {
       "id": "resale-sku-label-sheet-cli",
       "tag": "Free",
@@ -16813,6 +19679,156 @@
         {
           "label": "View on GitHub",
           "href": "https://github.com/Antigravity-Projects-AtlasRearden8/resale-sku-label-sheet-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "nurse-shift-swap-board-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Nurse Shift-Swap Board CLI",
+      "subtitle": "A simple, local-first Python command-line tool for hospital nurses and unit coordinators to record shift-swap offers and requests in a local JSON file, list open swaps sorted by date, and export a clean plain-text…",
+      "meta": "CLI · Free · Built with Google Antigravity",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Antigravity-Projects-AtlasRearden8/nurse-shift-swap-board-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "pantry-expiry-tracker-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Pantry Expiry Tracker CLI",
+      "subtitle": "A simple, local-first Python CLI that tracks pantry item expiry dates, warns you about items expiring soon, and prints a clean shopping remainder list.",
+      "meta": "CLI · Free · Built with Google Antigravity",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Antigravity-Projects-AtlasRearden8/pantry-expiry-tracker-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "podcast-chapter-timestamp-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "Podcast Chapter Timestamp CLI",
+      "subtitle": "A zero-dependency Python CLI that turns plain-text chapter notes into clean, validated chapter formats for YouTube, Spotify, Apple Podcasts, Podcasting 2.0 JSON, Podlove Simple Chapters XML, and WebVTT.",
+      "meta": "CLI · Free · Built with Google Antigravity",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Antigravity-Projects-AtlasRearden8/podcast-chapter-timestamp-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-color-contrast-checker-webapp",
+      "tag": "Free",
+      "free": true,
+      "title": "Plain-English Color Contrast Checker",
+      "subtitle": "An offline, zero-dependency HTML/JS tool that checks text and background color contrast, explains WCAG AA/AAA results in plain English, and offers one-click color nudges to make failing text readable.",
+      "meta": "App · Free · Built with Google Antigravity",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Antigravity-Projects-AtlasRearden8/free-color-contrast-checker-webapp",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-local-ai-datasets-directory",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Local AI Datasets Directory",
+      "subtitle": "A clean, beginner-friendly directory of free, legal, ready-to-ingest sample datasets (public-domain books, open QA, and tabular CSVs) for learners testing local RAG, Ollama, Open WebUI, LM Studio, and…",
+      "meta": "App · Free · Built with Google Antigravity",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Antigravity-Projects-AtlasRearden8/free-local-ai-datasets-directory",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "free-nurse-shift-discounts-directory",
+      "tag": "Free",
+      "free": true,
+      "title": "Free Nurse Shift Discounts Directory",
+      "subtitle": "An ad-free, local-first directory of standing discounts and freebies for nurses and allied healthcare workers—organized by verification method (ID.me, Badge / SheerID, .edu / .org Email) and category (Footwear,…",
+      "meta": "App · Free · Built with Google Antigravity",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Antigravity-Projects-AtlasRearden8/free-nurse-shift-discounts-directory",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ebay-bundle-lot-pricer-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "eBay Bundle & Lot Pricer CLI",
+      "subtitle": "An offline, zero-dependency Python CLI that helps eBay and thrift resellers compare parting out, bundling all, and hybrid strategies for mixed lots—factoring in eBay final value fees, per-order fixed fees, USPS…",
+      "meta": "CLI · Free · Built with Google Antigravity",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Antigravity-Projects-AtlasRearden8/ebay-bundle-lot-pricer-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "kdp-back-cover-blurb-linter-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "kdp-blurb-lint",
+      "subtitle": "A fast, offline-first Python CLI for indie authors that lints Amazon KDP back-cover blurbs for mobile fold length, hook clarity, and HTML tag safety—with optional local Ollama / OpenAI-compatible rewrite suggestions…",
+      "meta": "CLI · Free · Built with Google Antigravity",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Antigravity-Projects-AtlasRearden8/kdp-back-cover-blurb-linter-cli",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "adhd-bill-autopay-audit-webapp",
+      "tag": "Free",
+      "free": true,
+      "title": "ADHD Bill & Autopay Audit",
+      "subtitle": "A calm, local-first web app for tracking autopay vs.",
+      "meta": "App · Free · Built with Google Antigravity",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Antigravity-Projects-AtlasRearden8/adhd-bill-autopay-audit-webapp",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ffxiv-retainer-inventory-search-cli",
+      "tag": "Free",
+      "free": true,
+      "title": "FFXIV Retainer Inventory Search CLI",
+      "subtitle": "A zero-dependency, offline Python CLI for Final Fantasy XIV players to search exported retainer and Chocobo Saddlebag CSVs by item name, quantity, retainer, slot, and HQ status—so you stop re-buying materials you…",
+      "meta": "CLI · Free · Built with Google Antigravity",
+      "links": [
+        {
+          "label": "View on GitHub",
+          "href": "https://github.com/Antigravity-Projects-AtlasRearden8/ffxiv-retainer-inventory-search-cli",
           "primary": true
         }
       ]
