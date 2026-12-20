@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-20T05:15:03.205Z",
- "contentHash": "7e7da4c1ceabbef2",
+ "updatedAt": "2026-12-20T22:09:15.878Z",
+ "contentHash": "9ee9062cbc91de44",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -293,23 +293,6 @@
    "publishedAt": null
   },
   {
-   "id": "0fac4e2cb0df4d857ad9",
-   "kind": "deal",
-   "title": "Knock Knock App: lifetime deal — $69",
-   "summary": "Spot who's ready to buy and let AI agents greet, follow up and book them before anyone else Rated 3.0/5 by 1 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/knock-knock-app/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 69,
-   "originalPrice": 0,
-   "value": "$69",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-12-10T15:24:33.154Z",
-   "publishedAt": null
-  },
-  {
    "id": "d42070bd4fc80fc920a7",
    "kind": "deal",
    "title": "QuQi: lifetime deal — $49",
@@ -472,23 +455,6 @@
    "offerTypeLabel": "Lifetime deal",
    "price": 59,
    "originalPrice": 299,
-   "value": "$59",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-10-22T14:35:11.982Z",
-   "publishedAt": null
-  },
-  {
-   "id": "05450a72c888b36f18ac",
-   "kind": "deal",
-   "title": "AdaptlyPost: lifetime deal — $59",
-   "summary": "Plan, schedule, and publish to 13 social platforms with AI-powered captions, images, and automation Rated 4.9/5 by 120 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/adaptlypost/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 59,
-   "originalPrice": 190,
    "value": "$59",
    "vendor": null,
    "approval": null,
@@ -837,6 +803,23 @@
    "source": "Hacker News",
    "firstSeenAt": "2026-11-24T20:28:04.555Z",
    "publishedAt": "2026-11-24T20:27:10.000Z"
+  },
+  {
+   "id": "dbdfb77b2984a6e5fa0f",
+   "kind": "deal",
+   "title": "Google provides global free access to Gemini Tasks, an AI agent that automates repetitive tasks",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RVlljM2NXb25XaE5hRHFQODhRRjZjaTFEOFE1MVlOenQ3eWVkUUg5UnlrcktjNXloQlEtZFJFS19oLWhMeHJPUGhYVWxKTTdldlVIa3Z4d09HM2tEdm5kSVJ0Nk9CMnFOVW1R?oc=5",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "TechPana",
+   "firstSeenAt": "2026-12-20T22:05:38.957Z",
+   "publishedAt": "2026-12-18T12:54:36.000Z"
   },
   {
    "id": "7e14fe7624ef5a59b353",
