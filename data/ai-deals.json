@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-21T23:15:02.979Z",
- "contentHash": "13d5dc988db74418",
+ "updatedAt": "2026-12-22T05:15:08.497Z",
+ "contentHash": "0469a31fc3af8e71",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -174,23 +174,6 @@
    "publishedAt": "2026-12-11T23:59:26.000Z"
   },
   {
-   "id": "de555f25e6aa0b48a9e2",
-   "kind": "deal",
-   "title": "This AI Platform Gives You Lifetime Access To 20+ AI Models For A$90",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWVlfdUI2VGtvVGVkY05pUmN1a1ZoYllXNnlONHlUZ0tuZUw5cFVjOGJxZGVkU0FDWmdadWltWmVkM2ZhSThvRXIyRkNvRzcxWjhsYlRCWER6SmFLeHlOSFFkS1NMZFhmVXhqcVU5d2lUeklqR0d2cE9JMnhBMnlzMWktR0U5YW9zNXFNMDVOVzhDWVo1OTBOd01EcjlGNF9NMU1uREJIYw?oc=5",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": null,
-   "originalPrice": null,
-   "value": "$90",
-   "vendor": null,
-   "approval": null,
-   "source": "Lifehacker",
-   "firstSeenAt": "2026-12-08T11:21:37.704Z",
-   "publishedAt": "2026-12-08T00:01:37.000Z"
-  },
-  {
    "id": "d3da4df192af9b5a80ea",
    "kind": "deal",
    "title": "AutomateNexus CRM: lifetime deal — $49",
@@ -276,23 +259,6 @@
    "publishedAt": null
   },
   {
-   "id": "c2c1e319192952691b40",
-   "kind": "deal",
-   "title": "Brizy Cloud: lifetime deal — $79",
-   "summary": "Create client sites with AI and run your whole website agency from one no-code platform Rated 4.1/5 by 190 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/brizy/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 79,
-   "originalPrice": 708,
-   "value": "$79",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-12-14T14:46:51.780Z",
-   "publishedAt": null
-  },
-  {
    "id": "50588b1c3b4521dc158c",
    "kind": "deal",
    "title": "Shadcn Studio: lifetime deal — $49",
@@ -303,6 +269,23 @@
    "price": 49,
    "originalPrice": 588,
    "value": "$49",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-12-14T14:46:51.780Z",
+   "publishedAt": null
+  },
+  {
+   "id": "c2c1e319192952691b40",
+   "kind": "deal",
+   "title": "Brizy Cloud: lifetime deal — $79",
+   "summary": "Create client sites with AI and run your whole website agency from one no-code platform Rated 4.1/5 by 190 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/brizy/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 79,
+   "originalPrice": 708,
+   "value": "$79",
    "vendor": null,
    "approval": null,
    "source": "AppSumo",
@@ -514,20 +497,20 @@
    "publishedAt": null
   },
   {
-   "id": "ef2d6e36fb2cda813ad0",
+   "id": "df690ccfdf2a75def473",
    "kind": "deal",
-   "title": "Rockstar Texting: lifetime deal — $99",
-   "summary": "White label texting, CRM and AI replies your clients pay you for every month Rated 5.0/5 by 4 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/rockstar-texting/",
+   "title": "Scorper: lifetime deal — $69",
+   "summary": "AI carousel generator: make viral-style carousels and post directly to socials.",
+   "url": "https://appsumo.com/products/scorper/",
    "offerType": "lifetime",
    "offerTypeLabel": "Lifetime deal",
-   "price": 99,
-   "originalPrice": 990,
-   "value": "$99",
+   "price": 69,
+   "originalPrice": 0,
+   "value": "$69",
    "vendor": null,
    "approval": null,
    "source": "AppSumo",
-   "firstSeenAt": "2026-12-19T01:49:49.883Z",
+   "firstSeenAt": "2026-12-22T04:21:06.790Z",
    "publishedAt": null
   },
   {
@@ -839,23 +822,6 @@
    "publishedAt": "2026-11-26T10:15:00.000Z"
   },
   {
-   "id": "38936bf06c55d9067ee2",
-   "kind": "deal",
-   "title": "Google adds GIF creation to Gemini, with free access in eight countries",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ205RjkyckY4Tk5vNlA4M3FEUXlwVnY0VGd6dEl6a2ItWUFQa1RFR05HNGZfekR6S1BiSlJlaFg2Szd0T2hSRWkzNFJTNDRodlIzcVhQN1RFMDV5N0JBWWRjUXdNNXBaUFVWX3JQLWpEdmZFUDVkckM0Y2tlQW4yRUFmXzUwOVlka0NVZTdBbHdZSDMwNlZvYnlqS0x2cWVrNE5oYXpBcU56WmZLZkE?oc=5",
-   "offerType": "free",
-   "offerTypeLabel": "Free access",
-   "price": null,
-   "originalPrice": null,
-   "value": null,
-   "vendor": null,
-   "approval": null,
-   "source": "Business Upturn",
-   "firstSeenAt": "2026-11-23T00:38:41.139Z",
-   "publishedAt": "2026-11-22T03:29:49.000Z"
-  },
-  {
    "id": "7d3339737698f888bc4e",
    "kind": "deal",
    "title": "Show HN: Call / meeting recorder for Mac. open source local models or free cloud",
@@ -1024,6 +990,23 @@
    "source": "TechRadar",
    "firstSeenAt": "2026-11-26T19:57:27.796Z",
    "publishedAt": "2026-11-26T13:51:06.000Z"
+  },
+  {
+   "id": "bb4c3c1903f9969bb260",
+   "kind": "deal",
+   "title": "MITNC License, a license that prohibits Anthropic from accessing free software",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUWVqZFl3NUFZTVhGTUtwZWtZWXdxQW04UUYyeTRZSUY2UDJyWmVtd2FNNm9RcTJwU2xKMG1VMDlzZHFZcDE2R0VVMDZjV0VuVEJNTUZOMjVoZV9yTmNBS3pXTDBDZWFqU3ZCZC00UUcxYlZ5UV9GR2dqaG5veE4ySjFaWnRDM0thaHdRajBWWE1xSmpGYXdMbg?oc=5",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "Observatorio Blockchain",
+   "firstSeenAt": "2026-12-22T00:19:02.875Z",
+   "publishedAt": "2026-12-21T16:00:00.000Z"
   },
   {
    "id": "52e1b4d4ca21ab70e9f0",
@@ -1415,6 +1398,23 @@
    "source": "Hacker News",
    "firstSeenAt": "2026-11-23T19:16:56.299Z",
    "publishedAt": "2026-11-23T16:17:11.000Z"
+  },
+  {
+   "id": "96db096dde32ffb41188",
+   "kind": "deal",
+   "title": "Licensable picture: South Korea to launch free access \"AI for All\" chatbots and agents",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORlltNjRxMWpKcUVQb2VQYmJRaDktblQ4QnlUY1oxYUUyUE9YZVVJREgyemhZRHdBRXpfXzJpdmY3dGpnSm01VklTU2hPSmRVeUQtY0pCNXFPU0lsNUJwcEdQZWxnSi0tdmltNHZfWTJsMWpGTkdmSHhja0ZBYUJZV0Z1MXZSN3Y0Ynphb2VHYTFsaDBPWnI4WnJGbkJxbS1janhFT04xbXk0bUJPTFVuelRYdk5OaGl5THZGTld0LWNNYmdNTmRxa1lPRXBKa1NYZnZFVEREUUhvVVJFUnluQ0NRZzRNS0Z5aWxn?oc=5",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "Reuters Connect",
+   "firstSeenAt": "2026-12-21T23:18:31.811Z",
+   "publishedAt": "2026-12-14T06:42:00.000Z"
   },
   {
    "id": "aeca91228f88541bee34",
