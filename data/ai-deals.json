@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-22T11:15:03.272Z",
- "contentHash": "f8a5a4fd87be26a0",
+ "updatedAt": "2026-12-22T17:15:02.085Z",
+ "contentHash": "1eb959e3af83dec2",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -191,6 +191,23 @@
    "publishedAt": null
   },
   {
+   "id": "eb80f0fbb55d81659208",
+   "kind": "deal",
+   "title": "AgentiSend Email: lifetime deal — $19",
+   "summary": "Run transactional email under your own brand, with send budgets and a kill switch for every AI agent Rated 5.0/5 by 3 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/agentisend/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 19,
+   "originalPrice": 468,
+   "value": "$19",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-12-22T14:26:16.597Z",
+   "publishedAt": null
+  },
+  {
    "id": "dcb44ed48a572027b25e",
    "kind": "deal",
    "title": "Stride: lifetime deal — $69",
@@ -290,6 +307,23 @@
    "approval": null,
    "source": "AppSumo",
    "firstSeenAt": "2026-12-14T14:46:51.780Z",
+   "publishedAt": null
+  },
+  {
+   "id": "30073c5dd567d93ba50e",
+   "kind": "deal",
+   "title": "Storytime: lifetime deal — $49",
+   "summary": "Record one take and get back a finished video, cut, captioned and designed by an AI editor Rated 4.8/5 by 11 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/storytime/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 49,
+   "originalPrice": 120,
+   "value": "$49",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-12-10T13:23:31.131Z",
    "publishedAt": null
   },
   {
@@ -460,6 +494,40 @@
    "approval": null,
    "source": "AppSumo",
    "firstSeenAt": "2026-10-22T16:36:23.183Z",
+   "publishedAt": null
+  },
+  {
+   "id": "e81e1325a39a19914583",
+   "kind": "deal",
+   "title": "Taskip: lifetime deal — $69",
+   "summary": "Run your whole agency from one AI-first client portal",
+   "url": "https://appsumo.com/products/taskip/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 69,
+   "originalPrice": 230,
+   "value": "$69",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-12-22T14:26:16.597Z",
+   "publishedAt": null
+  },
+  {
+   "id": "67fb3ede6f1ea5efef50",
+   "kind": "deal",
+   "title": "LeadStal: lifetime deal — $59",
+   "summary": "Find verified leads, send AI-personalized cold emails, and follow up automatically",
+   "url": "https://appsumo.com/products/leadstal/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 59,
+   "originalPrice": 0,
+   "value": "$59",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-12-22T14:26:16.597Z",
    "publishedAt": null
   },
   {
