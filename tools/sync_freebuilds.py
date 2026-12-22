@@ -205,8 +205,11 @@ def render_fallbacks(src_cfg, items):
 def sync(src_cfg):
     """Sync one org. Returns (added, upgraded, changed_pages)."""
     org, key = src_cfg["org"], src_cfg["list"]
-    repos = gh_json("repo", "list", org, "--limit", "1000", "--json", "name,visibility,url,createdAt")
-    repos = sorted((r for r in repos if r["visibility"] == "PUBLIC"), key=lambda r: r["createdAt"])
+    repos = gh_json("repo", "list", org, "--limit", "1000", "--json", "name,visibility,url,createdAt,isEmpty")
+    empty = [r["name"] for r in repos if r["visibility"] == "PUBLIC" and r["isEmpty"]]
+    if empty:  # nothing to list yet, and the contents API answers 404; a later run adds them once they have files
+        log(f"{src_cfg['name']}: skipped {len(empty)} empty ({', '.join(empty[:8])}{'…' if len(empty) > 8 else ''})")
+    repos = sorted((r for r in repos if r["visibility"] == "PUBLIC" and not r["isEmpty"]), key=lambda r: r["createdAt"])
     data = json.loads(ITEMS.read_text(encoding="utf-8"))
     items = data.setdefault(key, [])
     known = {i["id"] for i in items}
