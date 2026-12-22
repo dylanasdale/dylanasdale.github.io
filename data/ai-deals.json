@@ -1,8 +1,42 @@
 {
- "updatedAt": "2026-12-20T05:15:03.205Z",
- "contentHash": "7e7da4c1ceabbef2",
+ "updatedAt": "2026-12-21T23:15:02.979Z",
+ "contentHash": "13d5dc988db74418",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
+  {
+   "id": "763d2dcbe9dcc5e2870b",
+   "kind": "deal",
+   "title": "Get lifetime access to ChatGPT, Claude, DeepSeek, and more for $28",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLU5JLXFBVmZwWnhMYnBZM2FDUG5xb2JaRV8tS2UwM0xzVm8xNks5cUItM012aDg1UGpoR1JPSDdTajkwVm5CQkYwWThqUTFOQW5PYzVrdHhfSkhfT25odDY0bDM4QlczcUNCZ0xQLWRJSDI0aDMyaXBsM3ZtS2pfYnN0aUt1WEYxaGZzV3NSYmdicHRa?oc=5",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": null,
+   "originalPrice": null,
+   "value": "$28",
+   "vendor": null,
+   "approval": null,
+   "source": "New Atlas",
+   "firstSeenAt": "2026-12-21T22:18:00.957Z",
+   "publishedAt": "2026-12-21T22:08:36.000Z"
+  },
+  {
+   "id": "fa797b1a6bd7b017dca7",
+   "kind": "deal",
+   "title": "Normally $540, lifetime access to GPT, Claude, and more is $65 today",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWtjdF93cDlRV2tfUUJjUkdrVTBtdk53cDhhb3k4Q3MtckFRY2ZJZVJOOHRRUjZ4RF94UTdnV1RwMXJkb0V1MVVGSzRBRFozRTdteWx0RWlGN1lFb2pyaDAzTXBfdFRwYU90ZGFvWXRJRHJHemR1ejZrS2JGamd4ai1ndjA5dFJHcnBDc0ZSbVl4em84elA4UlFQQ29hRmJSUTRDbzFMY2p0c0FsUHfSAbMBQVVfeXFMT3JyU0VuaEhlNktwNzZ3N2w5Q3pTZW4wR2VOY3FFSnpMb1dTZk5nWDRYZE9tek1IWWc5WnE4RExrQnRRWW8wVE1uZEtpM05EcWRXLTFxOWM2dlBUdzdTelVORGtOaFdiX0N5RlFVV1pTOFhEQ1lzYXM0aV9aZUg1d0VSMWlpRnhRWnROWFZJS1RGaTJCRGRDc3NJd2JfNHl6UXJjTlV0M2JJb3I1UjJ2ZHBTZXM?oc=5",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": null,
+   "originalPrice": null,
+   "value": "$540,",
+   "vendor": null,
+   "approval": null,
+   "source": "BleepingComputer",
+   "firstSeenAt": "2026-12-21T13:13:20.197Z",
+   "publishedAt": "2026-12-21T12:11:18.000Z"
+  },
   {
    "id": "24518fdb4f25b4a467b3",
    "kind": "deal",
@@ -208,23 +242,6 @@
    "publishedAt": null
   },
   {
-   "id": "129a284572ef98fab4a4",
-   "kind": "deal",
-   "title": "CubeWP Sites: lifetime deal — $59",
-   "summary": "Launch a store, directory or website in minutes with AI editing and managed hosting. Lifetime access Rated 5.0/5 by 3 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/cubewp-sites/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 59,
-   "originalPrice": 648,
-   "value": "$59",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-12-18T08:41:05.275Z",
-   "publishedAt": null
-  },
-  {
    "id": "4d53ad77be08dafa0d88",
    "kind": "deal",
    "title": "PostDashPro: lifetime deal — $39",
@@ -293,23 +310,6 @@
    "publishedAt": null
   },
   {
-   "id": "0fac4e2cb0df4d857ad9",
-   "kind": "deal",
-   "title": "Knock Knock App: lifetime deal — $69",
-   "summary": "Spot who's ready to buy and let AI agents greet, follow up and book them before anyone else Rated 3.0/5 by 1 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/knock-knock-app/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 69,
-   "originalPrice": 0,
-   "value": "$69",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-12-10T15:24:33.154Z",
-   "publishedAt": null
-  },
-  {
    "id": "d42070bd4fc80fc920a7",
    "kind": "deal",
    "title": "QuQi: lifetime deal — $49",
@@ -324,6 +324,23 @@
    "approval": null,
    "source": "AppSumo",
    "firstSeenAt": "2026-11-29T11:39:53.671Z",
+   "publishedAt": null
+  },
+  {
+   "id": "abb00a48a1cd98877aee",
+   "kind": "deal",
+   "title": "Plutio: lifetime deal — $79",
+   "summary": "Manage projects, proposals, contracts, invoices, and a client portal in one CRM powered by Super Work AI Rated 4.6/5 by 197 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/plutio/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 79,
+   "originalPrice": 954,
+   "value": "$79",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-11-20T18:37:50.410Z",
    "publishedAt": null
   },
   {
@@ -354,6 +371,23 @@
    "price": 49,
    "originalPrice": 0,
    "value": "$49",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-11-19T05:17:29.929Z",
+   "publishedAt": null
+  },
+  {
+   "id": "2f8c786cf478880a2a74",
+   "kind": "deal",
+   "title": "Dialora: lifetime deal — $59",
+   "summary": "Answer calls, qualify leads, and book appointments 24/7 with a no-code AI voice agent Rated 4.0/5 by 83 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/dialora/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 59,
+   "originalPrice": 989,
+   "value": "$59",
    "vendor": null,
    "approval": null,
    "source": "AppSumo",
@@ -480,23 +514,6 @@
    "publishedAt": null
   },
   {
-   "id": "05450a72c888b36f18ac",
-   "kind": "deal",
-   "title": "AdaptlyPost: lifetime deal — $59",
-   "summary": "Plan, schedule, and publish to 13 social platforms with AI-powered captions, images, and automation Rated 4.9/5 by 120 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/adaptlypost/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 59,
-   "originalPrice": 190,
-   "value": "$59",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-10-22T14:35:11.982Z",
-   "publishedAt": null
-  },
-  {
    "id": "ef2d6e36fb2cda813ad0",
    "kind": "deal",
    "title": "Rockstar Texting: lifetime deal — $99",
@@ -582,6 +599,23 @@
    "publishedAt": null
   },
   {
+   "id": "62450730d47c052f4272",
+   "kind": "deal",
+   "title": "Nuwtonic SEO: lifetime deal — $69",
+   "summary": "Monitor rankings, optimize pages, and generate GEO-ready content for AI search Rated 4.8/5 by 100 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/nuwtonic/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 69,
+   "originalPrice": 1200,
+   "value": "$69",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-10-23T09:44:58.584Z",
+   "publishedAt": null
+  },
+  {
    "id": "4e9674672fe2d49429eb",
    "kind": "deal",
    "title": "Motionflare: lifetime deal — $59",
@@ -650,6 +684,23 @@
    "source": "Wisevoter",
    "firstSeenAt": "2026-12-12T03:24:28.645Z",
    "publishedAt": "2026-12-12T03:05:00.000Z"
+  },
+  {
+   "id": "1b94613ca28628bcdfd8",
+   "kind": "deal",
+   "title": "Claude Sonnet 5.6 is free, what you can do with it and the limits of the Free plan",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSzdYZDJGV2Z5LTI3ODk0ZjRCVjJkeW9tMVg2emU4MEF0eXZyOHc1MHBZQm9UY3lucnZOdDg1QU1mTEROWHRzdmdZMnF5dTlyTkxQbkVvSDQ0WVhZSENjS1R3OUxPVWlsQXBQTDlQV3ZGNGJqSFNtN2dlVWZJUjhaRjFyWktJRjg?oc=5",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "Meteora Web",
+   "firstSeenAt": "2026-12-21T22:18:00.957Z",
+   "publishedAt": "2026-12-21T21:24:15.000Z"
   },
   {
    "id": "1cb96ddf16964470c982",
@@ -805,23 +856,6 @@
    "publishedAt": "2026-11-22T03:29:49.000Z"
   },
   {
-   "id": "a97929153fb2b0becce8",
-   "kind": "deal",
-   "title": "UC gives students free access to ChatGPT. Faculty say OpenAI deal is ‘unwise’",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUnVjZmRnYXJRcWdVM3lrQUh3R0NDQ2hXckhkdkdiVWlTbHRIbGJ2SHNEMS1YQ2NvVEhoSUN1REpiZWRvQUFoOVVtZzVvaE9wWmo4a29VOG1WTXJ6ZENoU2t2cmFjV1hPdFpqSDlKSy1WWW5LTXdlWGVoblVMY0J5bUZXUEt2SVXSAY8BQVVfeXFMUDdMdHFOY2VaY2Rla3NjRFpyME5qRVJPUllJOWpCSWNYSWxtQ3d6SUNBZ3ZHMEg5MmZxdnpldDQtLVFaRzhicnZaN3lTY2ZqdXhncVlhVmJKU0RaaXI3TFBuenp0YS1sLWxrcTJYQkdQWFh3dS1VbHRZRHV4OVZQckZvcy05NHB5eS1xRWljNEE?oc=5",
-   "offerType": "free",
-   "offerTypeLabel": "Free access",
-   "price": null,
-   "originalPrice": null,
-   "value": null,
-   "vendor": null,
-   "approval": null,
-   "source": "EdSource",
-   "firstSeenAt": "2026-11-22T17:35:04.342Z",
-   "publishedAt": "2026-11-21T02:03:38.000Z"
-  },
-  {
    "id": "7d3339737698f888bc4e",
    "kind": "deal",
    "title": "Show HN: Call / meeting recorder for Mac. open source local models or free cloud",
@@ -837,6 +871,23 @@
    "source": "Hacker News",
    "firstSeenAt": "2026-11-24T20:28:04.555Z",
    "publishedAt": "2026-11-24T20:27:10.000Z"
+  },
+  {
+   "id": "dbdfb77b2984a6e5fa0f",
+   "kind": "deal",
+   "title": "Google provides global free access to Gemini Tasks, an AI agent that automates repetitive tasks",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RVlljM2NXb25XaE5hRHFQODhRRjZjaTFEOFE1MVlOenQ3eWVkUUg5UnlrcktjNXloQlEtZFJFS19oLWhMeHJPUGhYVWxKTTdldlVIa3Z4d09HM2tEdm5kSVJ0Nk9CMnFOVW1R?oc=5",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "TechPana",
+   "firstSeenAt": "2026-12-20T22:05:38.957Z",
+   "publishedAt": "2026-12-18T12:54:36.000Z"
   },
   {
    "id": "7e14fe7624ef5a59b353",
@@ -973,6 +1024,23 @@
    "source": "TechRadar",
    "firstSeenAt": "2026-11-26T19:57:27.796Z",
    "publishedAt": "2026-11-26T13:51:06.000Z"
+  },
+  {
+   "id": "52e1b4d4ca21ab70e9f0",
+   "kind": "deal",
+   "title": "Proton Launches AI Translator With Free Access Across 75 Languages",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yeWQzUG9BRUJoelVFWm50Q1NBbEtsVVp5S2kyU2ZGVG5yZGhZa1VzV2w5bUhKWUVZNFlEMUd0aWZoZDN6SWVzaHdjMmR5OG4tMXNTQ0FGWnY1WHM?oc=5",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "www.tokenpost.com",
+   "firstSeenAt": "2026-12-21T18:15:55.928Z",
+   "publishedAt": "2026-12-21T17:45:37.000Z"
   },
   {
    "id": "f07f1d88a1ed22532364",
@@ -1179,6 +1247,23 @@
    "publishedAt": "2026-12-10T07:53:31.000Z"
   },
   {
+   "id": "33d4e5cae83b0029006f",
+   "kind": "deal",
+   "title": "University of California gives students free access to ChatGPT. Faculty say deal is ‘unwise’",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKbzBzZDlMYW9ZOExRTnNVTGFhTkdCMmh1bW5KdUpjMjlSeF95TWVKUkNTRi1lRFUzUWROYlFIV3hBSUhQeWpwUEMyV1FIZTN5M3RHeDV6LTNoaXZPcTIwcWVKMXpqNko4bHhkU251OHpndXdHbzlSSWxSSU8?oc=5",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "Berkeleyside",
+   "firstSeenAt": "2026-12-20T22:05:38.957Z",
+   "publishedAt": "2026-11-23T08:00:00.000Z"
+  },
+  {
    "id": "041ee52bb176905c4762",
    "kind": "deal",
    "title": "Globe Opens Free Access to Multiple AI Tools for Holiday Season",
@@ -1330,6 +1415,23 @@
    "source": "Hacker News",
    "firstSeenAt": "2026-11-23T19:16:56.299Z",
    "publishedAt": "2026-11-23T16:17:11.000Z"
+  },
+  {
+   "id": "aeca91228f88541bee34",
+   "kind": "deal",
+   "title": "Show HN: Bp.dev – Free website traffic radar and remote MCP server",
+   "summary": "",
+   "url": "https://bp.dev",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "Hacker News",
+   "firstSeenAt": "2026-12-21T08:10:46.957Z",
+   "publishedAt": "2026-12-21T07:49:21.000Z"
   },
   {
    "id": "c11b6ef39aa1f562ad29",
