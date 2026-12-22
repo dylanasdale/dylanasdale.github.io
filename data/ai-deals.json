@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-22T05:15:08.497Z",
- "contentHash": "0469a31fc3af8e71",
+ "updatedAt": "2026-12-22T11:15:03.272Z",
+ "contentHash": "f8a5a4fd87be26a0",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -463,40 +463,6 @@
    "publishedAt": null
   },
   {
-   "id": "e4b10abeae0ec8199dc8",
-   "kind": "deal",
-   "title": "Inrō: lifetime deal — $59",
-   "summary": "Automate Instagram DMs and comment replies with an AI agent that sounds like you and drives sales Rated 5.0/5 by 1 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/inro/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 59,
-   "originalPrice": 708,
-   "value": "$59",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-10-22T14:35:11.982Z",
-   "publishedAt": null
-  },
-  {
-   "id": "f582937f08a831a4b4e9",
-   "kind": "deal",
-   "title": "Acti: lifetime deal — $59",
-   "summary": "Use this agentic mobile keyboard to dictate, translate, and automate tasks across 300+ apps and APIs Rated 4.7/5 by 7 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/acti/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 59,
-   "originalPrice": 299,
-   "value": "$59",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-10-22T14:35:11.982Z",
-   "publishedAt": null
-  },
-  {
    "id": "df690ccfdf2a75def473",
    "kind": "deal",
    "title": "Scorper: lifetime deal — $69",
@@ -837,6 +803,23 @@
    "source": "Hacker News",
    "firstSeenAt": "2026-11-24T20:28:04.555Z",
    "publishedAt": "2026-11-24T20:27:10.000Z"
+  },
+  {
+   "id": "029dd117fab1385618bc",
+   "kind": "deal",
+   "title": "Perplexity Pro Free Trial 2026 – 9 Legit Ways (12 Months)",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nVlJRZmJiWjVaSTFMaTV0VkFrRjYzNkZ0ZVFIWTdFZnZYQ3g0N19INjBZbTNHb1BMczZMc0lQWjF5aVAxY19PdWlzdVNFTXdWR3UycDBHM05odl9R?oc=5",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "DemandSage",
+   "firstSeenAt": "2026-12-22T06:22:08.950Z",
+   "publishedAt": "2026-12-19T08:00:00.000Z"
   },
   {
    "id": "dbdfb77b2984a6e5fa0f",
