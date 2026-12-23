@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-23T17:15:02.870Z",
- "contentHash": "f40e00f5eb1c7611",
+ "updatedAt": "2026-12-23T23:15:02.018Z",
+ "contentHash": "8588b699bc017b97",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -103,6 +103,23 @@
    "approval": null,
    "source": "AppSumo",
    "firstSeenAt": "2026-12-18T08:41:05.275Z",
+   "publishedAt": null
+  },
+  {
+   "id": "d9a6d1787d4840373761",
+   "kind": "deal",
+   "title": "AutomateNexus CRM: lifetime deal — $59",
+   "summary": "AI CRM for small businesses and agencies, with agents that draft your follow-ups Rated 4.5/5 by 29 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/automatenexus-crm/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 59,
+   "originalPrice": 588,
+   "value": "$59",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-12-23T18:19:37.915Z",
    "publishedAt": null
   },
   {
