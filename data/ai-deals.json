@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T17:15:03.020Z",
- "contentHash": "7f06ae5edb702220",
+ "updatedAt": "2026-12-24T23:15:02.934Z",
+ "contentHash": "ecc55da1277c4b6b",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -888,23 +888,6 @@
    "source": "Tbreak UAE",
    "firstSeenAt": "2026-11-26T10:52:49.460Z",
    "publishedAt": "2026-11-26T10:15:00.000Z"
-  },
-  {
-   "id": "7d3339737698f888bc4e",
-   "kind": "deal",
-   "title": "Show HN: Call / meeting recorder for Mac. open source local models or free cloud",
-   "summary": "Hi! check out my opensource call / meeting recorder for Mac. It is opensource and you can use your local models, big labs API or my free tier. What it does? It taps into your Macs audio stream and records tlephone calls, online meetings zoom, viber etc. You dont need bot…",
-   "url": "https://github.com/Digisensus/digisensus-recorder",
-   "offerType": "free",
-   "offerTypeLabel": "Free access",
-   "price": null,
-   "originalPrice": null,
-   "value": null,
-   "vendor": null,
-   "approval": null,
-   "source": "Hacker News",
-   "firstSeenAt": "2026-11-24T20:28:04.555Z",
-   "publishedAt": "2026-11-24T20:27:10.000Z"
   },
   {
    "id": "029dd117fab1385618bc",
