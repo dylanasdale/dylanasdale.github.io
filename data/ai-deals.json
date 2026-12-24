@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T13:07:01.765Z",
- "contentHash": "8aa7025980a4cbf8",
+ "updatedAt": "2026-12-24T17:15:03.020Z",
+ "contentHash": "7f06ae5edb702220",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -104,6 +104,23 @@
    "source": "AppSumo",
    "firstSeenAt": "2026-12-18T08:41:05.275Z",
    "publishedAt": null
+  },
+  {
+   "id": "ab4594ca807eb951b30b",
+   "kind": "deal",
+   "title": "Aragon AI Promo Code SMITH: Explore 15% Checkout Savings",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOUFFNjhsWjRkSzNNeWMySmxTd185XzBlS0c1LXBHZWtBSzhJZ0EwRmRwa1F6MjJ0UU1rR2w5c1hmWXhlODdiVEFLNUZSZnFkTFNScWhkSmI5aFRpQ2pKTUNWeGhRbEEyZnNmczJuNTdPaXhQR1FRVk53VFlQLTRITjVTR3dvS0x1VjUtZ29MT2x0S2VhMXBkaVEybmFDakROR0JnenZlWXgxS1N1TDNuMzNn?oc=5",
+   "offerType": "discount",
+   "offerTypeLabel": "Discount",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "Steady",
+   "firstSeenAt": "2026-12-24T14:58:59.593Z",
+   "publishedAt": "2026-12-24T12:07:05.000Z"
   },
   {
    "id": "d9a6d1787d4840373761",
@@ -310,23 +327,6 @@
    "publishedAt": null
   },
   {
-   "id": "c2c1e319192952691b40",
-   "kind": "deal",
-   "title": "Brizy Cloud: lifetime deal — $79",
-   "summary": "Create client sites with AI and run your whole website agency from one no-code platform Rated 4.1/5 by 190 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/brizy/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 79,
-   "originalPrice": 708,
-   "value": "$79",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-12-14T14:46:51.780Z",
-   "publishedAt": null
-  },
-  {
    "id": "30073c5dd567d93ba50e",
    "kind": "deal",
    "title": "Storytime: lifetime deal — $49",
@@ -517,7 +517,7 @@
    "id": "df690ccfdf2a75def473",
    "kind": "deal",
    "title": "Scorper: lifetime deal — $69",
-   "summary": "AI carousel generator: make viral-style carousels and post directly to socials.",
+   "summary": "AI carousel generator: make viral-style carousels and post directly to socials. Rated 5.0/5 by 1 AppSumo reviewers.",
    "url": "https://appsumo.com/products/scorper/",
    "offerType": "lifetime",
    "offerTypeLabel": "Lifetime deal",
