@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-23T23:15:02.018Z",
- "contentHash": "8588b699bc017b97",
+ "updatedAt": "2026-12-24T13:07:01.765Z",
+ "contentHash": "8aa7025980a4cbf8",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -361,20 +361,20 @@
    "publishedAt": null
   },
   {
-   "id": "abb00a48a1cd98877aee",
+   "id": "b5e828a05c28a6e2883f",
    "kind": "deal",
-   "title": "Plutio: lifetime deal — $79",
-   "summary": "Manage projects, proposals, contracts, invoices, and a client portal in one CRM powered by Super Work AI Rated 4.6/5 by 197 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/plutio/",
+   "title": "DM Champ: lifetime deal — $59",
+   "summary": "Deploy an AI sales agent that closes deals 24/7 in WhatsApp, Instagram, iMessage, and other DM apps Rated 4.9/5 by 185 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/dm-champ/",
    "offerType": "lifetime",
    "offerTypeLabel": "Lifetime deal",
-   "price": 79,
-   "originalPrice": 954,
-   "value": "$79",
+   "price": 59,
+   "originalPrice": 804,
+   "value": "$59",
    "vendor": null,
    "approval": null,
    "source": "AppSumo",
-   "firstSeenAt": "2026-11-20T18:37:50.410Z",
+   "firstSeenAt": "2026-11-19T05:17:29.929Z",
    "publishedAt": null
   },
   {
@@ -405,23 +405,6 @@
    "price": 49,
    "originalPrice": 0,
    "value": "$49",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-11-19T05:17:29.929Z",
-   "publishedAt": null
-  },
-  {
-   "id": "b5e828a05c28a6e2883f",
-   "kind": "deal",
-   "title": "DM Champ: lifetime deal — $59",
-   "summary": "Deploy an AI sales agent that closes deals 24/7 in WhatsApp, Instagram, iMessage, and other DM apps Rated 4.9/5 by 185 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/dm-champ/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 59,
-   "originalPrice": 804,
-   "value": "$59",
    "vendor": null,
    "approval": null,
    "source": "AppSumo",
@@ -599,6 +582,23 @@
    "publishedAt": null
   },
   {
+   "id": "c48b2db39ded582d8830",
+   "kind": "deal",
+   "title": "Jupitrr AI: lifetime deal — $59",
+   "summary": "Automatically transform your talking head videos into social clips with AI Rated 4.4/5 by 213 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/jupitrr-alt/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 59,
+   "originalPrice": 216,
+   "value": "$59",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-11-22T18:35:35.322Z",
+   "publishedAt": null
+  },
+  {
    "id": "a6159292ddf69bbf0d97",
    "kind": "deal",
    "title": "Rerun — AI Coworkers: lifetime deal — $119",
@@ -630,6 +630,23 @@
    "approval": null,
    "source": "AppSumo",
    "firstSeenAt": "2026-10-23T09:44:58.584Z",
+   "publishedAt": null
+  },
+  {
+   "id": "f707872c439bc9aa7a7c",
+   "kind": "deal",
+   "title": "Damnviral: lifetime deal — $59",
+   "summary": "Meme marketing reels that can bring your brand thousands of organic views a month. Rated 5.0/5 by 6 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/damnviral/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 59,
+   "originalPrice": 199,
+   "value": "$59",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-12-24T12:57:58.740Z",
    "publishedAt": null
   },
   {
@@ -1517,6 +1534,23 @@
    "source": "Reuters Connect",
    "firstSeenAt": "2026-12-21T23:18:31.811Z",
    "publishedAt": "2026-12-14T06:42:00.000Z"
+  },
+  {
+   "id": "f75b213b36fe8382ef6e",
+   "kind": "deal",
+   "title": "Show HN: Free remote MCP server for 7,100 company SWOTs and city profiles",
+   "summary": "",
+   "url": "https://github.com/robbyyy21/platformexecutive-mcp",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "Hacker News",
+   "firstSeenAt": "2026-12-24T00:22:44.144Z",
+   "publishedAt": "2026-12-23T23:40:38.000Z"
   },
   {
    "id": "aeca91228f88541bee34",
