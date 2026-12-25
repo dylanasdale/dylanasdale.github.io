@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-25T11:15:02.989Z",
- "contentHash": "da50fc8341a1976e",
+ "updatedAt": "2026-12-25T17:15:03.048Z",
+ "contentHash": "77fbee1809b07145",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -55,11 +55,11 @@
    "publishedAt": "2026-12-17T20:00:16.000Z"
   },
   {
-   "id": "f146727cc8466bbbc73c",
+   "id": "8578ae013e432d26fc3b",
    "kind": "deal",
-   "title": "Uxmagic AI Promo Code \"4njesxny\" – Get 10% Discount on All Plans",
+   "title": "MusicAPI AI Promo Code “ekta” – Exclusive 10% Off on Subscription Plans",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV20tUUY4TFkzV2FEZWswaFBkVjFLWWRuc0g0MjNLT09lYWs4SFFsZldpV1ZsMU9pWVZFS0NYY3J5NWZRczZkSERHSHM2ZXZSYnROQTNqdzlNbWZla2FaQmN3WGs1eGpoX3FvQzYzYUZZMUtQc1lfTVVzaDNkQ1MwQy04dGxUVXp4Zm1qUUplOHQ5Mk1qWjBUM2psV1BoUURRYThWMQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZnpQa19TZkZPbk8tOE1hUG02Nkg0bFFUTFc5bHF3eW5GQ2VZbmdvMW1KZnU5Mm11VDBZSjVHNGRZRDZ1RDBzNFNhZUFtN0RENzZyYjVQSWd6alNqWm9vNmJkUV9LYXdDRVBmLTRCRk1NWTFibVBNZ3I5Y2JNZVRaMHJBRUQyYU5VQnpJeVJiOE9uM3R2R3VFSGQxeTFlYk9oY0hvVQ?oc=5",
    "offerType": "discount",
    "offerTypeLabel": "Discount",
    "price": null,
@@ -68,25 +68,8 @@
    "vendor": null,
    "approval": null,
    "source": "Steady",
-   "firstSeenAt": "2026-12-11T21:21:48.214Z",
-   "publishedAt": "2026-12-11T13:34:06.000Z"
-  },
-  {
-   "id": "ac8220563157688ee640",
-   "kind": "deal",
-   "title": "Musicapi AI Promo Code \"ekta\" – Get Exclusive 10% Off on Subscription Plans",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYXdtMEM1Zm5jRVYyZ0x5STNwbzNKTU5Sd0RidHprdXJyZXhZb0RILUFZLWpJR0gwSXdQenFIcEppRnlIdUQwVm9sc1BRR1hzQTFvNEpRX0F1QkNUSWt4Ymx1MUd2d0NzRnZQQ3FYRHU5R0FCdDI3N3ZNdVFpVTVabmg3ZVNlWlBzNXVtLWtCb09tdWpCeTBCcm5ObTlkVmVWOExGQg?oc=5",
-   "offerType": "discount",
-   "offerTypeLabel": "Discount",
-   "price": null,
-   "originalPrice": null,
-   "value": "10% off",
-   "vendor": null,
-   "approval": null,
-   "source": "Steady",
-   "firstSeenAt": "2026-12-11T16:19:08.398Z",
-   "publishedAt": "2026-12-11T13:34:06.000Z"
+   "firstSeenAt": "2026-12-13T21:38:20.644Z",
+   "publishedAt": "2026-12-13T10:36:47.000Z"
   },
   {
    "id": "0dc59f6f222b65ee8a0d",
@@ -293,23 +276,6 @@
    "publishedAt": null
   },
   {
-   "id": "fd35ce77dab988c47942",
-   "kind": "deal",
-   "title": "NoCode-X: lifetime deal — $79",
-   "summary": "Use this AI-powered, no-code platform to build secure, full-stack web applications Rated 4.0/5 by 49 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/nocodex/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 79,
-   "originalPrice": 260,
-   "value": "$79",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-12-15T18:56:38.058Z",
-   "publishedAt": null
-  },
-  {
    "id": "30073c5dd567d93ba50e",
    "kind": "deal",
    "title": "Storytime: lifetime deal — $49",
@@ -344,6 +310,23 @@
    "publishedAt": null
   },
   {
+   "id": "b5e828a05c28a6e2883f",
+   "kind": "deal",
+   "title": "DM Champ: lifetime deal — $59",
+   "summary": "Deploy an AI sales agent that closes deals 24/7 in WhatsApp, Instagram, iMessage, and other DM apps Rated 4.9/5 by 185 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/dm-champ/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 59,
+   "originalPrice": 804,
+   "value": "$59",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-11-19T05:17:29.929Z",
+   "publishedAt": null
+  },
+  {
    "id": "77449066711c686f2e9f",
    "kind": "deal",
    "title": "ZeroWork: lifetime deal — $99",
@@ -370,23 +353,6 @@
    "offerTypeLabel": "Lifetime deal",
    "price": 59,
    "originalPrice": 989,
-   "value": "$59",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-11-19T05:17:29.929Z",
-   "publishedAt": null
-  },
-  {
-   "id": "b5e828a05c28a6e2883f",
-   "kind": "deal",
-   "title": "DM Champ: lifetime deal — $59",
-   "summary": "Deploy an AI sales agent that closes deals 24/7 in WhatsApp, Instagram, iMessage, and other DM apps Rated 4.9/5 by 185 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/dm-champ/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 59,
-   "originalPrice": 804,
    "value": "$59",
    "vendor": null,
    "approval": null,
@@ -630,23 +596,6 @@
    "approval": null,
    "source": "AppSumo",
    "firstSeenAt": "2026-12-24T12:57:58.740Z",
-   "publishedAt": null
-  },
-  {
-   "id": "4e9674672fe2d49429eb",
-   "kind": "deal",
-   "title": "Motionflare: lifetime deal — $59",
-   "summary": "Get an on-brand video from your website. 1 link. 10 minutes. $10k quality. Rated 3.0/5 by 1 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/motionflare/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 59,
-   "originalPrice": 708,
-   "value": "$59",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-12-15T18:56:38.058Z",
    "publishedAt": null
   }
  ],
