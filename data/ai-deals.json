@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-25T05:15:02.883Z",
- "contentHash": "5f165ab33e06f43c",
+ "updatedAt": "2026-12-25T11:15:02.989Z",
+ "contentHash": "da50fc8341a1976e",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -310,23 +310,6 @@
    "publishedAt": null
   },
   {
-   "id": "50588b1c3b4521dc158c",
-   "kind": "deal",
-   "title": "Shadcn Studio: lifetime deal — $49",
-   "summary": "1100+ shadcn blocks, 30+ shadcn templates, 100+ pages, illustrations, a Figma UI kit, MCP & More... Rated 5.0/5 by 1 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/shadcn-studio/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 49,
-   "originalPrice": 588,
-   "value": "$49",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-12-14T14:46:51.780Z",
-   "publishedAt": null
-  },
-  {
    "id": "30073c5dd567d93ba50e",
    "kind": "deal",
    "title": "Storytime: lifetime deal — $49",
@@ -358,6 +341,23 @@
    "approval": null,
    "source": "AppSumo",
    "firstSeenAt": "2026-11-29T11:39:53.671Z",
+   "publishedAt": null
+  },
+  {
+   "id": "77449066711c686f2e9f",
+   "kind": "deal",
+   "title": "ZeroWork: lifetime deal — $99",
+   "summary": "Scrape data, generate leads, and run social media tasks with no-code AI browser automation Rated 4.8/5 by 202 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/zerowork/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 99,
+   "originalPrice": 488,
+   "value": "$99",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-11-19T05:17:29.929Z",
    "publishedAt": null
   },
   {
@@ -460,23 +460,6 @@
    "approval": null,
    "source": "AppSumo",
    "firstSeenAt": "2026-10-26T21:00:41.751Z",
-   "publishedAt": null
-  },
-  {
-   "id": "2e49bf000a19bddaae23",
-   "kind": "deal",
-   "title": "FuseBase: lifetime deal — $79",
-   "summary": "Automate teamwork, client collaboration, and busywork on secure, AI-powered workspaces with 24/7 agents Rated 4.7/5 by 607 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/fusebase/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 79,
-   "originalPrice": 468,
-   "value": "$79",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-10-23T03:41:52.774Z",
    "publishedAt": null
   },
   {
