@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T23:15:02.934Z",
- "contentHash": "ecc55da1277c4b6b",
+ "updatedAt": "2026-12-25T05:15:02.883Z",
+ "contentHash": "5f165ab33e06f43c",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -361,23 +361,6 @@
    "publishedAt": null
   },
   {
-   "id": "b5e828a05c28a6e2883f",
-   "kind": "deal",
-   "title": "DM Champ: lifetime deal — $59",
-   "summary": "Deploy an AI sales agent that closes deals 24/7 in WhatsApp, Instagram, iMessage, and other DM apps Rated 4.9/5 by 185 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/dm-champ/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 59,
-   "originalPrice": 804,
-   "value": "$59",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-11-19T05:17:29.929Z",
-   "publishedAt": null
-  },
-  {
    "id": "2f8c786cf478880a2a74",
    "kind": "deal",
    "title": "Dialora: lifetime deal — $59",
@@ -387,6 +370,23 @@
    "offerTypeLabel": "Lifetime deal",
    "price": 59,
    "originalPrice": 989,
+   "value": "$59",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-11-19T05:17:29.929Z",
+   "publishedAt": null
+  },
+  {
+   "id": "b5e828a05c28a6e2883f",
+   "kind": "deal",
+   "title": "DM Champ: lifetime deal — $59",
+   "summary": "Deploy an AI sales agent that closes deals 24/7 in WhatsApp, Instagram, iMessage, and other DM apps Rated 4.9/5 by 185 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/dm-champ/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 59,
+   "originalPrice": 804,
    "value": "$59",
    "vendor": null,
    "approval": null,
