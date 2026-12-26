@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-26T08:37:52.191Z",
- "contentHash": "c2f0a73cfc5e961b",
+ "updatedAt": "2026-12-26T11:15:02.720Z",
+ "contentHash": "2134a16e01b9e78e",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -786,23 +786,6 @@
    "source": "Wccftech",
    "firstSeenAt": "2026-11-26T13:54:22.235Z",
    "publishedAt": "2026-11-26T13:34:01.000Z"
-  },
-  {
-   "id": "d625b7da837980227f60",
-   "kind": "deal",
-   "title": "Claude can now build desktop apps for you, even on the free plan",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94M180LTBQaFBXdTB6dDl6cmxXVWdyUUhEVkpXSlJaTTMtb2E5bEEyZE5DNDhQcVZuMERvUFNCb2gydnUzejJBTGdzRnE3QjZGM01QT202dHRLM25HUFdIbzZkRUY?oc=5",
-   "offerType": "free",
-   "offerTypeLabel": "Free access",
-   "price": null,
-   "originalPrice": null,
-   "value": null,
-   "vendor": null,
-   "approval": null,
-   "source": "Tbreak UAE",
-   "firstSeenAt": "2026-11-26T10:52:49.460Z",
-   "publishedAt": "2026-11-26T10:15:00.000Z"
   },
   {
    "id": "029dd117fab1385618bc",
