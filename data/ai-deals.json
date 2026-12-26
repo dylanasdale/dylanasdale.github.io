@@ -1,8 +1,25 @@
 {
- "updatedAt": "2026-12-25T17:15:03.048Z",
- "contentHash": "77fbee1809b07145",
+ "updatedAt": "2026-12-26T08:37:52.191Z",
+ "contentHash": "c2f0a73cfc5e961b",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
+  {
+   "id": "35e660a3d96dd017e220",
+   "kind": "deal",
+   "title": "A New AI Bundle Gives You Lifetime Access to GPT, Claude, and More For A$77",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMGRTaUtuWHNKeTVDdEJ3R3pITXNtUzZSNVFqeG1qc1pIekhvRDlaUWNYVzdtanczR0w3bEloSXVULTl4bnN3Nll5TjNEaVA1S0hVMEMyRGptV2N3R05rZXhWLXV4R0J6UWtuWWl1c2lxRzFGT2hPVzVMNDZfNzlYTUZkWkUtMEFpTHI5U0dUaXl1X1poLV9UaW8zRkJoV2VwU0hDYUd3WEZiVHR0dG04?oc=5",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": null,
+   "originalPrice": null,
+   "value": "$77",
+   "vendor": null,
+   "approval": null,
+   "source": "Lifehacker",
+   "firstSeenAt": "2026-12-26T08:31:38.424Z",
+   "publishedAt": "2026-12-26T00:01:38.000Z"
+  },
   {
    "id": "763d2dcbe9dcc5e2870b",
    "kind": "deal",
@@ -174,23 +191,6 @@
    "publishedAt": "2026-12-13T11:00:00.000Z"
   },
   {
-   "id": "882afea824f8329b81cb",
-   "kind": "deal",
-   "title": "Cancel your AI subscriptions and get lifetime access to dozens of models for $70 with this Cyber Monday deal",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNQ25Tc0trUFdTZXpYSklfLW9XSF9nbTV3ZGcyMWdFTklUZlVlR3RsZWRnaE1MNkxYNC1WNWdxX0ZNT2RVRVlaaHBQTDF4a0h6RzBsVEo3ZnJLYklTLTcyMUtUSEU5WEp5eHp4WlVpeVhVT2JyOXUwbVJpakxBcWFUQlBlQkVnNG4zSVlvaEdBMTBOOWh5aFUtU3ZFYUxyZnBTZDBLb2wyRnNoc0tjaDBrRVUyWUFweUpfT19FaWtkb3lhY09mN3dpUkRIN0xNUnpBbGNJVGxiSXRrWFVHd2k0N2tReWc2SkhKbGZFdUxPSDRVc2FlUGQwaWpYbjh4czQ5TEdHbi0tMDBKZWYwajRid21WaHJiUmloclM0?oc=5",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": null,
-   "originalPrice": null,
-   "value": "$70",
-   "vendor": null,
-   "approval": null,
-   "source": "Dailyhunt",
-   "firstSeenAt": "2026-12-12T00:22:57.133Z",
-   "publishedAt": "2026-12-11T23:59:26.000Z"
-  },
-  {
    "id": "d3da4df192af9b5a80ea",
    "kind": "deal",
    "title": "AutomateNexus CRM: lifetime deal — $49",
@@ -276,23 +276,6 @@
    "publishedAt": null
   },
   {
-   "id": "30073c5dd567d93ba50e",
-   "kind": "deal",
-   "title": "Storytime: lifetime deal — $49",
-   "summary": "Record one take and get back a finished video, cut, captioned and designed by an AI editor Rated 4.8/5 by 11 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/storytime/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 49,
-   "originalPrice": 120,
-   "value": "$49",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-12-10T13:23:31.131Z",
-   "publishedAt": null
-  },
-  {
    "id": "d42070bd4fc80fc920a7",
    "kind": "deal",
    "title": "QuQi: lifetime deal — $49",
@@ -354,23 +337,6 @@
    "price": 59,
    "originalPrice": 989,
    "value": "$59",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-11-19T05:17:29.929Z",
-   "publishedAt": null
-  },
-  {
-   "id": "5d88368a735ce5cb9737",
-   "kind": "deal",
-   "title": "brainer.ceo: lifetime deal — $49",
-   "summary": "Launch a new business without hiring. AI builds your product, markets it, and actively sells it. Rated 4.9/5 by 14 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/brainer/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 49,
-   "originalPrice": 0,
-   "value": "$49",
    "vendor": null,
    "approval": null,
    "source": "AppSumo",
@@ -477,6 +443,23 @@
    "approval": null,
    "source": "AppSumo",
    "firstSeenAt": "2026-12-22T04:21:06.790Z",
+   "publishedAt": null
+  },
+  {
+   "id": "ef2d6e36fb2cda813ad0",
+   "kind": "deal",
+   "title": "Rockstar Texting: lifetime deal — $99",
+   "summary": "White label texting, CRM and AI replies your clients pay you for every month Rated 5.0/5 by 4 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/rockstar-texting/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 99,
+   "originalPrice": 990,
+   "value": "$99",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-12-19T01:49:49.883Z",
    "publishedAt": null
   },
   {
@@ -1213,23 +1196,6 @@
    "publishedAt": "2026-12-06T05:25:29.000Z"
   },
   {
-   "id": "ad6369c7d2ff117c5df6",
-   "kind": "deal",
-   "title": "GLIDiC AI Earbuds Win Japan's VGP Planning Award; Free Plan Limits AI to 300 Minutes Monthly",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVTdjZGY2NVlGel9sSE1VNGVldlNteVY1Rno2cC1EbmI4MFc5b3Z6RDU0MUNock5Xb0RpdXg0U1VXeEhxNFZkM2JfVWRUTUtHeGJ6Y2JKcG5Ramt2Yk96QkVSb0FFT0xFektnUVc0TGwtbXZjdmlWOFFaaTlUc21HM2tmemhDd1dTSTh4MXc4bVBZT0ZKSGFFNldGZHRiY1Jyd3p2S2pvTGhMWXNLMTNDcnRrZ1JfWG01WldyYy1CVk9fSUI5N18wMEUzbEQ2OUJGdnpSaHhSRURZQQ?oc=5",
-   "offerType": "free",
-   "offerTypeLabel": "Free access",
-   "price": null,
-   "originalPrice": null,
-   "value": null,
-   "vendor": null,
-   "approval": null,
-   "source": "Tech Times",
-   "firstSeenAt": "2026-11-25T22:46:46.485Z",
-   "publishedAt": "2026-11-25T21:45:55.000Z"
-  },
-  {
    "id": "eb5ead3d0e7937bd0e73",
    "kind": "deal",
    "title": "Show HN: Free MCP server for getting Google Play appdata",
@@ -1245,23 +1211,6 @@
    "source": "Hacker News",
    "firstSeenAt": "2026-12-10T08:20:56.252Z",
    "publishedAt": "2026-12-10T07:53:31.000Z"
-  },
-  {
-   "id": "1f83c3c5b9b336ce9c15",
-   "kind": "deal",
-   "title": "UC gives students free access to ChatGPT, but faculty say OpenAI deal is ‘unwise’",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSmF3WHhRTTdWX2ZidnpQTktQaEhCUWFVT01rdmFFZkRqZEt3SVBWcGdZU2p1amVCa3ZIWVd4cGVrcmlxQ01Kb09ocUxIWkpsNzZSdUk1bGxUTkVuR2lHZFZIeGc1clp5OV9Cb2Rxb2NITnlkUnJaN2NlY213aTk3N0pvRV9iTVAtTlNubnktWXpEOGpDVkdFdlQzQ3gxRDhWY093RFN2bUt0amNfOWFaQldJVFVlX0gt?oc=5",
-   "offerType": "free",
-   "offerTypeLabel": "Free access",
-   "price": null,
-   "originalPrice": null,
-   "value": null,
-   "vendor": null,
-   "approval": null,
-   "source": "Orange County Register",
-   "firstSeenAt": "2026-12-23T08:14:10.539Z",
-   "publishedAt": "2026-11-26T08:00:00.000Z"
   },
   {
    "id": "041ee52bb176905c4762",
@@ -1534,23 +1483,6 @@
    "source": "Hacker News",
    "firstSeenAt": "2026-12-01T12:23:16.975Z",
    "publishedAt": "2026-12-01T10:09:57.000Z"
-  },
-  {
-   "id": "84f7e525fdd75ae61ca1",
-   "kind": "deal",
-   "title": "Show HN: MCP Karaoke – free mock cloud MCP servers for testing and demos",
-   "summary": "",
-   "url": "https://mcpkaraoke.org",
-   "offerType": "free",
-   "offerTypeLabel": "Free access",
-   "price": null,
-   "originalPrice": null,
-   "value": null,
-   "vendor": null,
-   "approval": null,
-   "source": "Hacker News",
-   "firstSeenAt": "2026-11-25T17:44:03.552Z",
-   "publishedAt": "2026-11-25T17:16:44.000Z"
   }
  ],
  "programs": [
