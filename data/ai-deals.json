@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-26T11:15:02.720Z",
- "contentHash": "2134a16e01b9e78e",
+ "updatedAt": "2026-12-27T01:25:02.362Z",
+ "contentHash": "2c74ffdbb4fa5e55",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -191,23 +191,6 @@
    "publishedAt": "2026-12-13T11:00:00.000Z"
   },
   {
-   "id": "d3da4df192af9b5a80ea",
-   "kind": "deal",
-   "title": "AutomateNexus CRM: lifetime deal — $49",
-   "summary": "AI CRM for small businesses and agencies, with agents that draft your follow-ups Rated 4.2/5 by 6 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/automatenexus-crm-175304e9/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 49,
-   "originalPrice": 588,
-   "value": "$49",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-11-20T01:24:01.276Z",
-   "publishedAt": null
-  },
-  {
    "id": "eb80f0fbb55d81659208",
    "kind": "deal",
    "title": "AgentiSend Email: lifetime deal — $19",
@@ -276,23 +259,6 @@
    "publishedAt": null
   },
   {
-   "id": "d42070bd4fc80fc920a7",
-   "kind": "deal",
-   "title": "QuQi: lifetime deal — $49",
-   "summary": "Seven AI teammates that grow your website: SEO, articles, social posts and AI search Rated 5.0/5 by 29 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/quqi/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 49,
-   "originalPrice": 599,
-   "value": "$49",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-11-29T11:39:53.671Z",
-   "publishedAt": null
-  },
-  {
    "id": "b5e828a05c28a6e2883f",
    "kind": "deal",
    "title": "DM Champ: lifetime deal — $59",
@@ -303,6 +269,23 @@
    "price": 59,
    "originalPrice": 804,
    "value": "$59",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-11-19T05:17:29.929Z",
+   "publishedAt": null
+  },
+  {
+   "id": "5d88368a735ce5cb9737",
+   "kind": "deal",
+   "title": "brainer.ceo: lifetime deal — $49",
+   "summary": "Launch a new business without hiring. AI builds your product, markets it, and actively sells it. Rated 4.9/5 by 14 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/brainer/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 49,
+   "originalPrice": 0,
+   "value": "$49",
    "vendor": null,
    "approval": null,
    "source": "AppSumo",
@@ -771,23 +754,6 @@
    "publishedAt": "2026-12-02T10:02:33.000Z"
   },
   {
-   "id": "9520a5cc2c259caa390d",
-   "kind": "deal",
-   "title": "Anthropic’s Claude Can Now Build Installable Windows And Mac Apps Without A Single Line Of Code, Even On Its Free Plan",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNc3lpYTI3YlRsMFhoaWNjSlZqa2ZIUnBQZWVZNTZIY2JZR2F3LVJaU19wWGdqdm9NUXBNdGJHSmEtTDU3cDR3akZ2aXVkc3dxSFV1TDkzRndNTFdJVUtsTkItamJyMk1kRHhYdWtJSXBSTEpEbVZ3UUFZS0w5YUFfc2dielZKNGZBcUFSM0pZakxGb2xuV0R1WnFfY0pCN0RZUjFlVmFIUjlGSmxneU15aC1QNmJqZ3lsWTUxV3kxTkFJd0hKZFVIcFczNVk5MnlBeDVYNdIB2gFBVV95cUxQaVNta1lSUTVVTzlxMVEzUDV4Vkx5Z1FuZ3pIU3BObi1pamwwQmJObE1GbVRlc2ZZWWl1OE5IZnZNeUduWUx3NURHRG9qcEg4NUpMMEV5LVY1dGVaOVhlUDZLVDNrcnh3Z1U0ZlBCSVFxSVdzbDV5S210NU1tWVNzdXRteXRqYzdROEtOaWhrX250ZWdyU0FnRGo2aDl3Q2pNT0J5TU5TckF6eTRLd0FudDhvOEtlRDFBSVdFc3VUSW5YR2puRk9fNFZxUDB3bGE1Qy0wcFlPZ3BjQQ?oc=5",
-   "offerType": "free",
-   "offerTypeLabel": "Free access",
-   "price": null,
-   "originalPrice": null,
-   "value": null,
-   "vendor": null,
-   "approval": null,
-   "source": "Wccftech",
-   "firstSeenAt": "2026-11-26T13:54:22.235Z",
-   "publishedAt": "2026-11-26T13:34:01.000Z"
-  },
-  {
    "id": "029dd117fab1385618bc",
    "kind": "deal",
    "title": "Perplexity Pro Free Trial 2026 – 9 Legit Ways (12 Months)",
@@ -939,23 +905,6 @@
    "source": "Qazinform",
    "firstSeenAt": "2026-12-06T20:51:40.652Z",
    "publishedAt": "2026-12-06T20:14:02.000Z"
-  },
-  {
-   "id": "f9edcc9e9a40f8c3dde7",
-   "kind": "deal",
-   "title": "Tripo3d.ai Black Friday deals: Save up to 65% and get up to two extra months free credits",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRkJSSGh0ZGF4UkNxaW9FZFpIR1h2bFRuMnRvdDJuRXpQWGQ5NVdibVp2LU9Ya3hCMjMyMjFuMWlxUEZidElQSno2UlpTZ3RONjZ0bzBXOW95aVNvbWVFaVJNdkJTMmQzUVFTcFFQemViQ0YzQXVxdDdfOVViMGFQWlF5eF90WVZta29uakZwWThjMmRpeW9HX2lDQVYwaEpYVVRrOFdua0MwSEdvWWJJU0xpZTBGUXdNRnliejlNbm1QLVhBMk52UlJtOEFWcENHNVE?oc=5",
-   "offerType": "credits",
-   "offerTypeLabel": "Credits",
-   "price": null,
-   "originalPrice": null,
-   "value": null,
-   "vendor": null,
-   "approval": null,
-   "source": "TechRadar",
-   "firstSeenAt": "2026-11-26T19:57:27.796Z",
-   "publishedAt": "2026-11-26T13:51:06.000Z"
   },
   {
    "id": "4a2a6aafcb06d11fe045",
