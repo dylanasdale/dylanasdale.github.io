@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-27T01:25:02.362Z",
- "contentHash": "2c74ffdbb4fa5e55",
+ "updatedAt": "2026-12-27T05:15:03.411Z",
+ "contentHash": "0505afae387643a8",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -259,6 +259,23 @@
    "publishedAt": null
   },
   {
+   "id": "2f8c786cf478880a2a74",
+   "kind": "deal",
+   "title": "Dialora: lifetime deal — $59",
+   "summary": "Answer calls, qualify leads, and book appointments 24/7 with a no-code AI voice agent Rated 4.0/5 by 83 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/dialora/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 59,
+   "originalPrice": 989,
+   "value": "$59",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-11-19T05:17:29.929Z",
+   "publishedAt": null
+  },
+  {
    "id": "b5e828a05c28a6e2883f",
    "kind": "deal",
    "title": "DM Champ: lifetime deal — $59",
@@ -303,23 +320,6 @@
    "price": 99,
    "originalPrice": 488,
    "value": "$99",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-11-19T05:17:29.929Z",
-   "publishedAt": null
-  },
-  {
-   "id": "2f8c786cf478880a2a74",
-   "kind": "deal",
-   "title": "Dialora: lifetime deal — $59",
-   "summary": "Answer calls, qualify leads, and book appointments 24/7 with a no-code AI voice agent Rated 4.0/5 by 83 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/dialora/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 59,
-   "originalPrice": 989,
-   "value": "$59",
    "vendor": null,
    "approval": null,
    "source": "AppSumo",
@@ -494,23 +494,6 @@
    "approval": null,
    "source": "AppSumo",
    "firstSeenAt": "2026-12-10T06:19:54.448Z",
-   "publishedAt": null
-  },
-  {
-   "id": "c48b2db39ded582d8830",
-   "kind": "deal",
-   "title": "Jupitrr AI: lifetime deal — $59",
-   "summary": "Automatically transform your talking head videos into social clips with AI Rated 4.4/5 by 213 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/jupitrr-alt/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 59,
-   "originalPrice": 216,
-   "value": "$59",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-11-22T18:35:35.322Z",
    "publishedAt": null
   },
   {
@@ -752,6 +735,23 @@
    "source": "Techish Kenya",
    "firstSeenAt": "2026-12-02T10:05:37.569Z",
    "publishedAt": "2026-12-02T10:02:33.000Z"
+  },
+  {
+   "id": "1c2f5df6803544fa0d03",
+   "kind": "deal",
+   "title": "Gemini's free plan in Nigeria: limits refresh every 5 hours, and a weekly cap applies",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLThJMVNlV3huck4yb3JIcEdRTzZacjlTblA3TXNqMTNjZmUyR3A0bTZWcnZER2JIZWQxQmp4Y3Q3OUlnblVEYmFXVTlQQzBTRnFuaXNrRnlyWlZMT1Jsc2lJc0xXMlAxanI3Zm12MWV2dFhNck1BOG5SNlU1M09YdnRLWEVOLU1fUXFMYjBLQzBPcVYwVUhmZDBXX0VoeDdsNExORUdQYVhpVlk?oc=5",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "TheRadar",
+   "firstSeenAt": "2026-12-27T03:17:48.961Z",
+   "publishedAt": "2026-12-25T07:54:08.000Z"
   },
   {
    "id": "029dd117fab1385618bc",
