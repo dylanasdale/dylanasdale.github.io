@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28T17:15:03.363Z",
- "contentHash": "73504d74138f0a22",
+ "updatedAt": "2026-12-28T23:15:03.196Z",
+ "contentHash": "99951704c09ffe8a",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -1500,6 +1500,23 @@
    "source": "Hacker News",
    "firstSeenAt": "2026-12-01T12:23:16.975Z",
    "publishedAt": "2026-12-01T11:13:25.000Z"
+  },
+  {
+   "id": "f782053cf44c19a4e957",
+   "kind": "deal",
+   "title": "Show HN: Free zero-auth MCP server for SEC 13F, Form 4, and Congress trades",
+   "summary": "",
+   "url": "https://fizland.com/docs/ai",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "Hacker News",
+   "firstSeenAt": "2026-12-28T17:37:57.086Z",
+   "publishedAt": "2026-12-28T16:40:18.000Z"
   },
   {
    "id": "f75b213b36fe8382ef6e",
