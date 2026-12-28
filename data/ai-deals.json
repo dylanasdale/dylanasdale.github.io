@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-27T11:15:03.636Z",
- "contentHash": "e0f40b173098a338",
+ "updatedAt": "2026-12-28T11:15:03.207Z",
+ "contentHash": "b74eba4f7d6d1c6f",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -239,6 +239,23 @@
    "approval": null,
    "source": "AppSumo",
    "firstSeenAt": "2026-12-16T14:03:04.639Z",
+   "publishedAt": null
+  },
+  {
+   "id": "d5b5b4af80ca13701923",
+   "kind": "deal",
+   "title": "Mootion: lifetime deal — $79",
+   "summary": "Turn ideas, text, images, and audio into stunning videos with this user-friendly AI video generator Rated 3.8/5 by 153 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/mootion/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 79,
+   "originalPrice": 144,
+   "value": "$79",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-11-22T16:34:33.408Z",
    "publishedAt": null
   },
   {
@@ -907,6 +924,23 @@
    "publishedAt": "2026-12-16T18:45:10.000Z"
   },
   {
+   "id": "ae008ce9f5812429f80b",
+   "kind": "deal",
+   "title": "South Korea to launch free access \"AI for All\" chatbots and agents",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQOE5ZWW5wcXRGOTJkUGh0cVBwLUF1RUlRLUVmVE42MUloQkNfZEpDMlg2OE15NGdlYmJ2bGY0d19uTkFuM0piQkZ2NEIwR2xTV3FvWXBVRFdDYWtzbnRNT1RBSnp4MlhINEhqVnU2dGtrcmViZTJEZ21FWHg3X2kybUtUQlpzb0Y5NnRVdFdTbWZNMFdDcEl2aDVMcm5SWURrSlFqS1RuYTlkdVV1dXJDempKN3dfblJDbi1lX2lzNDFuMngwQnRLUXZCZjYxVnQzcFFCdVNCT2N5eUllMFhnQ1dmTUxqdlkwNWQ2VFRZVkU?oc=5",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "The Daily News | Texas' Oldest Newspaper",
+   "firstSeenAt": "2026-12-28T10:34:19.131Z",
+   "publishedAt": "2026-12-28T10:24:57.000Z"
+  },
+  {
    "id": "6bd67d38ce2502557768",
    "kind": "deal",
    "title": "The Free AI Trial Trap, and What a Real Free Tier Looks Like",
@@ -1296,23 +1330,6 @@
    "source": "Hacker News",
    "firstSeenAt": "2026-12-01T12:23:16.975Z",
    "publishedAt": "2026-12-01T11:13:25.000Z"
-  },
-  {
-   "id": "96db096dde32ffb41188",
-   "kind": "deal",
-   "title": "Licensable picture: South Korea to launch free access \"AI for All\" chatbots and agents",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORlltNjRxMWpKcUVQb2VQYmJRaDktblQ4QnlUY1oxYUUyUE9YZVVJREgyemhZRHdBRXpfXzJpdmY3dGpnSm01VklTU2hPSmRVeUQtY0pCNXFPU0lsNUJwcEdQZWxnSi0tdmltNHZfWTJsMWpGTkdmSHhja0ZBYUJZV0Z1MXZSN3Y0Ynphb2VHYTFsaDBPWnI4WnJGbkJxbS1janhFT04xbXk0bUJPTFVuelRYdk5OaGl5THZGTld0LWNNYmdNTmRxa1lPRXBKa1NYZnZFVEREUUhvVVJFUnluQ0NRZzRNS0Z5aWxn?oc=5",
-   "offerType": "free",
-   "offerTypeLabel": "Free access",
-   "price": null,
-   "originalPrice": null,
-   "value": null,
-   "vendor": null,
-   "approval": null,
-   "source": "Reuters Connect",
-   "firstSeenAt": "2026-12-21T23:18:31.811Z",
-   "publishedAt": "2026-12-14T06:42:00.000Z"
   },
   {
    "id": "f75b213b36fe8382ef6e",
