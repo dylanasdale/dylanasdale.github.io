@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28T23:15:03.196Z",
- "contentHash": "99951704c09ffe8a",
+ "updatedAt": "2026-12-29T17:32:36.388Z",
+ "contentHash": "6b995384de275b8f",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -395,23 +395,6 @@
    "publishedAt": null
   },
   {
-   "id": "b5e828a05c28a6e2883f",
-   "kind": "deal",
-   "title": "DM Champ: lifetime deal — $59",
-   "summary": "Deploy an AI sales agent that closes deals 24/7 in WhatsApp, Instagram, iMessage, and other DM apps Rated 4.9/5 by 185 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/dm-champ/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 59,
-   "originalPrice": 804,
-   "value": "$59",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-11-19T05:17:29.929Z",
-   "publishedAt": null
-  },
-  {
    "id": "77449066711c686f2e9f",
    "kind": "deal",
    "title": "ZeroWork: lifetime deal — $99",
@@ -422,6 +405,23 @@
    "price": 99,
    "originalPrice": 488,
    "value": "$99",
+   "vendor": null,
+   "approval": null,
+   "source": "AppSumo",
+   "firstSeenAt": "2026-11-19T05:17:29.929Z",
+   "publishedAt": null
+  },
+  {
+   "id": "b5e828a05c28a6e2883f",
+   "kind": "deal",
+   "title": "DM Champ: lifetime deal — $59",
+   "summary": "Deploy an AI sales agent that closes deals 24/7 in WhatsApp, Instagram, iMessage, and other DM apps Rated 4.9/5 by 185 AppSumo reviewers.",
+   "url": "https://appsumo.com/products/dm-champ/",
+   "offerType": "lifetime",
+   "offerTypeLabel": "Lifetime deal",
+   "price": 59,
+   "originalPrice": 804,
+   "value": "$59",
    "vendor": null,
    "approval": null,
    "source": "AppSumo",
@@ -1432,6 +1432,23 @@
    "source": "BigGo Finance",
    "firstSeenAt": "2026-12-23T10:15:07.279Z",
    "publishedAt": "2026-12-06T08:00:00.000Z"
+  },
+  {
+   "id": "2078712638e301521c6f",
+   "kind": "deal",
+   "title": "Show HN: NeuroLens – A hook-free mechanistic interpretability toolkit",
+   "summary": "Hi HN, I am Akshit Srivastava, a person passionate about AI. Lately I have been very much interested in Mechanistic Interpretability, and every time I worked around that, I had to go through a lot of hassle, which involved rewriting the components, specifically when the scope…",
+   "url": "https://github.com/akshitsrivastava04/neurolens",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "Hacker News",
+   "firstSeenAt": "2026-12-29T17:24:30.224Z",
+   "publishedAt": "2026-12-29T10:52:11.000Z"
   },
   {
    "id": "e6183019ac5b2acabb59",
