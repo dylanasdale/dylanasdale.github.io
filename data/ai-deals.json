@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-30T11:15:02.294Z",
- "contentHash": "8a53a7025af04cd3",
+ "updatedAt": "2026-12-30T17:15:02.215Z",
+ "contentHash": "d13405175265bdc8",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -104,6 +104,40 @@
    "source": "AppSumo",
    "firstSeenAt": "2026-12-18T08:41:05.275Z",
    "publishedAt": null
+  },
+  {
+   "id": "b846813a4b1cd17c9865",
+   "kind": "deal",
+   "title": "[BRAND NEW] Julius AI Promo Code ︽〘KANNY〙 – Score 10% Promotional Value",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2SWxuTXY0R3RzUFRDYThxX3NfRTF1UmI0N3dWcEJDR09ycTY1UVJJMmxEMHlaR3doeERuX3hha3pjbVlhbEVyQnpPdnZncHl1czBWajRaemdiQXR5SU5PVnhFRFhMdm1jeGtrNkxZMDI1SGd1ZFpFYkFR?oc=5",
+   "offerType": "discount",
+   "offerTypeLabel": "Discount",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "Steady",
+   "firstSeenAt": "2026-12-30T16:36:23.959Z",
+   "publishedAt": "2026-12-30T14:32:50.000Z"
+  },
+  {
+   "id": "4218ff5b36b194219d9d",
+   "kind": "deal",
+   "title": "Klap AI promo code ︽〘ANSH〙 – Grab 30% Instant Cart Markdown",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nMl82YU1mNFhTbnMwRUxYSmRGdVVNeEM3c2NHQzBubGN5anVlbGhpSHF0MWxNU1JqUFF3OHRkM0hiVlhkeHhvWXFCZUl3bmk3MUJnUnU0V09LT1piZ3h1LV9BendoWGZDUXJ3Vnp1X19YVUNjUnlralVB?oc=5",
+   "offerType": "discount",
+   "offerTypeLabel": "Discount",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "Steady",
+   "firstSeenAt": "2026-12-30T16:36:23.959Z",
+   "publishedAt": "2026-12-30T14:32:48.000Z"
   },
   {
    "id": "e6d2b2783ea070d9535c",
@@ -443,23 +477,6 @@
    "approval": null,
    "source": "AppSumo",
    "firstSeenAt": "2026-10-28T17:09:43.382Z",
-   "publishedAt": null
-  },
-  {
-   "id": "dd22297cdd187bfca437",
-   "kind": "deal",
-   "title": "CaptionBolt: lifetime deal — $29",
-   "summary": "Use this AI caption generator to style, resize, and finish short-form videos for social media Rated 5.0/5 by 1 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/captionbolt/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 29,
-   "originalPrice": 468,
-   "value": "$29",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-10-26T21:00:41.751Z",
    "publishedAt": null
   },
   {
