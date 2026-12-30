@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-29T17:32:36.388Z",
- "contentHash": "6b995384de275b8f",
+ "updatedAt": "2026-12-30T05:15:02.479Z",
+ "contentHash": "5f14e7d09d8ef56c",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -172,23 +172,6 @@
    "source": "Steady",
    "firstSeenAt": "2026-12-24T14:58:59.593Z",
    "publishedAt": "2026-12-24T12:07:05.000Z"
-  },
-  {
-   "id": "d9a6d1787d4840373761",
-   "kind": "deal",
-   "title": "AutomateNexus CRM: lifetime deal — $59",
-   "summary": "AI CRM for small businesses and agencies, with agents that draft your follow-ups Rated 4.5/5 by 29 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/automatenexus-crm/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 59,
-   "originalPrice": 588,
-   "value": "$59",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-12-23T18:19:37.915Z",
-   "publishedAt": null
   },
   {
    "id": "d07729c290c73963900d",
@@ -422,40 +405,6 @@
    "price": 59,
    "originalPrice": 804,
    "value": "$59",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-11-19T05:17:29.929Z",
-   "publishedAt": null
-  },
-  {
-   "id": "2f8c786cf478880a2a74",
-   "kind": "deal",
-   "title": "Dialora: lifetime deal — $59",
-   "summary": "Answer calls, qualify leads, and book appointments 24/7 with a no-code AI voice agent Rated 4.0/5 by 83 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/dialora/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 59,
-   "originalPrice": 989,
-   "value": "$59",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-11-19T05:17:29.929Z",
-   "publishedAt": null
-  },
-  {
-   "id": "5d88368a735ce5cb9737",
-   "kind": "deal",
-   "title": "brainer.ceo: lifetime deal — $49",
-   "summary": "Launch a new business without hiring. AI builds your product, markets it, and actively sells it. Rated 4.9/5 by 14 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/brainer/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 49,
-   "originalPrice": 0,
-   "value": "$49",
    "vendor": null,
    "approval": null,
    "source": "AppSumo",
