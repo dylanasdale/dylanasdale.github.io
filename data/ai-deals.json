@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-30T05:15:02.479Z",
- "contentHash": "5f14e7d09d8ef56c",
+ "updatedAt": "2026-12-30T11:15:02.294Z",
+ "contentHash": "8a53a7025af04cd3",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -528,23 +528,6 @@
    "approval": null,
    "source": "AppSumo",
    "firstSeenAt": "2026-12-22T04:21:06.790Z",
-   "publishedAt": null
-  },
-  {
-   "id": "ef2d6e36fb2cda813ad0",
-   "kind": "deal",
-   "title": "Rockstar Texting: lifetime deal — $99",
-   "summary": "White label texting, CRM and AI replies your clients pay you for every month Rated 5.0/5 by 4 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/rockstar-texting/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 99,
-   "originalPrice": 990,
-   "value": "$99",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-12-19T01:49:49.883Z",
    "publishedAt": null
   },
   {
