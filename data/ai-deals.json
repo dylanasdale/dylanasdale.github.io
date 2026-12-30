@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-30T17:15:02.215Z",
- "contentHash": "d13405175265bdc8",
+ "updatedAt": "2026-12-30T23:15:02.704Z",
+ "contentHash": "7e4d7b304c5563d9",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -1466,6 +1466,23 @@
    "source": "Hacker News",
    "firstSeenAt": "2026-12-01T12:23:16.975Z",
    "publishedAt": "2026-12-01T11:13:25.000Z"
+  },
+  {
+   "id": "abcc5d1d2054d0ea4391",
+   "kind": "deal",
+   "title": "Show HN: Free zero-auth MCP server for live US bank, mortgage and auto rates",
+   "summary": "",
+   "url": "https://mcp.ratezip.com",
+   "offerType": "free",
+   "offerTypeLabel": "Free access",
+   "price": null,
+   "originalPrice": null,
+   "value": null,
+   "vendor": null,
+   "approval": null,
+   "source": "Hacker News",
+   "firstSeenAt": "2026-12-30T22:39:29.971Z",
+   "publishedAt": "2026-12-30T22:28:23.000Z"
   },
   {
    "id": "f782053cf44c19a4e957",
