@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31T17:15:02.491Z",
- "contentHash": "bf36448c0f9ead5b",
+ "updatedAt": "2026-12-31T23:15:02.626Z",
+ "contentHash": "25fb3893f54cb06a",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -70,23 +70,6 @@
    "source": "BleepingComputer",
    "firstSeenAt": "2026-12-21T13:13:20.197Z",
    "publishedAt": "2026-12-21T12:11:18.000Z"
-  },
-  {
-   "id": "24518fdb4f25b4a467b3",
-   "kind": "deal",
-   "title": "Lifetime Access to This Prompt Builder for ChatGPT, Claude, and More Is $199",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd3ZfZVFZSHRWWnlzLVdBblVmRVByMVROQUVKTEp4Z29ESDZqSGQ3d1VXTXpEbHE4WjBGYlZBb0Y5RF9SLXU2cEVqQWx4Y2I4ODJ0a1ZRRTM5LVNlLUFqN3NpR3pIT2tabXBhSkg1UlJwX24zdmhZWEt6OUFIZjNGMFc0Rk54aHdQdmkxV2t1Q1BfU2RuN1U1UDU1NEp1SnliS3lR?oc=5",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": null,
-   "originalPrice": null,
-   "value": "$199",
-   "vendor": null,
-   "approval": null,
-   "source": "PCMag",
-   "firstSeenAt": "2026-12-18T08:41:05.275Z",
-   "publishedAt": "2026-12-17T20:00:16.000Z"
   },
   {
    "id": "b846813a4b1cd17c9865",
