@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-30T23:15:02.704Z",
- "contentHash": "7e4d7b304c5563d9",
+ "updatedAt": "2026-12-31T11:15:02.485Z",
+ "contentHash": "4fb5e60c9eeff03a",
  "page": "https://asdaledynamics.com/ai-deals/",
  "deals": [
   {
@@ -375,23 +375,6 @@
    "approval": null,
    "source": "AppSumo",
    "firstSeenAt": "2026-11-27T19:59:33.647Z",
-   "publishedAt": null
-  },
-  {
-   "id": "d5b5b4af80ca13701923",
-   "kind": "deal",
-   "title": "Mootion: lifetime deal — $79",
-   "summary": "Turn ideas, text, images, and audio into stunning videos with this user-friendly AI video generator Rated 3.8/5 by 153 AppSumo reviewers.",
-   "url": "https://appsumo.com/products/mootion/",
-   "offerType": "lifetime",
-   "offerTypeLabel": "Lifetime deal",
-   "price": 79,
-   "originalPrice": 144,
-   "value": "$79",
-   "vendor": null,
-   "approval": null,
-   "source": "AppSumo",
-   "firstSeenAt": "2026-11-22T16:34:33.408Z",
    "publishedAt": null
   },
   {
@@ -1451,23 +1434,6 @@
    "publishedAt": "2026-12-02T00:00:00.000Z"
   },
   {
-   "id": "7d792afc7da01a5e8fd2",
-   "kind": "deal",
-   "title": "Free pilot: BitSong AI, a music generator studio built on an open-weight model",
-   "summary": "Hi HN, I'm Adriana, from the BitSong AI team https://bitsong.ai. We've been building BitSong since 2017, a whole ecosystem of music products for artists. This year we have worked hard on adding the missing piece that closes the circle, the music creation workflow. Starting with…",
-   "url": "https://news.ycombinator.com/item?id=50713441",
-   "offerType": "free",
-   "offerTypeLabel": "Free access",
-   "price": null,
-   "originalPrice": null,
-   "value": null,
-   "vendor": null,
-   "approval": null,
-   "source": "Hacker News",
-   "firstSeenAt": "2026-12-01T12:23:16.975Z",
-   "publishedAt": "2026-12-01T11:13:25.000Z"
-  },
-  {
    "id": "abcc5d1d2054d0ea4391",
    "kind": "deal",
    "title": "Show HN: Free zero-auth MCP server for live US bank, mortgage and auto rates",
@@ -1568,23 +1534,6 @@
    "source": "Hacker News",
    "firstSeenAt": "2026-12-07T15:00:58.212Z",
    "publishedAt": "2026-12-07T14:00:14.000Z"
-  },
-  {
-   "id": "6d7b7887663ad97774be",
-   "kind": "deal",
-   "title": "Show HN: Spidey, free SEO crawler app with a local MCP server",
-   "summary": "",
-   "url": "https://github.com/razaanstha/spidey",
-   "offerType": "free",
-   "offerTypeLabel": "Free access",
-   "price": null,
-   "originalPrice": null,
-   "value": null,
-   "vendor": null,
-   "approval": null,
-   "source": "Hacker News",
-   "firstSeenAt": "2026-12-01T12:23:16.975Z",
-   "publishedAt": "2026-12-01T10:09:57.000Z"
   }
  ],
  "programs": [
