@@ -86,7 +86,7 @@ assets/aurora.js      the animated halftone background (from Guides for Everythi
 assets/fonts/         Bluu Next (SIL OFL 1.1, license included)
 tools/sync_freebuilds.py  keeps the OpenCode and Kilo Small Projects lists in sync with GitHub
 tools/sync_nav.py         the one definition of the top and footer nav, applied to every page
-assets/img/           covers, background art and og-image.jpg (1200×630 social preview)
+assets/img/           covers, background art and og-asdale-dynamics-2027.jpg (1200×630 social preview)
 favicon.svg favicon-32.png apple-touch-icon.png
 sitemap.xml robots.txt .nojekyll
 ```
